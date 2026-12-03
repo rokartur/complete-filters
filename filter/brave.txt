@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Brave
 ! Description: Combined filter list for the brave category.
-! Last modified: 02 Dec 2026 01:18:14 UTC
+! Last modified: 03 Dec 2026 01:20:26 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 10 / 10
@@ -313,6 +313,7 @@ developer.android.com##.devsite-snackbar-snack:has-text(Please help us)
 www.google.com##[aria-describedby="promo_desc_id"]:has-text(/Time for a new laptop|Gemini, |Choose Chrome|built by Google|Search differently|Cherchez différemment|Search just got easier|Try more ways|Switch to Chrome/)
 chromewebstore.google.com##[aria-label="Info"]:has-text(Switch to Chrome)
 chromewebstore.google.com##div[jscontroller]:has-text(Install Chrome)
+chromewebstore.google.com##div[jscontroller]:has(> div > div > div > button[aria-label*="Switch to Chrome"])
 www.google.com##[aria-describedby="promo_desc_id"]:has-text(Keep things dark)
 google.com##[jscontroller="HCSvae"]:has-text(Sign in to Google)
 www.google.com##[data-bpc="1"]:has-text(Choose Chrome, the browser built by Google)
@@ -6883,11 +6884,6 @@ kaufland.cz,kaufland.pl,kaufland.fr#@##onetrust-banner-sdk
 kaufland.cz,kaufland.pl,kaufland.fr#@##onetrust-consent-sdk
 @@||cdn.cookielaw.org/scripttemplates/*/otBannerSdk.js$domain=kaufland.cz|kaufland.pl|kaufland.fr
 
-! experimental, time-limited
-@@||cdn.cookielaw.org/scripttemplates/202403.2.0/otBannerSdk.js$script,domain=verti.de
-verti.de#@##onetrust-banner-sdk
-verti.de#@##onetrust-consent-sdk
-
 
 ! ===== SOURCE: https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-twitch.txt
 ! (all rules already included from earlier sources)
@@ -7106,5 +7102,5 @@ verti.de#@##onetrust-consent-sdk
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 6025
+! Total unique rules: 6023
 ! Duplicates removed: 9
