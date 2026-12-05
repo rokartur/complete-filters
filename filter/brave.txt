@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Brave
 ! Description: Combined filter list for the brave category.
-! Last modified: 04 Dec 2026 01:27:49 UTC
+! Last modified: 05 Dec 2026 01:06:27 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 10 / 10
@@ -6869,26 +6869,6 @@ digi24.ro,digisport.ro,digitalfoundry.net,egx.net,eurogamer.it,gmx.*,mail.com,mc
 dicebreaker.com,eurogamer.cz,eurogamer.es,eurogamer.net,eurogamer.nl,eurogamer.pl,eurogamer.pt,gamesindustry.biz,jelly.deals,reedpop.com,rockpapershotgun.com,thepopverse.com,vg247.com,videogameschronicle.com##+js(trusted-click-element, button[title="Accept and continue"], , 2800)
 dicebreaker.com,eurogamer.cz,eurogamer.es,eurogamer.net,eurogamer.nl,eurogamer.pl,eurogamer.pt,gamesindustry.biz,jelly.deals,reedpop.com,rockpapershotgun.com,thepopverse.com,vg247.com,videogameschronicle.com##+js(trusted-click-element, button[title="Accept All Cookies"], , 2800)
 
-! experimental, time-limited investigation. https://github.com/brave/reviews/issues/2372
-oscaro.com#@##didomi-host
-oscaro.com#@#+js(trusted-click-element, .didomi-continue-without-agreeing, , 1000)
-@@||sdk.privacy-center.org^$script,domain=oscaro.com
-@@onetrust.com/consent/$domain=qatarairways.com
-@@onetrust.com/scripttemplates/$domain=qatarairways.com
-qatarairways.com#@##onetrust-consent-sdk
-qatarairways.com#@##onetrust-banner-sdk
-qatarairways.com#@#.onetrust-pc-dark-filter
-qatarairways.com#@#+js(set-cookie, accepted_functional, yes)
-qatarairways.com#@#+js(set-cookie, accepted_marketing, no)
-qatarairways.com#@#+js(set-cookie, cookie_visited, true)
-openbank.de#@#+js(trusted-click-element, button[onclick="onClickRefuseCookies(event)"], , 1000)
-@@||usercentrics.eu^$script,xhr,domain=openbank.de
-
-! experimental, time-limited
-kaufland.cz,kaufland.pl,kaufland.fr#@##onetrust-banner-sdk
-kaufland.cz,kaufland.pl,kaufland.fr#@##onetrust-consent-sdk
-@@||cdn.cookielaw.org/scripttemplates/*/otBannerSdk.js$domain=kaufland.cz|kaufland.pl|kaufland.fr
-
 
 ! ===== SOURCE: https://raw.githubusercontent.com/brave/adblock-lists/master/brave-lists/brave-twitch.txt
 ! (all rules already included from earlier sources)
@@ -7107,5 +7087,5 @@ kaufland.cz,kaufland.pl,kaufland.fr#@##onetrust-consent-sdk
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 6024
+! Total unique rules: 6008
 ! Duplicates removed: 9

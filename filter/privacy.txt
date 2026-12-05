@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 04 Dec 2026 01:27:54 UTC
+! Last modified: 05 Dec 2026 01:06:33 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 25 / 25
 !
 ! ===== SOURCE: https://easylist.to/easylist/easyprivacy.txt
-! Commit: 56a0bd8b31aa0d80ac4b08f051e6710404a263b1
+! Commit: ba61774bf7ca682138efce66f946f2508b49c44f
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -64,6 +64,7 @@
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
+.js?analyticsCommon=
 .net/l.gif?
 .no/app/aas/a
 .outbound-links.file-downloads.js
@@ -840,6 +841,7 @@
 /DG/DEFAULT/rest/*
 /dg_measurement_protocol.js
 /dh-analytics-prod/*
+/didomi-unblocker.min.js
 /diffuser.js
 /digital-data-enrichment.min.js
 /discourse-fingerprint_
@@ -1879,12 +1881,12 @@
 /pixel.modern.js
 /pixel.track
 /pixel/email/*$image
+/pixel/ndp.js
 /pixel/nvrwe?
 /pixel/sbs?
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
-/pixel?clientId=
 /pixel?tag=
 /pixel_identifier.js
 /pixel_iframe.php
@@ -5672,6 +5674,7 @@ omni.soundestlink.com$image
 ||oranges88.com^$third-party
 ||orcapia.com^$third-party
 ||oribi.io^$third-party
+||origami-web-visitors.com^$third-party
 ||ositracker.com^$third-party
 ||otoshiana.com^$third-party
 ||ournet-analytics.com^$third-party
@@ -6893,6 +6896,7 @@ omni.soundestlink.com$image
 ||allycode.com^
 ||allycoop.com^
 ||almondbuns.com^
+||almostunited.com^
 ||alohamiles.com^
 ||alongwindedguy.com^
 ||aloofmetal.com^
@@ -7052,6 +7056,7 @@ omni.soundestlink.com$image
 ||birdskeeper.com^
 ||birthdaybelief.com^
 ||biscuitbox.net^
+||bisontanks.com^
 ||biztoolsbrief.com^
 ||blackbelted.com^
 ||blackrednecks.com^
@@ -7073,6 +7078,7 @@ omni.soundestlink.com$image
 ||bluenest.net^
 ||bluepontoons.com^
 ||bluevinebooks.com^
+||bluntscalpel.com^
 ||blushingbeast.com^
 ||blushingbread.com^
 ||boardbumpers.com^
@@ -7168,6 +7174,7 @@ omni.soundestlink.com$image
 ||campcounselor.net^
 ||cannonborough.com^
 ||cannonchange.com^
+||cantpass.com^
 ||canvasandsocks.com^
 ||canyonpizza.net^
 ||capitalopera.com^
@@ -7378,6 +7385,7 @@ omni.soundestlink.com$image
 ||crickball.com^
 ||crimsonmeadow.com^
 ||critictruck.com^
+||crochetboxes.com^
 ||crochetdivas.com^
 ||crookedcreature.com^
 ||crossseasent.com^
@@ -13134,6 +13142,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||run.app/event-tracking-trigger
 ||run.app/events-receiver/get-web-event
 ||run.app/metrics/
+||run.app/tag.js
 ||run.app/track.js
 ||rw.marchex.io^
 ||rybbit-analytics.livecounts.io^
@@ -13546,6 +13555,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||technorati.com/technoratimedia-pixel.js
 ||techtarget.com^*/GetCookiesWithCallback?
 ||techweb.com/beacon/
+||telegram.org/pxl
 ||telemetrics.klaviyo.com^
 ||telemetry.bydata.com^
 ||telemetry.goodlifefitness.com^
@@ -16632,6 +16642,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||hqq.tv/cdn-cgi/trace
 ||html5games.com/event/
 ||htrace.wetvinfo.com^
+||hubspot.com/api/usage-logging/
 ||huggingface.co/js/script.js
 ||hulkshare.com/ajax/tracker.php
 ||hulu.com/metricsconfig
@@ -17275,6 +17286,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||relay-prod.typeracer.com/flags/
 ||relay.fiverr.com^
 ||remarkable.com/api/proxy/marker
+||rentecdirect.com/lib/rentec/analytics
 ||report.senzia.cc^
 ||reports.tunein.com^
 ||researchgate.net/beacon/
@@ -57506,7 +57518,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 @@||realestate.yahoo.co.jp/buy/assets/pages/shared/services/LoggingService.js$~third-party
 @@||rt.rtoaster.jp^$image,domain=ec-store.net
 @@||rtoaster.jp/Rtoaster.js$domain=peachjohn.co.jp|satofull.jp
-@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nitori-net.jp
+@@||rtoaster.jp^$script,domain=cecile.co.jp|ec-store.net|jreastmall.com|lexus.jp|melonbooks.co.jp|nishikawa1566.com|nitori-net.jp
 @@||s.yimg.jp/images/listing/tool/cv/ytag.js$domain=redstoneonline.jp|store-jp.nintendo.com
 @@||s.yjtag.jp/tag.js$script,domain=baseball.yahoo.co.jp|bousai.yahoo.co.jp|soccer.yahoo.co.jp|www.epson.jp
 @@||sail-horizon.com/spm/spm.v1.min.js$script,domain=voguegirl.jp
@@ -57676,7 +57688,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1796332519-3600.patch
+! Diff-Path: ../patches/3/3-s-1796407925-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -149387,6 +149399,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||datahighway-web.fancode.com^
 ||observability.x5.ru^
 ||pixel-pinger.aistrm.net^
 ||ac.avito.ru^
@@ -521028,6 +521041,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||french-stream.net/hists/
 ||ads.x5media.ru/api/v*/pixel/
 ||online-serial.com/stat|
 ||online-serial.com/events|
@@ -529746,6 +529760,10 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! slides broken
+@@||rtoaster.jp^$script,domain=nishikawa1566.com
+! https://github.com/AdguardTeam/AdguardFilters/issues/248893
+@@||miguvideo.com/mgs/websitev3/prd/*/js/fingerprint.js$domain=miguvideo.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248403
 @@||tourism.visitorlando.com^$domain=visitorlando.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248544
@@ -534057,7 +534075,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1796332554-3600.patch
+! Diff-Path: ../patches/3/3-s-1796407948-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -536350,6 +536368,8 @@ mcp.directory##+js(remove-cookie, dotcom_user)
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! slides broken
+! https://github.com/AdguardTeam/AdguardFilters/issues/248893
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248403
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248544
 ! https://x.com/KonoTsuranori/status/2126243309400342533
@@ -926761,6 +926781,8 @@ $app=com.miui.analytics
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! slides broken
+! https://github.com/AdguardTeam/AdguardFilters/issues/248893
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248403
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248544
 ! https://x.com/KonoTsuranori/status/2126243309400342533
@@ -1115866,7 +1115888,6 @@ $removeparam=tduid
 ||prderrordumphsm.samsungcloudsolution.com^
 ||prderrordumpssm.samsungcloudsolution.net^
 ||report.gras.samsungdm.com^
-||us-report.gras.samsungdm.com^
 ||diagmon-policy.samsungdm.com^
 ||analytics.samsungedo.com^
 ||apu.samsungelectronics.com^
@@ -1115966,17 +1115987,10 @@ $removeparam=tduid
 ||g.bing.com^
 ||raka.bing.com^
 ||c.bingapis.com^
-||ecs.nel.measure.office.net.grt.edf.fr^
-||ecs.nel.measure.office.net.edf.fr^
 ||measure.office.net.edgesuite.net^
-||js.monitor.azure.com.homeonair.net^
-||c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net^
-||config.fp.measure.office.com.homeonair.net^
-||upload.fp.measure.office.com.homeonair.net^
-||upload2.fp.measure.office.com.homeonair.net^
+||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
 ||ecs.nel.measure.office.net.homeonair.net^
 ||excelonline.nel.measure.office.net.homeonair.net^
-||exo.nel.measure.office.net.homeonair.net^
 ||m365cdn.nel.measure.office.net.homeonair.net^
 ||onenoteonline.nel.measure.office.net.homeonair.net^
 ||spo.nel.measure.office.net.homeonair.net^
@@ -1116004,9 +1116018,11 @@ $removeparam=tduid
 ||nexusrules.officeapps.live.com^
 ||noc-visio-telemetry.officeapps.live.com^
 ||pgtbr1-excel-telemetry-vip.officeapps.live.com^
+||pgtbr1-powerpoint-telemetry-vip.officeapps.live.com^
 ||pgtbr2-excel-telemetry-vip.officeapps.live.com^
 ||pgtbr2-word-telemetry-vip.officeapps.live.com^
 ||pgtca1-excel-telemetry-vip.officeapps.live.com^
+||pgtca1-word-telemetry-vip.officeapps.live.com^
 ||pgteu1-excel-telemetry-vip.officeapps.live.com^
 ||pgteu1-powerpoint-telemetry-vip.officeapps.live.com^
 ||pgteu1-word-telemetry-vip.officeapps.live.com^
@@ -1116149,6 +1116165,7 @@ $removeparam=tduid
 ||s-ring-fallback.msedge.net^
 ||t-ring.msedge.net^
 ||t-ring-fallback.msedge.net^
+||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^
 ||t-ring-trafficshield.msedge.net^
@@ -1116224,7 +1116241,6 @@ $removeparam=tduid
 ||sam.msn.com^
 ||stjjp.msn.com^
 ||toolbar.msn.com^
-||adsyndication.msn.com.nsatc.net^
 ||diagnostics.office.com^
 ||diagnostics-eudb.office.com^
 ||measure.office.com^
@@ -1116258,6 +1116274,7 @@ $removeparam=tduid
 ||eventservice.trafficmanager.net^
 ||glance-analytics.trafficmanager.net^
 ||hk-tracker.trafficmanager.net^
+||in-asimov-leafs-events-data.trafficmanager.net^
 ||inference-location-livenet.trafficmanager.net^
 ||ir-tracking.trafficmanager.net^
 ||irreverselookuptm.trafficmanager.net^
@@ -1116275,7 +1116292,6 @@ $removeparam=tduid
 ||telemetry-lcp.trafficmanager.net^
 ||tm-analytics-pr.trafficmanager.net^
 ||tm-enrollment-telemetry-datacore.trafficmanager.net^
-||us-mesh-events-data-leafs.trafficmanager.net^
 ||vstelemetry.trafficmanager.net^
 ||watsoncab.trafficmanager.net^
 ||win-global-asimov-leafs-events-data.trafficmanager.net^
@@ -1116483,6 +1116499,8 @@ $removeparam=tduid
 ||in-pnrt-stsdk.vivoglobal.com^
 ||in-prt-stsdk.vivoglobal.com^
 ||in-rt-stsdk.vivoglobal.com^
+||in-st-exappupgrade.vivoglobal.com^
+||in-stsdk.vivoglobal.com^
 ||in-third-appstore.vivoglobal.com^
 ||in-timesync.vivoglobal.com^
 ||in-vcode-api.vivoglobal.com^
@@ -1116569,7 +1116587,6 @@ $removeparam=tduid
 ||ru-pnrt-stsdk.vivoglobal.com^
 ||ru-prt-stsdk.vivoglobal.com^
 ||ru-romsp-unifyconfig.vivoglobal.com^
-||ru-rt-stsdk.vivoglobal.com^
 ||ru-st-exappupgrade.vivoglobal.com^
 ||ru-st-sl.vivoglobal.com^
 ||ru-stsdk.vivoglobal.com^
@@ -1117044,6 +1117061,7 @@ $removeparam=tduid
 ||cloudconf-app-la.heytapmobile.com^
 ||cloudconf-app-lb.heytapmobile.com^
 ||cloudconf-app-lk.heytapmobile.com^
+||cloudconf-app-lu.heytapmobile.com^
 ||cloudconf-app-ly.heytapmobile.com^
 ||cloudconf-app-ma.heytapmobile.com^
 ||cloudconf-app-md.heytapmobile.com^
@@ -1117151,7 +1117169,6 @@ $removeparam=tduid
 ||dhfs-in.oppomobile.com^
 ||dhfs-th.oppomobile.com^
 ||dhfs-vn.oppomobile.com^
-||dhfsf.oppomobile.com^
 ||adx-ads.realmemobile.com^
 ||adx-in-ads.realmemobile.com^
 ||data-ads.realmemobile.com^
@@ -1120435,8 +1120452,6 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X/)
 ! https://github.com/uBlockOrigin/uAssets/issues/34743
 ||analytics.aryplus.tv^
 
-! Merge in resource-abuse.txt
-
 ! https://github.com/uBlockOrigin/uAssets/discussions/35401
 !#if ext_devbuild
 ||optimizely.com/js/$script,redirect=optimizely.js
@@ -1120445,6 +1120460,11 @@ fcportables.com,filecatchers.com##+js(rmnt, script, /'\\x|\^0X/)
 ! merkur.de snowplow tracking
 ||merkur.de/fdn/bootstrap/$script,1p
 ||merkur.de/bi/doop/
+
+! https://github.com/uBlockOrigin/uAssets/issues/35649
+||nuvorel.top/__sr_live/beat
+
+! Merge in resource-abuse.txt
 
 
 ! ===== SOURCE: https://ublockorigin.github.io/uAssets/filters/privacy-removeparam.txt
@@ -1149650,7 +1149670,7 @@ bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 ! Admiral
-birdsandblooms.com,familyhandyman.com,rd.com,thefashionspot.com,thehealthy.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,krem.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
 247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,oregonlive.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com##+js(acs, document.createElement, admiral)
@@ -1150112,5 +1150132,5 @@ x.com##+js(no-xhr-if, /i/api/1.1/flow/viewer.json)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 1131417
-! Duplicates removed: 826752
+! Total unique rules: 1131429
+! Duplicates removed: 826789
