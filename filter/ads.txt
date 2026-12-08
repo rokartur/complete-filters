@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Ads
 ! Description: Combined filter list for the ads category.
-! Last modified: 08 Dec 2026 16:40:39 UTC
+! Last modified: 08 Dec 2026 16:44:43 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 40 / 40
 !
 ! ===== SOURCE: https://easylist.to/easylist/easylist.txt
-! Commit: 999e36b374c85f03a772bb8d1fb29a39a00358d3
+! Commit: 9f0219a7ff7e4ded235d5b5834832f679cd85c74
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -21991,6 +21991,7 @@ browsershots.org#@#.advert_area
 ||canolamonthlyswapping.com^
 ||canopicdrowns.com^
 ||canopidpunkin.com^
+||canplate.com^
 ||canrwhwfhzobw.space^
 ||canseealltheugline.org^
 ||canseldomsulphur.com^
@@ -36559,6 +36560,7 @@ browsershots.org#@#.advert_area
 ||kfocxyufqeoyw.online^
 ||kfphcdwvqtn.com^
 ||kfqbfenhkmizx.space^
+||kfqgypukpmhdp.space^
 ||kfqmlaniiddgw.online^
 ||kfrvhjpthtddk.site^
 ||kfrzhoocdnibu.site^
@@ -45298,6 +45300,7 @@ browsershots.org#@#.advert_area
 ||pogvmflmokkjh.website^
 ||pogyperry.cfd^
 ||poidampish.com^
+||pointiii.com^
 ||pointingdowry.com^
 ||pointless-plenty.com^
 ||pointroll.com^
@@ -50850,6 +50853,7 @@ browsershots.org#@#.advert_area
 ||sncvjrxcvfkkf.site^
 ||sncyt.com^
 ||sncyybkodgjxz.website^
+||sndpyfhissnoo.site^
 ||sneakedbiopsy.com^
 ||sneakerorblike.com^
 ||sneakintriguecasting.com^
@@ -372055,6 +372059,11 @@ zycrypto.com##.clickout-banner-regular_native_box
 !
 ! trybox.app players: ad popups the upstream lists miss.
 *$popup,domain=vidcore.org
+!
+! X / Twitter: promoted posts in Home, TweetDetail and Search, Premium upsells.
+twitter.com,x.com##a[href="/i/premium_sign_up"]
+twitter.com,x.com##section:has(a[href="/i/premium_sign_up"])
+||api.x.com/graphql/*/usePremiumPaywallOnLoadMutation
 
 
 ! ===== SOURCE: local:manual-allowlist.txt
@@ -372074,7 +372083,7 @@ zycrypto.com##.clickout-banner-regular_native_box
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 280252
-! Duplicates removed: 395520
+! Total unique rules: 280259
+! Duplicates removed: 395524
 ! Covered by parent domain: 24361
 ! Kept by an earlier category: 0
