@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Anti Adblock
 ! Description: Combined filter list for the anti-adblock category.
-! Last modified: 08 Dec 2026 16:44:57 UTC
+! Last modified: 08 Dec 2026 17:03:44 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 11 / 11
@@ -249,7 +249,6 @@ koolhydraatarmerecepten.info##body > [style^="z-index: 1000000; "]
 ||mundanepollution.com^
 ||mutualhappy.com^
 ||nebulousamusement.com^
-||notconscious.com^
 ||nutritiousbean.com^
 ||objectsnetwork.com^
 ||observantice.com^
@@ -905,6 +904,7 @@ bigpuzzle.ru##td[valign="top"][width="240px"][height="600"]
 ||avito.ru^*/some-pretty-script.js
 ||buhgalter.com.ua^*/blocker.
 ||buhgalter911.com^*/blocker.
+||code.piano.io/api/tinypass.min.js$domain=delfi.lv
 ||fainaidea.com/wp-content/uploads/*/*?ver=$script,stylesheet,domain=fainaidea.com
 ||fairtop.in/template/js/fdetect.js
 ||gamemag.ru/assets/*/js.cookie.js
@@ -3697,12 +3697,29 @@ yafud.pl#@#.adsbygoogle, #adsense_banner_top
 ! https://github.com/AdguardTeam/Scriptlets/issues/482
 ! TODO: remove this when the new MV2 extension is released, current version is 5.1.62
 !+ PLATFORM(ext_chromium)
+!#if (adguard_ext_safari || adguard_app_ios)
+! In all results
+[$path=/images]ya.ru,yandex.*#$?#.RelatedImages [style="max-width: 100%; max-height: 250px;"] { remove: true; }
+! When open a specific image
+ya.ru,yandex.*#$?#div[class^="ImagesViewer-"][style^="height:"] { remove: true; }
+!#endif
 !
 ! Yandex.Maps
 !
 ! Yandex.Music
 !
 ! Yandex.Pogoda
+!#if (adguard_app_ios || adguard_ext_safari)
+yandex.*##div[class^="MainPage_topBlockWithMoney_"]
+yandex.*##li[class^="AppForecastMoney_wrap_"]
+yandex.*##article[class^="AppMoney_wrap_"]
+yandex.*#%#//scriptlet('abort-on-property-write', 'ctxScript')
+dzen.ru###money-ecom
+[$path=/^\/$|\/\?/]dzen.ru#%#//scriptlet('abort-on-property-read', 'Object.prototype.renderData')
+dzen.ru##.adv-ecom
+yandex.*#%#//scriptlet('prevent-eval-if', 'Id":"R-I')
+yandex.*#%#//scriptlet('json-prune', 'rtb')
+!#endif
 ! TODO: remove after releasing new AdGuard 2.0 for Safari
 ! Breaks Yandex Mail in Safari due to a bug
 !+ NOT_PLATFORM(ext_safari)
@@ -3727,6 +3744,7 @@ yafud.pl#@#.adsbygoogle, #adsense_banner_top
 !
 ! Yandex.Translate
 !+ PLATFORM(ext_safari)
+translate.yandex.*##.page > div.side-block:has(> div[id] > div[class] div[id*="R-I-"][class])
 !
 ! Yandex.Realty
 !
@@ -3771,6 +3789,10 @@ yafud.pl#@#.adsbygoogle, #adsense_banner_top
 ! https://github.com/AdguardTeam/AdguardFilters/issues/81066
 !
 ! echo.msk.ru
+!#if (adguard_app_android)
+echo.msk.ru#?#div[data-role="header"] + div.sidebar > div[id^="adv_"]:upward(1)
+echo.msk.ru#$?#span > div[role]:has(> div[class] > section.content) { margin-top: 0 !important; }
+!#endif
 !
 ! livejournal.com, razlozhi.ru
 ! LiveJournal blogs with separate domains
@@ -3919,6 +3941,10 @@ skegnessstandard.co.uk,sunderlandecho.com,blackpoolgazette.co.uk,derbyshiretimes
 ! START: Sourcepoint
 ! cyclingnews.com,pcgamer.com,eurogamer.pt,bikeperfect.com,loudersound.com,guitarworld.com,creativebloq.com,musicradar.com#%#//scriptlet("abort-on-property-read", "_sp_.mms.startMsg")
 ! https://github.com/AdguardTeam/AdguardFilters/issues/37394
+!#if (adguard_ext_firefox || adguard_ext_opera || adguard_ext_edge || adguard_ext_safari)
+neowin.net#$#body > div[id^="sp_"] { display: none!important; }
+neowin.net#$#body > div[class^="sp_"] { display: none!important; }
+!#endif
 !+ NOT_OPTIMIZED
 !#if (adguard_app_ios || adguard_ext_android_cb)
 !#safari_cb_affinity(general)
@@ -3932,6 +3958,12 @@ skegnessstandard.co.uk,sunderlandecho.com,blackpoolgazette.co.uk,derbyshiretimes
 !#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/164212
 ! Conflict between generichide exception modifiers and generic cosmetic rules.
+!#if (adguard_app_ios || adguard_ext_android_cb)
+!#safari_cb_affinity(general)
+livescience.com##.van_taboola
+livescience.com##.ad-unit
+!#safari_cb_affinity
+!#endif
 ! END: Sourcepoint
 !
 ! Piano / TinyPass
@@ -4079,7 +4111,9 @@ fosspost.org,portalvirtualreality.ru,pingvin.pro,bonobono.com,curbsideclassic.co
 ! In the case if DNS filtering is enabled
 ! TODO: remove rules with "TrustedScriptURL" when this issues will be fixed - https://github.com/AdguardTeam/Scriptlets/issues/514
 !+ PLATFORM(windows, mac, android, cli)
+u.gg,tapology.com,onlineradiobox.com,baseball-reference.com,vsco.co,flightsim.to,latribuna.hn,forums.hfboards.com,online-python.com,neowin.net,globe.adsbexchange.com,box.live,aerowitter.com,aerolla.net,wenxuecity.com,newrepublic.com,fragrantica.*,flightaware.com,boingboing.net,chosic.com,emojipedia.org,camelcamelcamel.com,adsoftheworld.com,flightconnections.com,smithsonianmag.com,thenation.com,lse.co.uk,knowt.com,gamerescape.com,myabandonware.com,androidheadlines.com,phoronix.com,virtualpiano.net,creaders.net,baeldung.com,titantv.com,thisisanfield.com,mouse-sensitivity.com,hostednovel.com,getemoji.com,concertarchives.org#%#(()=>{void 0===window.TrustedScriptURL&&(window.TrustedScriptURL=()=>{});})();
 !+ PLATFORM(ext_ff)
+u.gg,tapology.com,onlineradiobox.com,baseball-reference.com,vsco.co,flightsim.to,latribuna.hn,forums.hfboards.com,online-python.com,neowin.net,globe.adsbexchange.com,box.live,aerowitter.com,aerolla.net,wenxuecity.com,newrepublic.com,fragrantica.*,flightaware.com,boingboing.net,chosic.com,emojipedia.org,camelcamelcamel.com,adsoftheworld.com,flightconnections.com,smithsonianmag.com,thenation.com,lse.co.uk,knowt.com,gamerescape.com,myabandonware.com,androidheadlines.com,phoronix.com,virtualpiano.net,creaders.net,baeldung.com,titantv.com,thisisanfield.com,mouse-sensitivity.com,hostednovel.com,getemoji.com,concertarchives.org#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{void 0===window.TrustedScriptURL&&(window.TrustedScriptURL=()=>{});})();')
 !#if (adguard_app_ios || adguard_ext_android_cb || adguard_ext_safari)
 !#safari_cb_affinity(general,privacy)
 u.gg,tapology.com,onlineradiobox.com,baseball-reference.com,vsco.co,flightsim.to,latribuna.hn,forums.hfboards.com,online-python.com,neowin.net,globe.adsbexchange.com,box.live,aerowitter.com,aerolla.net,wenxuecity.com,newrepublic.com,fragrantica.*,pc-builds.com,flightaware.com,boingboing.net,emojipedia.org,camelcamelcamel.com,adsoftheworld.com,flightconnections.com,smithsonianmag.com,thenation.com,lse.co.uk,knowt.com,gamerescape.com,myabandonware.com,androidheadlines.com,phoronix.com,virtualpiano.net,creaders.net,baeldung.com,titantv.com,thisisanfield.com,mouse-sensitivity.com,hostednovel.com,getemoji.com,concertarchives.org#@#.banner-ad-container
@@ -4136,6 +4170,7 @@ futureaudiophile.com#@#.ad_slot
 peacocktv.com#@#.adsbox
 tinhte.vn#@#.ad-unit:not(.textads)
 madarascans.com#@#.ad-slot
+techaholic.gr$$script:contains(detect-message)
 @@||static.purexbox.com/javascript/popunder2.js
 @@||wotinspector.com/static/prebid.js
 bilibili.com#@#a[href*="cm.bilibili.com"][data-target-url]:not([data-target-url*=".bilibili.com/"])
@@ -4146,8 +4181,15 @@ bilibili.com#@#a[href*="cm.bilibili.com"][data-target-url]:not([data-target-url*
 @@||gamebrew.org/images/misc/yzfdmoan23.js
 @@||ads.twitcasting.tv/js/env_test/ads.js
 @@||androidacy.com/downloads/$generichide
+chefkoch.de$@$script[tag-content="Flags.networkListener"][min-length="20000"][max-length="150000"]
 radiopotok.ru$$script[tag-content="ga('send', 'event', 'AdBlock',"][max-length="1650"]
+venge.io/905193.json$replace=/"name":"Support"\,"tags":\["DesktopOnly"]\,"enabled":true\,/"name":"Support"\,"tags":\["DesktopOnly"]\,"enabled":false\,/,domain=venge.io
 washingtonpost.com$$script[wildcard="*TWP.abchecker*_0x*"][min-length="25000"][max-length="35000"]
+||abcya.com/client/main-*.js$script,replace=/\,n.src=s.ri.adDetect//
+||st1.kp.yandex.net/js/main.js$replace=/t._state=true;t._adbType=e;/t._state=false;t._adbType=null;/
+||thehouseofportable.com/download/js.js$replace=/(!!\[\]\);if)\(!_0x[\s\S]*?\)/\$1(true)/
+||thehouseofportable.com/download/js.js$replace=/(\('\?id=bcn[\s\S]*?else{var _0x[\s\S]*?)=await _0x[\s\S]*?\(\)/\$1=false/
+||zeelandnet.nl/static/js/footer.*.js$replace=/(=new Request\(")https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js(")/\$1\$2/
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/244734
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
@@ -4171,6 +4213,7 @@ statesville.com,wacotrib.com#@#.adContent
 ! https://github.com/AdguardTeam/AdguardFilters/issues/179123
 !+ NOT_PLATFORM(ext_ff)
 !+ PLATFORM(ext_ff)
+th.gl#%#//scriptlet('trusted-create-element', 'head', 'script', '', '(()=>{let t;const e={apply:(e,o,c)=>{try{const r=c[0],l=c[1];let y;try{y=t?.getNitroStateValue()}catch{return Reflect.apply(e,o,c)}if(y&&"object"==typeof r&&null!==r&&1===Object.keys(r).length&&"number"==typeof Object.values(r)[0]&&"object"==typeof l&&null!==l&&(n=l,Object.values(n).some((t=>{if("function"==typeof t&&t.toString().includes("]:!0}"))return!0})))){const[t]=Object.keys(r);void 0!==t&&Reflect.set(r,t,y+1)}}catch(t){}var n;return Reflect.apply(e,o,c)}};window.Object.is=new Proxy(window.Object.is,e);const o={apply:(e,o,c)=>{try{const e=c[0],o=c[1];!t&&e&&o&&"object"==typeof e&&"Module"===e[Symbol.toStringTag]&&"string"==typeof o&&"NitroScript"===o&&(t=e)}catch(t){}return Reflect.apply(e,o,c)}};window.Object.defineProperty=new Proxy(window.Object.defineProperty,o)})();')
 ! https://github.com/AdguardTeam/AdguardFilters/issues/204525
 !
 ! iqiyi.com
@@ -4184,6 +4227,9 @@ statesville.com,wacotrib.com#@#.adContent
 ! https://github.com/AdguardTeam/AdguardFilters/issues/14731
 ! m.iqiyi.com#%#//scriptlet("set-constant", "QiyiPlayerLoader.Package.ad.adPlayerId", "") - doesn't work probably due to scriptlet bug
 ! sports.iqiyi.com#%#//scriptlet("set-constant", "Object.prototype.adPlayerId", "")
+||cupid.iqiyi.com/mixer?$replace=/"adSlots"/"no_ads"/
+||cupid.iqiyi.com/mixer?$jsonprune=\$..[adSlots]
+||iqiyi.com/show2?e=$replace=/(<VAST[\s\S]*?>)[\s\S]*<\/VAST>/\$1<\/VAST>/,important,domain=iqiyi.com
 ||data.video.iqiyi.com/videos/other/*$xmlhttprequest,~third-party,badfilter
 !+ NOT_PLATFORM(ios, ext_android_cb, ext_safari)
 !#safari_cb_affinity(general)
@@ -4204,8 +4250,11 @@ statesville.com,wacotrib.com#@#.adContent
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ PLATFORM(ext_ff, ext_opera)
+savevideo.me#$#.max_bl > tbody > tr > .max_bl_right > [class][style^="width:95%;"] { position: absolute!important; left: -3000px!important; }
 !+ PLATFORM(ext_ff, ext_opera)
+savevideo.me#$#.max_bl > tbody > tr > .max_bl_right > [class][style^="width: 95%;"] { position: absolute!important; left: -3000px!important; }
 !+ PLATFORM(ext_ff, ext_opera)
+savevideo.me#$#[id^="ads_notice_"] { position: absolute!important; left: -3000px!important; }
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -5173,6 +5222,7 @@ kurier.de,frankenpost.de,echo-online.de#@#.banner_ad_full
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/100714
 !+ NOT_PLATFORM(ext_ff)
+/main.*.es6.min.js$replace=/Air\.import\("module\.page"\)/Air\.import\(""\)/,domain=dtf.ru|vc.ru
 !
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/94988
@@ -5187,6 +5237,7 @@ duolingo.com#@#ins.adsbygoogle[data-ad-client]
 !#safari_cb_affinity
 !
 ! Adback
+vladan.fr$$script[tag-content="svg .adback-shape"][min-length="94000"][max-length="102000"]
 !#if (adguard_ext_safari || adguard_app_ios || adguard_ext_android_cb)
 !#safari_cb_affinity(general)
 @@||cas.criteo.com/delivery/ajs.php$domain=vladan.fr
@@ -5488,7 +5539,7 @@ sanalkurs.net###toast-container > .toast-error[aria-live="assertive"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 4087
+! Total unique rules: 4129
 ! Duplicates removed: 3015
 ! Covered by parent domain: 7
-! Kept by an earlier category: 4499
+! Kept by an earlier category: 4457

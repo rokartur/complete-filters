@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 08 Dec 2026 16:44:55 UTC
+! Last modified: 08 Dec 2026 17:03:42 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -5856,6 +5856,7 @@ marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/25529
 ! Rules to block cookie notice on "amp" websites on Safari
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
+google.ad,google.ae,google.al,google.am,google.as,google.at,google.az,google.ba,google.be,google.bf,google.bg,google.bi,google.bj,google.bs,google.bt,google.by,google.ca,google.cat,google.cd,google.cf,google.cg,google.ch,google.ci,google.cl,google.cm,google.cn,google.co.ao,google.co.bw,google.co.ck,google.co.cr,google.co.id,google.co.il,google.co.in,google.co.jp,google.co.ke,google.co.kr,google.co.ls,google.co.ma,google.co.mz,google.co.nz,google.co.th,google.co.tz,google.co.ug,google.co.uk,google.co.uz,google.co.ve,google.co.vi,google.co.za,google.co.zm,google.co.zw,google.com,google.com.af,google.com.ag,google.com.ai,google.com.ar,google.com.au,google.com.bd,google.com.bh,google.com.bn,google.com.bo,google.com.br,google.com.bz,google.com.co,google.com.cu,google.com.cy,google.com.do,google.com.ec,google.com.eg,google.com.et,google.com.fj,google.com.gh,google.com.gi,google.com.gt,google.com.hk,google.com.jm,google.com.kh,google.com.kw,google.com.lb,google.com.ly,google.com.mm,google.com.mt,google.com.mx,google.com.my,google.com.na,google.com.nf,google.com.ng,google.com.ni,google.com.np,google.com.om,google.com.pa,google.com.pe,google.com.pg,google.com.ph,google.com.pk,google.com.pr,google.com.py,google.com.qa,google.com.sa,google.com.sb,google.com.sg,google.com.sl,google.com.sv,google.com.tj,google.com.tr,google.com.tw,google.com.ua,google.com.uy,google.com.vc,google.com.vn,google.cv,google.cz,google.de,google.dj,google.dk,google.dm,google.dz,google.ee,google.es,google.fi,google.fm,google.fr,google.ga,google.ge,google.gg,google.gl,google.gm,google.gp,google.gr,google.gy,google.hn,google.hr,google.ht,google.hu,google.ie,google.im,google.iq,google.is,google.it,google.je,google.jo,google.kg,google.ki,google.kz,google.la,google.li,google.lk,google.lt,google.lu,google.lv,google.md,google.me,google.mg,google.mk,google.ml,google.mn,google.ms,google.mu,google.mv,google.mw,google.ne,google.nl,google.no,google.nr,google.nu,google.pl,google.pn,google.ps,google.pt,google.ro,google.rs,google.ru,google.rw,google.sc,google.se,google.sh,google.si,google.sk,google.sm,google.sn,google.so,google.sr,google.st,google.td,google.tg,google.tk,google.tl,google.tm,google.tn,google.to,google.tt,google.vg,google.vu,google.ws###amp-cookie-hint
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/54351
 !
@@ -5975,6 +5976,7 @@ marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 ! #%#//scriptlet('prevent-setTimeout', 'f.parentNode.removeChild(f)', '100')
 ! fundingchoicesmessages.google.com
 ! For apps
+||fundingchoicesmessages.google.com^$app=com.accordion.pro.camera|ru.photostrana.mobile|com.photo.android.camera|com.finallevel.radiobox
 ! https://github.com/AdguardTeam/AdguardFilters/issues/176118
 !
 ! ###sliding-popup
@@ -6041,9 +6043,20 @@ marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 !
 ! causes auto-reload loop
 !onfy.de#%#//scriptlet('trusted-set-cookie-reload', 'onfy_consents', 'necessary%3Dunbedingt_erforderliche_cookies%26targeting%3D%26functional%3D%26performance%3D')
+thefashionspot.com$$script:contains(consentKnown)
+||cdn.privacy-mgmt.com^$app=com.badoo.mobile|uk.co.thetimes|com.flightconnections
+wijnbeurs.nl$$script:contains(cookieRequest)
+doka.guide$$div[class="cookie-notification"]
+||france24.com/build/js/video-player.*.js$replace=/this.loadConsentNotice/this.loadVideo/
+||usercentrics.eu^$app=com.ashampoo.droid.optimizer
 
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245277
+!#if (ext_ublock)
+supermemo.com#$#body > div:has(> div#consent) { display: none !important; }
+supermemo.com#$#body > div:has(> div#consent) + div.modal-backdrop { display: none !important; }
+supermemo.com#$#body { overflow: auto !important; padding-right: 0 !important; }
+!#endif
 !
 ! Hearst Television Inc / Hearst Properties Inc
 !
@@ -6064,20 +6077,29 @@ marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/23706
 ! Fixes embedded content
 !+ PLATFORM(windows, mac, android, cli, ios, ext_safari)
+moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#(()=>{window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll('.embed-container > [data-blocked-by-rodoguard="true"]').forEach((e=>{const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase(),a=e.attributes;if(!t||!r)return;const o=document.createElement(r);if(o.setAttribute("src",t),"iframe"===r&&a.length)for(const e of a)"src"!==e.name&&"data-blocked-by-rodoguard"!==e.name&&o.setAttribute(e.name,e.value);e.replaceWith(o)}))}));})();
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/210395
+!#if (ext_ublock)
+combi.de#$#body { overflow: auto !important; }
+combi.de#$?#.cookie-dialog { remove: true; }
+!#endif
 !
 ! metaratings
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/195498
 ! https://github.com/AdguardTeam/AdguardFilters/issues/184455
 !+ PLATFORM(ext_ublock)
+all-inkl.com#$?##ai-hinweis { remove: true; }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/227038
 !+ NOT_OPTIMIZED
+||ertflix.gr^$referrerpolicy=origin
 ! https://github.com/AdguardTeam/AdguardFilters/issues/214147
 !+ NOT_OPTIMIZED
+||nutraxin.com.tr^$referrerpolicy=origin
 ! https://github.com/AdguardTeam/AdguardFilters/issues/181186
 !+ NOT_OPTIMIZED
+||shiftdelete.net^$referrerpolicy=origin
 ! https://github.com/AdguardTeam/AdguardFilters/issues/180435
 ! https://github.com/AdguardTeam/AdguardFilters/issues/207278
 ! https://github.com/AdguardTeam/AdguardFilters/issues/176447
@@ -6088,6 +6110,7 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 ! aida64
 ! https://github.com/AdguardTeam/AdguardFilters/issues/172559
 !+ PLATFORM(ios)
+store.steampowered.com##body .cookiepreferences_popup
 ! G/O Media / g-omedia.com and similar
 !
 ! START: Yandex
@@ -6104,19 +6127,42 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !
 ! adguard - cookies
 ! https://github.com/AdguardTeam/AdguardFilters/issues/175959
+!#if (adguard_app_ios || adguard_ext_safari)
+bayernportal.de#$#body > div.overflow-hidden { display: none !important; }
+bayernportal.de#$#div[id="cookieConsentOverlay"] { display: none !important; }
+bayernportal.de#$#body[class] { overflow: auto !important; }
+!#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/172738
 !+ PLATFORM(windows, mac, android, cli)
+shop.app#?#section[data-section-name="cookie-active-consent-notice"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/167649
+!#if (adguard_app_ios)
+ajc.com#%#//scriptlet('remove-class', 'tp-scroll-prevented', 'html')
+ajc.com#%#//scriptlet('remove-class', 'tp-body-scroll-prevented', 'body')
+!#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/163230
+!#if (ext_ublock)
+pizzafan.gr#$#.modal-backdrop { display: none !important; }
+pizzafan.gr#$##accept_cook { display: none !important; }
+pizzafan.gr#$#body { overflow: visible !important; }
+!#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/158056
 !+ PLATFORM(ios)
+cimri.com##div[class^="CookiePolicy_"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/151174
+!#if (adguard_app_ios || adguard_app_android)
+belsta.ua#$##cookies-panel { display: none !important; }
+belsta.ua#$#.backdrop { display: none !important; }
+belsta.ua#$#body { overflow: auto !important; height: unset !important; }
+!#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/140449
 !+ PLATFORM(windows, mac, android, cli, ext_chromium)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/179384
 !+ PLATFORM(windows, mac, android, cli)
+darkreading.com#?##onetrust-consent-sdk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/103888
 !+ PLATFORM(windows, mac, android, cli)
+ozerki.ru#?#.cookie_accept
 ! jimdosite.com is site constructor. The rule applied to subdomains
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/84273
@@ -6144,7 +6190,11 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !
 !
 !
+!#if (adguard_app_ios || adguard_ext_android_cb || adguard_app_android)
+hsbc.com.tr,advantage.com.tr##.new-cookie
+!#endif
 !
+web.de,gmx.net,gmx.at$$script:contains(redirectToInterceptionPage):contains(/^(?=.{0,2500}$).*/s)
 !
 !
 !
@@ -6394,6 +6444,7 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ PLATFORM(windows)
+google.com###cookieBar
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -6403,9 +6454,11 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ PLATFORM(ios, ext_android_cb)
+medium.com##body > div:not([class]):not([id]) > div.o.kt
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
+fishki.net###privacypolicy
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -6417,8 +6470,10 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !+ NOT_OPTIMIZED
 ! https://github.com/AdguardTeam/AdguardFilters/issues/75585#issuecomment-811823586
 !+ PLATFORM(ext_safari)
+x.com,twitter.com#?##layers div[class^="css-"] div[dir] > a[href$="/rules-and-policies/twitter-cookies"]:upward(2)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/69173
 !+ PLATFORM(ios, ext_android_cb, ext_safari)
+~www.expo-ip.com,expo-ip.com##.modal-backdrop
 !+ NOT_OPTIMIZED
 !+ NOT_PLATFORM(ios, ext_android_cb)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/58392
@@ -6438,16 +6493,21 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !+ NOT_OPTIMIZED
 ! https://github.com/AdguardTeam/AdguardFilters/issues/45219
 !+ PLATFORM(ios, ext_android_cb)
+matchtv.ru##.cookie-notice
 !+ NOT_PLATFORM(ext_ff, ext_opera, ios, ext_android_cb, ext_safari)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/45345
 !+ PLATFORM(ios, ext_android_cb)
+||consent.express.de^$domain=express.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/40427
 !+ PLATFORM(ios)
+dominos.de##.DE_v1 div[role="alertdialog"]
 !+ NOT_PLATFORM(ios, ext_android_cb, ext_opera, ext_ublock, ext_ff)
 !+ NOT_PLATFORM(ios, ext_android_cb, ext_opera, ext_ublock, ext_ff)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/29104
 !+ PLATFORM(ios)
+nomanssky.com##.cli-show
 !+ PLATFORM(ios, ext_safari)
+/wp-content/*.js$script,domain=tecsafe.de|noobguides.de|wagenheber24.de|indibit.de|der-windows-papst.de|technikshavo.de|emojiszumkopieren.de|vampster.com
 ! NOTE: Specific basic end ⬆️
 ! !SECTION: Cookies - Specific basic
 !
@@ -6480,6 +6540,7 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 ! TODO: remove the hints, JS rule when the issue is fixed - https://github.com/AdguardTeam/Scriptlets/issues/407
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
 !+ PLATFORM(windows, mac, android, cli, ios, ext_safari)
+akinator.com,journaldunet.com,linternaute.com,lachainemeteo.com,journaldesfemmes.fr,lefigaro.fr#%#(()=>{document.addEventListener('DOMContentLoaded',()=>{if("undefined"!=typeof localStorage)try{if(!localStorage.getItem("_pubcid")){var b=new MutationObserver(function(){var a=document.querySelector("#appconsent > iframe");a&&a.contentDocument&&(a=a.contentDocument.querySelector(".button__acceptAll"))&&(b.disconnect(),a.click())});b.observe(document,{childList:!0,subtree:!0,attributes:!0});setTimeout(function(){b.disconnect()},1E4)}}catch(a){}})})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/170168
 ! TODO: use trusted-click-element scriptlet when issues below are fixed
 ! Fix 'trusted-click-element' — Cloudflare captcha is broken when >>> combinator is used - https://github.com/AdguardTeam/Scriptlets/issues/491
@@ -6494,10 +6555,12 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/178161
 ! https://github.com/AdguardTeam/AdguardFilters/issues/156057
 !+ PLATFORM(android, ios)
+wetter.com#%#//scriptlet('trusted-click-element', 'div[class^="sc-"] > button.primary')
 ! TODO: rewrite and move to top when https://github.com/AdguardTeam/Scriptlets/issues/284 is resolved
 ! https://github.com/AdguardTeam/AdguardFilters/issues/186661
 ! https://github.com/AdguardTeam/CoreLibs/issues/1904
 !+ PLATFORM(windows, mac, android, cli)
+gxr.world#%#(()=>{if("adoptedStyleSheets"in document)try{const t=new CSSStyleSheet;t.replaceSync("#cc--main { display: none !important; } html:not(#style_important) { overflow-y: auto !important; }"),document.adoptedStyleSheets=[...document.adoptedStyleSheets,t]}catch(t){}})();
 ! https://github.com/AdguardTeam/AdguardFilters/issues/143411
 ! Eika bank sites
 ! Note: remove these rules if you find incorrect blocking
@@ -6517,6 +6580,10 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 ! For desktop
 ! For mobile
 ! The same as rules above but without "www.", due to this issue - https://github.com/AdguardTeam/AdguardForiOS/issues/1897
+!#if (adguard_app_ios || adguard_ext_safari)
+google.*#%#//scriptlet('trusted-click-element', 'body > div > div div.GzLjMd > button + button[id="L2AGLb"] > div.QS5gu', '', '1000')
+google.*#%#//scriptlet('trusted-click-element', 'body > div > div div.IKl7Q button[id="L2AGLb"] > div.QS5gu', '', '1000')
+!#endif
 ! TODO: remove the following rule if scriptlet v1.9.57 is available in AdGuard for iOS.
 ! Navigation to images in Google search is broken when the value 'CAESHA' is used, so it's necessary to use the real value
 ! Rules below causes that settings are not saved - https://github.com/AdguardTeam/AdguardFilters/issues/161778#issuecomment-1727832192
@@ -6532,6 +6599,9 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !
 ! SECTION: Cookies - Specific rules (HTML)
 !
+loteriakozel.pl$$div[id="cookies_modal"]
+imi-online.de$$div[id="mbmcookie"]
+m.timesofindia.com,m-timesofindia-com.cdn.ampproject.org$$amp-consent
 ! NOTE: Specific rules (HTML) end ⬆️
 ! !SECTION: Cookies - Specific rules (HTML)
 !
@@ -6540,7 +6610,57 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 ! SECTION: Cookies - Specific rules (replace)
 !
 !
+||loewenbraeukeller.com^$replace=/type="text\/plain" data-usercentrics/type="text\/javascript" data-usercentrics/,document
 !
+||pcformat.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||abczdrowie.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||autocentrum.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||autokult.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||dobreprogramy.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||fotoblogia.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||gadzetomania.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||jastrzabpost.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||komorkomania.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||money.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||o2.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||parenting.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||polygamia.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||pudelek.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||pysznosci.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||vibez.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||vpolshchi.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||wp.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
+||ipolska24.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||jastrzabpost.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||pysznosci.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||genialne.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||deliciousmagazine.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||std.wpcdn.pl/wpjslib*/*/wpjslib-sgap-chunk-notification.js$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//
+||vpolshchi.pl/$replace=/return .\.isVendorAllowed\(.\)&&.\.filter\(.=>.\.isPurposeAllowed\(.\)\)\.length===.\.length/return/,script
+||o2.pl/$replace=/return .\.isVendorAllowed\(.\)&&.\.filter\(\(function\(.\){return .\.isPurposeAllowed\(.\)\}\)\)\.length===.\.length/return/,script
+||abczdrowie.pl/$replace=/return .\.isVendorAllowed\(.\)&&.\.filter\(\(function\(.\){return .\.isPurposeAllowed\(.\)\}\)\)\.length===.\.length/return/,script
+||pudelek.pl/$replace=/return .\.isVendorAllowed\(.\)&&.\.filter\(\(function\(.\){return .\.isPurposeAllowed\(.\)\}\)\)\.length===.\.length/return/,script
+||wp.pl/$replace=/return .\.isVendorAllowed\(.\)&&.\.filter\(\(function\(.\){return .\.isPurposeAllowed\(.\)\}\)\)\.length===.\.length/return/,script
+||wp.pl/$replace=/return .\.isVendorAllowed\(.\)&&.\.filter\(.=>.\.isPurposeAllowed\(.\)\)\.length===.\.length/return/,script
+||wp.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||o2.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||pudelek.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||abczdrowie.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||parenting.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||open.fm/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||vibez.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||polygamia.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||dobreprogramy.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||vpolshchi.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"Я ПРИЙМАЮ ТА ПЕРЕХОДЖУ НА ".*//,script
+||gadzetomania.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||komorkomania.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||fotoblogia.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||autokult.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||money.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||autocentrum.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||pcformat.pl/$replace=/(\n|"use strict";)\((window\._|self\.webpackChunk)_proto_[\s\S]*?"(AKCEPTUJ|Akceptuj).[\s\S]*?(I PRZECHODZ|i przechodz).[\s\S]*?(SERWISU|serwisu)".*//,script
+||embed.dugout.com/v*/wpmedia.js$replace=/((.|this)\.get_gdpr\((.|this)\.run\.bind\((.|this)\)\))/\$1\,\$2\.run\.call\(\$2\)/,domain=sportowefakty.wp.pl
+||embed.dugout.com/v*/wpmedia.js$replace=/.\.get_gdpr\(\(function\(\)\{return (.\.run\(\))\}\)\)/\$1/,domain=sportowefakty.wp.pl
 ! NOTE: Specific rules (replace) end ⬆️
 ! !SECTION: Cookies - Specific rules (replace)
 !
@@ -6551,14 +6671,18 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 !
 !+ NOT_OPTIMIZED
 !+ PLATFORM(windows, mac, android, cli, ios) NOT_OPTIMIZED
+adguard.info,adguard.com,adguard.app##.hello_from_adguard_annoyances_apps
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_ublock) NOT_OPTIMIZED
 ! Detect of using AdGuard products
 !+ PLATFORM(windows, mac, android, cli, ios) NOT_OPTIMIZED
+adguard.info,adguard.com,adguard.app##.hello_from_adguard_apps
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_ublock) NOT_OPTIMIZED
 ! Detect HTTPS filtering
 !+ PLATFORM(windows, mac, android, cli) NOT_OPTIMIZED
+||https-filtering-check.adtidy.org^
 ! Detect Advanced Protection of AdGuard for iOS
 !+ PLATFORM(ios) NOT_OPTIMIZED
+adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_ios { display: none !important; }
 !
 !
 
@@ -6574,6 +6698,7 @@ laroche-posay.ru#@#.cookies-popup:not(#style_important)
 ! When request is blocked then there is an error "Unexpected token / in JSON at position 0"
 ! It's loaded by cdn.cookielaw.org/scripttemplates/otSDKStub.js, so it should be only unblocked on websites for which this script is unblocked
 !+ NOT_OPTIMIZED PLATFORM(windows, mac, android, cli)
+||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248458
@@ -6646,6 +6771,7 @@ briefing.com#@##CookiePolicy
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246670
 @@||wefashion.com/on/demandware.static/*/js/cookieBanner.js$domain=wefashion.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246446
+||befrank.nl^$referrerpolicy=origin
 @@||consent.cookiebot.eu/uc.js$domain=befrank.nl
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246386
 @@||websight.co.il/wp-content/themes/company-theme/assets/js/modules/cookieBanner.js$domain=websight.co.il
@@ -7352,6 +7478,7 @@ oncf-voyages.ma#@#.cookieContainer
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218498
 ! TODO: Remove when this issue is fixed - https://github.com/AdguardTeam/CoreLibs/issues/2042
 !+ PLATFORM(windows, mac, android, cli)
+||cdn-cookieyes.com/client_data/*.js$script,redirect=noopjs,domain=planhub.ca
 ! ups.com - empty page
 @@||cdn.cookielaw.org/consent/$domain=ups.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/218570
@@ -8441,6 +8568,7 @@ channel4.com#@##cookie-consent-banner
 channel4.com#@#.cookie-banner:not(body):not(html)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/181026
 @@||consent.cookiebot.com/uc.js$domain=abinbevefes.ru
+||abinbevefes.ru^$referrerpolicy=origin
 ! https://github.com/uBlockOrigin/uAssets/issues/24060
 ! Video player doesn't work if cookie notice is not accepted
 @@||static.fastcmp.com/fast-cmp-stub.js$domain=lephoceen.fr
@@ -8571,6 +8699,7 @@ hofer.at#@##onetrust-consent-sdk
 ! https://github.com/AdguardTeam/AdguardFilters/issues/177672
 ! Rule $referrerpolicy is required for apps, because source of unblocked scripts is not detected
 ! and due to this it doesn't work with $domain modifier
+||laposte.net^$referrerpolicy=origin
 @@||cdn.trustcommander.net/privacy/*/privacy_v*.js$domain=laposte.net
 @@||cdn.tagcommander.com/*/tc_LaPostenetPrivacy_*.js$domain=laposte.net
 ! https://github.com/AdguardTeam/AdguardFilters/issues/177511
@@ -8595,6 +8724,7 @@ biomedcentral.com#@#.cc-banner
 ! https://github.com/AdguardTeam/AdguardFilters/issues/177260
 ! Rule $referrerpolicy is required for apps, because source of unblocked scripts is not detected
 ! and due to this it doesn't work with $domain modifier
+||olympiapark.de^$referrerpolicy=origin
 @@||consent.cookiebot.com/uc.js$domain=olympiapark.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/177017
 @@||app.usercentrics.eu^$domain=pflanzen-koelle.de
@@ -10562,6 +10692,7 @@ visti.it#@#.cookiealert
 ! https://github.com/AdguardTeam/AdguardFilters/issues/95233
 ! This issue occurs only in apps, because script is removed from website and it causes breakage
 !+ PLATFORM(windows, mac, android, cli)
+||ccpa-wrapper.privacymanager.io/ccpa/*/ccpa-liveramp.js$script,redirect=noopjs,domain=venturebeat.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/94936
 @@||cdn.opencmp.net^$domain=stimme.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/95047
@@ -10626,6 +10757,7 @@ olympics.com#@##onetrust-consent-sdk
 digital-fuer-deutschland.de#@##cookiebanner
 ! https://github.com/AdguardTeam/AdguardFilters/issues/93013
 !+ PLATFORM(windows, mac, android, cli)
+||consent.cookiebot.com/uc.js$script,redirect=noopjs,domain=compo.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92817
 bremerhaven.de#@#.cookie-banner:not(body):not(html)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/92651
@@ -11147,6 +11279,7 @@ pepper.pl#@#.cookies-message
 @@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
 @@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
 !+ PLATFORM(ios)
+||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl,important
 !+ PLATFORM(ext_android_cb)
 @@||sdk.privacy-center.org/ui-gdpr-*.js$domain=filmweb.pl
 ! https://github.com/AdguardTeam/AdguardFilters/issues/75479
@@ -34101,6 +34234,7 @@ cmp.cdntrf.com
 cmp-loader.choice.faktor.io
 ||bilsyndication.com/js/cmp$script
 ||bilsyndication.com/plugins/cmp$script
+cmp.osano.com
 ||vlitag.com/plugins/cmp$script
 cmp.md-nx.com
 cdn.opencmp.net
@@ -40330,13 +40464,6 @@ $all,ipaddress=193.148.70.153
 ||158.94.209.90^$all,domain=~svindelfup.*
 ||223.29.226.200^$all,domain=~svindelfup.*
 !#endif
-!#if env_firefox
-$all,ipaddress=158.94.209.86
-$all,ipaddress=158.94.209.87
-$all,ipaddress=158.94.209.88
-$all,ipaddress=158.94.209.90
-$all,ipaddress=223.29.226.200
-!#endif
 ! https://www•nrk•no/sorlandet/1•17739914 (27/01/2026)
 ||altinn-*.firebaseapp.com^$doc
 ||altinn-*.web.app^$all
@@ -40361,13 +40488,6 @@ $all,ipaddress=43.160.248.24
 ://43.164.196.209^$all
 ://88.255.216.16^$all
 /^((https?|tcp|udp|i?quic|s?ftp)://)?204\.194\.54\.\d{1,3}([:/].*)?$/$all
-!#endif
-!#if env_firefox
-$all,ipaddress=43.157.122.86
-$all,ipaddress=43.157.46.83
-$all,ipaddress=43.164.196.209
-$all,ipaddress=88.255.216.16
-$all,ipaddress=204.194.54.*
 !#endif
 
 ! 🇳🇴：Falske nettapoteker
@@ -40404,7 +40524,6 @@ $all,ipaddress=154.223.16.232
 !+ NOT_OPTIMIZED
 
 ! 🇬🇧：Copied over from URLHaus and verified
-||hagebakken.no^
 ||mdb.nu^
 ||idj.no^
 ://1.14.61.188^
@@ -43458,7 +43577,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29609
-! Duplicates removed: 68544
+! Total unique rules: 29701
+! Duplicates removed: 68549
 ! Covered by parent domain: 11
-! Kept by an earlier category: 57063
+! Kept by an earlier category: 56966
