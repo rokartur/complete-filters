@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Annoyances
 ! Description: Combined filter list for the annoyances category.
-! Last modified: 08 Dec 2026 17:03:41 UTC
+! Last modified: 08 Dec 2026 22:35:54 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 37 / 37
@@ -56341,7 +56341,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/14.txt
-! Diff-Path: ../patches/14/14-s-1796739096-3600.patch
+! Diff-Path: ../patches/14/14-s-1796753604-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -58862,7 +58862,7 @@ creative-diagnostics.com##.privacy-policy-message-layer
 pornpics.com###cookie-form
 nebo.travel##.fixed.z-\[1001\].sm\:px-0
 tolmachevo.ru##.cookieAgr
-britannica.com#%#//scriptlet('trusted-click-element', '.cmppreviewroot >>> .cmpboxbtnyes')
+britannica.com#%#//scriptlet('trusted-click-element', '.cmpwrapper >>> .cmpboxbtnyes')
 wnet.fm#%#//scriptlet('set-cookie', 'wnet_cookie_consent', '1')
 hotelnovalis6419.live-website.com,chargingtime.de##div[consent-skip-blocker]
 centrumxp.pl#%#//scriptlet('trusted-set-cookie', 'OnexStore_consent_mode_v2', '%7B%22ad_storage%22%3A%22denied%22%2C%22analytics_storage%22%3A%22denied%22%2C%22ad_user_data%22%3A%22denied%22%2C%22ad_personalization%22%3A%22denied%22%2C%22functionality_storage%22%3A%22granted%22%2C%22personalization_storage%22%3A%22denied%22%2C%22security_storage%22%3A%22granted%22%7D')
@@ -121501,6 +121501,7 @@ daddyhd.com##.sidebar__inner
 ||static.zdassets.com/web_widget/messenger/$domain=op.gg|p2pb2b.com|revouninstaller.com|sofiberi.pl
 litres.ru###call_support
 !
+onlinelibrary.wiley.com###ai-chat-button-control
 ||livechatinc.com^$domain=electricall.pl
 inside-digital.de##.paistry_promptbox__content
 ||aibot.gov.gr^
@@ -122444,7 +122445,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_annoyances_widgets
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/14.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/14/14-s-1796739117-3600.patch
+! Diff-Path: ../patches/14/14-s-1796753645-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -180032,8 +180033,6 @@ zwaveproducts.com###livechat-compact-container
 ! Social Media Tracking
 !
 ! trybox.app players: ad popups the upstream lists miss.
-!
-! X / Twitter: promoted posts in Home, TweetDetail and Search, Premium upsells.
 
 
 ! ===== SOURCE: local:manual-allowlist.txt
@@ -180053,7 +180052,7 @@ zwaveproducts.com###livechat-compact-container
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 154434
-! Duplicates removed: 113536
+! Total unique rules: 154435
+! Duplicates removed: 113537
 ! Covered by parent domain: 39
-! Kept by an earlier category: 2250
+! Kept by an earlier category: 2243

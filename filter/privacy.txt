@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 08 Dec 2026 17:03:35 UTC
+! Last modified: 08 Dec 2026 22:35:49 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
 !
 ! ===== SOURCE: https://easylist.to/easylist/easyprivacy.txt
-! Commit: 423d5a62894eef0ba2b586990f09bc09e236dcf0
+! Commit: 6d7110ae07c15945b07823eb044ac75c0d5853d0
 ! *** easylist:template_header.txt ***
 !
 ! Please report any unblocked adverts or problems
@@ -7707,6 +7707,7 @@ omni.soundestlink.com$image
 ||ideamornings.com^
 ||idlecollect.com^
 ||idsmodules.com^
+||iguanaowners.com^
 ||illinvention.com^
 ||illustriousoatmeal.com^
 ||imagebuffer.com^
@@ -10664,6 +10665,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||api.sided.co/embed/updateSession
 ||api.sovendus.com/js/landing.js
 ||api.tally.so/forms/*/events
+||api.trackship.shipengine.com^
 ||api.transtore.app/api/v2/storefront/tracking
 ||api.usestoryteller.com/api/app/activity/recordActivity?
 ||api.useunloq.com/event_management/
@@ -53435,7 +53437,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1796742646-3600.patch
+! Diff-Path: ../patches/3/3-s-1796760718-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -552821,7 +552823,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
-||beacon.logging.zozo.com^
+||logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
@@ -558261,7 +558263,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1796742673-3600.patch
+! Diff-Path: ../patches/3/3-s-1796760749-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -597942,8 +597944,6 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 ! Social Media Tracking
 !
 ! trybox.app players: ad popups the upstream lists miss.
-!
-! X / Twitter: promoted posts in Home, TweetDetail and Search, Premium upsells.
 
 
 ! ===== SOURCE: local:manual-allowlist.txt
@@ -597963,7 +597963,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 584800
-! Duplicates removed: 727036
+! Total unique rules: 584802
+! Duplicates removed: 727042
 ! Covered by parent domain: 186152
-! Kept by an earlier category: 2143
+! Kept by an earlier category: 2136
