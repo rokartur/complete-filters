@@ -45,6 +45,8 @@ function appendSourceBlock(
 	result: FetchResult,
 	parsedLines: ParsedLine[],
 	seen: Set<string>,
+	keptEarlier: ReadonlySet<string>,
+	plainHosts: Set<string>,
 	stats: Stats,
 ): void {
 	output.push(`! ===== SOURCE: ${result.url}`)
@@ -126,11 +128,22 @@ function appendSourceBlock(
 
 		// Rules — dedup
 		stats.totalRules++
+		const host = plainBlockHost(pline)
+		if (host && hasParentIn(host, plainHosts)) {
+			stats.coveredByParent++
+			continue
+		}
 		const dedupKeyText = makeDedupKey(pline.text)
 		const condKey = `${dedupKeyText}\0${pline.condStack.join("\0")}`
 
-		if (seen.has(condKey)) {
-			stats.duplicates++
+		const isDuplicate = seen.has(condKey)
+		const inEarlierCategory = !isDuplicate && !isException(pline.text) && keptEarlier.has(condKey)
+		if (isDuplicate || inEarlierCategory) {
+			if (isDuplicate) stats.duplicates++
+			else {
+				stats.keptByEarlierCategory++
+				seen.add(condKey)
+			}
 			if (blockStack.length > 0) {
 				blockStack[blockStack.length - 1]!.push({ line: pline, isUnique: false })
 			}
@@ -172,6 +185,7 @@ export function assemble(
 	fetchResults: FetchResult[],
 	extraResults: FetchResult[] = [],
 	metadata?: Partial<BuildMetadata>,
+	shared: SharedDedup = createSharedDedup(new Set()),
 ): { lines: string[]; stats: Stats } {
 	const meta: BuildMetadata = {
 		title: metadata?.title ?? DEFAULT_TITLE,
@@ -188,10 +202,17 @@ export function assemble(
 		sourcesOk: 0,
 		sourcesFailed: 0,
 		emptyBlocksRemoved: 0,
+		coveredByParent: 0,
+		keptByEarlierCategory: 0,
 	}
 
 	const seen = new Set<string>()
 	const allResults = [...fetchResults, ...extraResults]
+	const parsedSources = allResults.map((result) => (result.error ? [] : parseSource(result)))
+	const plainHosts = collectPlainHosts(parsedSources)
+	for (const host of shared.keptHosts) plainHosts.add(host)
+	for (const host of collectBadfilteredHosts(allResults)) plainHosts.delete(host)
+	for (const host of shared.badfilteredHosts) plainHosts.delete(host)
 
 	const now = new Date()
 	const dateStr = now.toUTCString().replace(/^.*,\s*/, "").replace(/\s*GMT$/, " UTC")
@@ -207,28 +228,83 @@ export function assemble(
 		"!",
 	]
 
-	for (const result of allResults) {
-		if (result.error) {
-			stats.sourcesFailed++
-			appendSourceBlock(output, result, [], seen, stats)
-			continue
-		}
-
-		const parsedLines = parseSource(result)
-		stats.sourcesOk++
-		appendSourceBlock(output, result, parsedLines, seen, stats)
+	for (let i = 0; i < allResults.length; i++) {
+		const result = allResults[i]!
+		if (result.error) stats.sourcesFailed++
+		else stats.sourcesOk++
+		appendSourceBlock(output, result, parsedSources[i]!, seen, shared.keptRules, plainHosts, stats)
 	}
+	for (const key of seen) shared.keptRules.add(key)
+	for (const host of plainHosts) shared.keptHosts.add(host)
 
 	// Update source count line
 	output[6] = `! Source count: ${stats.sourcesOk} / ${allResults.length}`
 
 	output.push(`! Total unique rules: ${stats.uniqueRules}`)
 	output.push(`! Duplicates removed: ${stats.duplicates}`)
+	output.push(`! Covered by parent domain: ${stats.coveredByParent}`)
+	output.push(`! Kept by an earlier category: ${stats.keptByEarlierCategory}`)
 	if (stats.sourcesFailed) {
 		output.push(`! Failed sources: ${stats.sourcesFailed}`)
 	}
 
 	return { lines: output, stats }
+}
+
+// Rules kept by categories built earlier. Each category drops them, so a rule ships once across all categories.
+export interface SharedDedup {
+	keptRules: Set<string>
+	keptHosts: Set<string>
+	badfilteredHosts: ReadonlySet<string>
+}
+
+export function createSharedDedup(badfilteredHosts: ReadonlySet<string>): SharedDedup {
+	return { keptRules: new Set(), keptHosts: new Set(), badfilteredHosts }
+}
+
+// Exceptions stay in every category: a category without them would break the sites they fix.
+function isException(line: string): boolean {
+	return line.startsWith("@@") || /#@[$%?]?#/.test(line)
+}
+
+const PLAIN_BLOCK_RE = /^\|\|([a-z0-9.-]+)\^$/
+const BADFILTERED_HOST_RE = /^\|\|([a-z0-9.-]+)\^\$badfilter$/
+
+// `||sub.example.com^` adds nothing next to `||example.com^`, which already matches every subdomain.
+function plainBlockHost(line: ParsedLine): string | null {
+	if (line.kind !== "rule" || line.condStack.length > 0) return null
+	return PLAIN_BLOCK_RE.exec(line.text)?.[1] ?? null
+}
+
+function collectPlainHosts(parsedSources: ParsedLine[][]): Set<string> {
+	const hosts = new Set<string>()
+	for (const lines of parsedSources) {
+		for (const line of lines) {
+			const host = plainBlockHost(line)
+			if (host) hosts.add(host)
+		}
+	}
+	return hosts
+}
+
+// A badfiltered `||example.com^` no longer covers its subdomains, wherever the badfilter comes from.
+export function collectBadfilteredHosts(results: readonly FetchResult[]): Set<string> {
+	const hosts = new Set<string>()
+	for (const result of results) {
+		if (result.content === null) continue
+		for (const line of result.content.split("\n")) {
+			const host = BADFILTERED_HOST_RE.exec(line.trimEnd())?.[1]
+			if (host) hosts.add(host)
+		}
+	}
+	return hosts
+}
+
+function hasParentIn(host: string, hosts: Set<string>): boolean {
+	for (let dot = host.indexOf("."); dot !== -1; dot = host.indexOf(".", dot + 1)) {
+		if (hosts.has(host.slice(dot + 1))) return true
+	}
+	return false
 }
 
 // ── Validate !#if / !#endif balance ────────────────────────────────────────

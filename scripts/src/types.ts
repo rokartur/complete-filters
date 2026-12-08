@@ -30,6 +30,8 @@ export interface Stats {
 	sourcesOk: number
 	sourcesFailed: number
 	emptyBlocksRemoved: number
+	coveredByParent: number
+	keptByEarlierCategory: number
 }
 
 export interface BuildResult {

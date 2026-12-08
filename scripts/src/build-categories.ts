@@ -1,6 +1,7 @@
 import type { FetchResult } from "./types.ts"
 import {
 	CATEGORIES_DIR,
+	CATEGORY_PRIORITY,
 	DEFAULT_JOBS,
 	FILTER_DIR,
 	MANUAL_RULES,
@@ -9,6 +10,7 @@ import {
 import { loadUrls, log, logWarning, normalizeUrl } from "./utils.ts"
 import { fetchAll, fetchContent } from "./fetcher.ts"
 import { runBuild } from "./builder.ts"
+import { collectBadfilteredHosts, createSharedDedup } from "./assembler.ts"
 import { readdir, mkdir, unlink } from "node:fs/promises"
 
 export interface BuildCategoriesOptions {
@@ -32,7 +34,7 @@ export async function runBuildCategories(opts: BuildCategoriesOptions = {}): Pro
 	// ── Discover category manifests ────────────────────────────────────────
 	await mkdir(CATEGORIES_DIR, { recursive: true })
 	const entries = await readdir(CATEGORIES_DIR)
-	const manifests = entries.filter((e) => e.endsWith(".txt") && !e.startsWith("_")).sort()
+	const manifests = sortByPriority(entries.filter((e) => e.endsWith(".txt") && !e.startsWith("_")))
 
 	if (manifests.length === 0) {
 		throw new Error(`No manifest files found in ${CATEGORIES_DIR}`)
@@ -88,6 +90,7 @@ export async function runBuildCategories(opts: BuildCategoriesOptions = {}): Pro
 	for (let i = 0; i < globalUrlList.length; i++) {
 		globalCache.set(globalUrlList[i]!, allResults[i]!)
 	}
+	const shared = createSharedDedup(collectBadfilteredHosts(allResults))
 
 	// ── Build each category ──────────────────────────────────────────────────
 	let failures = 0
@@ -124,6 +127,7 @@ export async function runBuildCategories(opts: BuildCategoriesOptions = {}): Pro
 			},
 			extraRulesets,
 			cachedResults: globalCache,
+			shared,
 		})
 
 		if (stats.sourcesFailed || !valid) failures++
@@ -132,6 +136,15 @@ export async function runBuildCategories(opts: BuildCategoriesOptions = {}): Pro
 	if (failures) {
 		logWarning(`\n${failures} category build(s) had partial source failures or validation warnings.`)
 	}
+}
+
+// A rule shared by several categories ships only in the first one, so the build order decides who keeps it.
+export function sortByPriority(manifests: string[]): string[] {
+	const rank = (manifest: string) => {
+		const index = CATEGORY_PRIORITY.indexOf(manifest.replace(/\.txt$/, ""))
+		return index === -1 ? CATEGORY_PRIORITY.length : index
+	}
+	return [...manifests].sort((a, b) => rank(a) - rank(b) || a.localeCompare(b))
 }
 
 export function findBadlistedUrls(urls: string[], badlistsText: string): string[] {

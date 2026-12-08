@@ -2,7 +2,7 @@ import type { FetchResult, BuildMetadata, Stats } from "./types.ts"
 import { DEFAULT_JOBS, MANUAL_RULES } from "./constants.ts"
 import { log, logWarning } from "./utils.ts"
 import { fetchAll } from "./fetcher.ts"
-import { assemble, validateOutput, loadLocalRulesets } from "./assembler.ts"
+import { assemble, validateOutput, loadLocalRulesets, type SharedDedup } from "./assembler.ts"
 
 export interface RunBuildOptions {
 	jobs?: number
@@ -11,6 +11,7 @@ export interface RunBuildOptions {
 	dryRun?: boolean
 	/** Pre-fetched results to reuse (for global cache) */
 	cachedResults?: Map<string, FetchResult>
+	shared?: SharedDedup
 }
 
 export async function runBuild(
@@ -70,7 +71,7 @@ export async function runBuild(
 
 	// ── Assemble ───────────────────────────────────────────────────────────
 	log("Assembling ...")
-	const { lines, stats } = assemble(urls, results, extraResults, opts.metadata)
+	const { lines, stats } = assemble(urls, results, extraResults, opts.metadata, opts.shared)
 	const valid = validateOutput(lines)
 
 	const totalSources = urls.length + extraRulesets.length
@@ -87,6 +88,8 @@ export async function runBuild(
 	log(`Total rules seen:          ${stats.totalRules}`)
 	log(`Unique rules kept:         ${stats.uniqueRules}`)
 	log(`Duplicates removed:        ${stats.duplicates}`)
+	log(`Covered by parent domain:  ${stats.coveredByParent}`)
+	log(`Kept by earlier category:  ${stats.keptByEarlierCategory}`)
 	if (stats.emptyBlocksRemoved) {
 		log(`Empty !#if blocks removed: ${stats.emptyBlocksRemoved}`)
 	}
