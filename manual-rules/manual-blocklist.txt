@@ -185,12 +185,3 @@
 !
 ! trybox.app players: ad popups the upstream lists miss.
 *$popup,domain=vidcore.org
-!
-! X / Twitter: promoted posts in Home, TweetDetail and Search, Premium upsells.
-twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.*.home_timeline_urt.instructions.[].entries.[-].content.content.promotedMetadata, , propsToMatch, /Home)
-twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotedMetadata, , propsToMatch, /TweetDetail)
-twitter.com,x.com,~platform.twitter.com##+js(json-prune, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotedMetadata)
-twitter.com,x.com,~platform.twitter.com##+js(json-prune-fetch-response, data.search_by_raw_query.search_timeline.timeline.instructions.[].entries.[-].content.content.promotedMetadata, , propsToMatch, /Search)
-twitter.com,x.com##a[href="/i/premium_sign_up"]
-twitter.com,x.com##section:has(a[href="/i/premium_sign_up"])
-||api.x.com/graphql/*/usePremiumPaywallOnLoadMutation
