@@ -1,21 +1,17 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Video
 ! Description: Combined filter list for the video category.
-! Last modified: 08 Dec 2026 01:07:21 UTC
+! Last modified: 08 Dec 2026 16:40:51 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://raw.githubusercontent.com/kbinani/adblock-youtube-ads/master/signed.txt
-##.ad-container
-##.video-ads
 ##.ytp-ad-progress-list
 =adunit&
 youtube.com###masthead-ad
-||doubleclick.net^
 ||flashtalking.com$domain=youtube.com
 ||googleadservices.com
-||googlesyndication.com^
 ||s0.2mdn.net/ads
 ||www.google.*/pagead$domain=youtube.com
 ||www.youtube.com/[[computeEmptyGif_()]]$image
@@ -30,12 +26,8 @@ youtube.com###masthead-ad
 !
 
 !共通
-||google.com/pagead/
 !||clients5.google.com/pagead/drt/dn/
-##[id^="div-gpt-ad"]
-##.adsbygoogle
 ||ad-api-v01.uliza.jp^
-||jp-ads.mediaforge.com^
 !Genericだと##^がきかないのでドメインを列挙する
 !これだけあればとりあえず十分でしょう
 !足りなければ後で追加する。
@@ -70,7 +62,6 @@ hs-exp.jp##.dfad
 ||youtube.com/yts/jsbin/www-pagead-id-
 !||googleads.g.doubleclick.net^
 ||youtube.com/get_midroll_
-||pagead2.googlesyndication.com^
 youtube.com##.ad-container
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/520
 !スキップボタン
@@ -80,7 +71,6 @@ youtube.com##.ytp-ad-progress-list
 !||static.doubleclick.net/instream/ad_status.js
 youtube.com###player-ads
 !||pubads.g.doubleclick.net^
-||youtube.com/pagead/
 !Youtubeトップの中央の「Youtube注目」欄
 www.youtube.com##ytd-rich-section-renderer:has( > #content > ytd-statement-banner-renderer)
 ||youtube.com/ads/$image
@@ -142,7 +132,6 @@ www.google.co.jp,www.google.com###bottomads
 !http://natgeo.nikkeibp.co.jp/atcl/gallery/013000131/
 !||googletagservices.com/tag/js/gpt.js$script,redirect=googletagservices.com/gpt.js
 !||googletagservices.com/tag/js/gpt.js$script,redirect=googletagservices.com/gpt.js,domain=nikkeibp.co.jp
-||adservice.google.co.jp^
 !検索結果右の広告
 !表示されても邪魔にならないのでコメント化。
 !google.co.jp##div[class="mod"][data-md="40"][data-ved]:has( > div > div > span:has-text(Ads))
@@ -162,7 +151,6 @@ www.youtube.com##.ytd-statement-banner-renderer
 mail.google.com##.aKB
 !下に統合
 !||mail-ads.google.com/mail/u/0/ads/main_jspb
-||mail-ads.google.com^
 
 !Yahoo共通-------------------------------------------
 !最上部の一行広告
@@ -252,7 +240,6 @@ www.yahoo.co.jp###PopHead
 
 !検索枠と本体の間の一行広告
 !www.yahoo.co.jp###toptxt
-www.yahoo.co.jp###TopLink
 
 !右上の広告
 !→/bdv/全体をブロックした
@@ -325,7 +312,6 @@ www.yahoo.co.jp###Kaimono2019
 !www.yahoo.co.jp###Video:upward(1)
 
 !PayPayくじ
-www.yahoo.co.jp###CenterBanner
 
 !宝箱くじ
 www.yahoo.co.jp###qurireco > div:has( > a[href^="https://takarabako.yahoo.co.jp/"])
@@ -337,7 +323,6 @@ www.yahoo.co.jp###qurireco > div:has( > a[href^="https://takarabako.yahoo.co.jp/
 yahoo.co.jp##div[id^="yads"]
 
 !PayPayフェス
-www.yahoo.co.jp###PayPayFes
 
 !中央部のたまに出る動画
 www.yahoo.co.jp##.Live.bx
@@ -417,7 +402,6 @@ baseball.yahoo.co.jp##iframe[id^="yads_"]
 !||giwiz-quriosity.c.yimg.jp^
 
 !これは全部広告っぽい
-||adnxs.com^
 
 !ビーコン
 !||b3.yahoo.co.jp/b?
@@ -492,7 +476,6 @@ headlines.yahoo.co.jp,news.yahoo.co.jp##div[id^="spocon"]
 news.yahoo.co.jp###contentsWrap > div:has( > .adWrap )
 
 !右サイドの広告
-news.yahoo.co.jp##.adWrap
 
 !https://news.yahoo.co.jp/pickup/6264266とかでたまにtaboolaが接続重くなって映像が見れないのではじいておく。Peter Lowe’s Ad and tracking server listでブロック済。
 !http://www.afpbb.comで→こんな記事も読まれていますが消えてしまう
@@ -514,7 +497,6 @@ news.yahoo.co.jp##.adWrap
 ||im.ov.yahoo.co.jp/vast/?adprodset=
 
 !https://news.yahoo.co.jp/pickup/6272803
-||tidaltv.com^
 
 ![Yahoo]
 !俺もヤフーニュースのページが激しくお漏らしするようになった
@@ -630,7 +612,6 @@ search.yahoo.co.jp###WS2aj
 weather.yahoo.co.jp###msthdPointDetailTxtPaypay
 
 !中央の広告
-weather.yahoo.co.jp##.ad-frame-fix
 
 !右上の広告
 weather.yahoo.co.jp###ad-lrec
@@ -646,7 +627,6 @@ weather.yahoo.co.jp###pos-lrec
 !Yahoo天気右サイドバー中の広告
 ||s.yimg.jp/images/carview/promotion/
 ||s.yimg.jp/images/evt/hinan/sphinan
-weather.yahoo.co.jp###rbnr > p[style="margin:0px 0px 20px 0px;text-align:center;"]
 
 !ヤフー天気の今日明日の指数情報（洗濯～風邪注意）
 !https://egg.5ch.net/test/read.cgi/software/1540428057/133
@@ -669,7 +649,6 @@ auctions.yahoo.co.jp##.acMdAdPr
 !auctions.yahoo.co.jp###adTopLREC:upward(1)
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/463
 !auctions.yahoo.co.jp##div[class^="Component-sc-"]:has( > div#adTopLREC)
-auctions.yahoo.co.jp###adTopLREC
 auctions.yahoo.co.jp##div[class^=Promotion-sc]:style(grid-template-columns: none !important)
 
 !ヤフオク
@@ -781,7 +760,6 @@ mail.yahoo.co.jp###mhPointDetailTxtPaypay
 !mail.yahoo.co.jp#@#iframe#tgtMON
 !mail.yahoo.co.jp#@#iframe
 mail.yahoo.co.jp###tgtMON
-||yads.yahoo.co.jp^
 !||jp.mg5.mail.yahoo.co.jp/darla/php/fc.php?trace=
 !||s.yimg.jp/bdv/yahoo/darla/2-2-4_7/js/darla-secure-beacons-min.js
 mail.yahoo.co.jp###theAd
@@ -813,7 +791,6 @@ transit.yahoo.co.jp##div[class^="yjads_priority_"]
 ||s.yimg.jp/images/yjcard/campaign/bnr/20171130/transit_600_200.png
 
 !右上の広告
-transit.yahoo.co.jp###ad_sale
 
 !END----------------------------------------
 
@@ -862,24 +839,18 @@ gyao.yahoo.co.jp##div[class^="timeline-ad_timelineAd"]
 ||i.yimg.jp/images/premium/mhd/gyao/css/style_promo_mhd.css?
 gyao.yahoo.co.jp###bnr
 !||s.yimg.jp/images/streaming/gyao-store/special/2017_1111campaign/promotion/gyao/bnr_gyao_pc.jpg
-||metrics.brightcove.com^
 !||s.yimg.jp/images/streaming/gyao-store/special/2017_1111campaign/promotion/peron.jpg
 streaming.yahoo.co.jp##.con_btm
 ||s.yimg.jp/images/gyao/common/images/bnr_store_promotion_
 gyao.yahoo.co.jp##.ad
 ||sync.search.spotxchange.com/partner?adv_id=
-||interactive-circle.jp^$third-party
 !Gyaoで動画プレイヤーのボタン(一時停止とかボリュームとか)が表示されなくなってしまいました
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/290
 ||imasdk.googleapis.com^$domain=gyao.yahoo.co.jp
 @@||imasdk.googleapis.com/js/core/bridge$domain=gyao.yahoo.co.jp
-||pvtag.yahoo.co.jp^
 
 !Twitter
-||app.link^$third-party
-||twitter.com/i/csp_report?
 ||x.com/i/csp_report?
-||ads-api.twitter.com^
 ||twitter.com/1.1/promoted_content/log.json
 ||x.com/1.1/promoted_content/log.json
 !||google-analytics.com^$domain=twitter.com
@@ -907,8 +878,6 @@ twitter.com,x.com##[data-testid="trend"]:has-text(/推荐|Promoted|Gesponsert|Р
 !twitter.com##div:has( > div > div > div > h2 > div > span:has-text(/Promoted Tweet|プロモツイート/) )
 
 !話題を検索上部の広告
-twitter.com,x.com##a[href*="src=promoted_trend_click"]
-twitter.com,x.com##a[href*="src=promoted_trend_click"] + div
 
 !プロモツイート
 !→https://twitter.com/amtk_maoで全ツイート非表示になるバグあり。コメント化した。2023.6.20
@@ -942,11 +911,8 @@ facebook.com##div[id^="mount_"] div[data-pagelet="RightRail"] > div:not([data-vc
 !instagram.com##main > div div[style*="flex-direction: column;"] > article > div:has(span:contains(/(Sponsored|Gesponsert|Sponsorlu|Sponsorowane|Ispoonsara godhameera|Geborg|Bersponsor|Ditaja|Disponsori|Giisponsoran|Sponzorováno|Sponsoreret|Publicidad|May Sponsor|Sponsorisée|Oipytyvôva|Ɗaukar Nayin|Sponzorirano|Uterwa inkunga|Sponsorizzato|Imedhaminiwa|Hirdetés|Misy Mpiantoka|Gesponsord|Sponset|Patrocinado|Patrocinado|Sponsorizat|Sponzorované|Sponsoroitu|Sponsrat|Được tài trợ|Χορηγούμενη|Спонсорирано|Спонзорирано|Ивээн тэтгэсэн|Реклама|Спонзорисано|במימון|سپانسرڈ|دارای پشتیبانی مالی|ስፖንሰር የተደረገ|प्रायोजित|ተደረገ|प|प्रायोजित|স্পনসর্ড|ਪ੍ਰਯੋਜਿਤ|પ્રાયોજિત|ପ୍ରାୟୋଜିତ|செய்யப்பட்ட செய்யப்பட்ட|చేయబడినది చేయబడినది|ಪ್ರಾಯೋಜಿಸಲಾಗಿದೆ|ചെയ്‌തത് ചെയ്‌തത്|ලද ලද ලද|สนับสนุน สนับสนุน รับ สนับสนุน สนับสนุน|ကြော်ငြာ ကြော်ငြာ|ឧបត្ថម្ភ ឧបត្ថម្ភ ឧបត្ថម្ភ|광고|贊助|内容 内容|贊助|告 告|広告|സ്‌പോൺസർ ചെയ്‌തത്)/)):style(height: 1px !important; visibility: hidden !important;)
 instagram.com##main > div div[style*="flex-direction: column;"] > article > div:has(a[href^="https://www.facebook.com/ads/ig_redirect/"][target="_blank"]):remove()
 !Instagramストーリーズ内広告
-||instagram.com/api/v1/injected_story_units/
 
 !ニコ動＋ニコ生（く）2018.6.28
-||ads.adjust-net.jp^
-||ads.nicovideo.jp^
 !ニコニコ動画のサムネイルが全て真っ黒になってしまう
 !https://egg.5ch.net/test/read.cgi/software/1524667609/595-596
 @@||ads.nicovideo.jp/assets/js/ads-2.29.0.min.js$domain=www.nicovideo.jp
@@ -959,7 +925,6 @@ instagram.com##main > div div[style*="flex-direction: column;"] > article > div:
 !ニコニコ動画のコメント下部の広告を消した後の空白を消す
 www.nicovideo.jp##.CommentPanelContainer:style(bottom: 0px !important;)
 live2.nicovideo.jp##aside[class^="___banner-panel"]
-nicovideo.jp##.Ads
 nicovideo.jp##div[class^="Ads"]
 nicovideo.jp##.CommentPanelBannerAd
 www.nicovideo.jp##div[class$="AdContainer"]
@@ -970,7 +935,6 @@ live.nicovideo.jp###middle-ad
 live.nicovideo.jp###footer-ad
 live.nicovideo.jp##aside[class^="___ad-billboard"]
 live.nicovideo.jp##div[class^="___comment-area___"]
-live.nicovideo.jp##aside[class^="___ad-banner"]
 www.nicovideo.jp###head_ads
 www.nicovideo.jp###web_pc_prime
 live.nicovideo.jp##.billboard-ad
@@ -1000,7 +964,6 @@ www.nicovideo.jp##.PreVideoStartPremiumLinkContainer
 ||nicoad.nicovideo.jp/v1/contents/video/*/pickup_supporters
 
 !ニコニコ大百科
-dic.nicovideo.jp##.ad-bannar-maincolumn-top
 dic.nicovideo.jp##.box + img + div
 !広告を消した後の跡地
 dic.nicovideo.jp##div[style="text-align:center; height:250px; width:300px; margin:0 0 4px 0;"]
@@ -1008,7 +971,6 @@ dic.nicovideo.jp##div[style="text-align:center; height:250px; width:300px; margi
 dic.nicovideo.jp##div[id^="crt-"]
 
 !ニコニコニュース
-news.nicovideo.jp###billboard_container
 news.nicovideo.jp##.column > div[style="width:auto;height:90px;margin:0 0 15px 0"]
 news.nicovideo.jp##.column > div > div[style="width:300px;height:250px;margin:0"]
 news.nicovideo.jp##.ad-container
@@ -1018,22 +980,17 @@ news.nicovideo.jp##.ad-container
 @@||sb.scorecardresearch.com/p?$image,domain=twitch.tv
 ||c.amazon-adsystem.com/aax2/apstag.js$important,domain=twitch.tv
 ||s0.2mdn.net^$important,domain=twitch.tv
-||d2v02itv0y9u9t.cloudfront.net^
 ||googletagservices.com/tag/js/gpt.js$script,important,domain=twitch.tv
 ||amazon-adsystem.com/*/apstag.js$script,redirect-rule=amazon_apstag.js
 ||countess.twitch.tv^
-||amazon-adsystem.com^
 twitch.tv##+js(twitch-videoad)
 twitch.tv##+js(window.open-defuser, amazon-adsystem)
 
 !Abema
-||ad.abema.io^
 ||abema-adx.ameba.jp^
 !Allからの抜粋
 !サムネが表示されないのでコメント化。2020.6.24
 !||hayabusa.io/adcross/adx/abm/
-||theoplayer.com/t?
-||d2wy8f7a9ursnm.cloudfront.net^
 !abema.tv##.com-m-media-SNSShare__share
 ||api.bucketeer.jp^
 abema.tv###videoAdContainer
@@ -1045,18 +1002,12 @@ abema.tv##.com-tv-top-CommercialBannerCarousel
 !下記をブロックするとGyaoが見れない
 !||imasdk.googleapis.com^
 ||sy.ameblo.jp^
-||s.yjtag.jp^
 ^adrequest^$domain=freshlive.tv
 !埋め込みインスタが消えてしまう
 !abematimes.com##iframe
 
 !dailymotion（2019.10月一旦見直し）-----------
-||scorecardresearch.com^
-||dmxleo.dailymotion.com^
 !||doubleclick.net^$third-party
-||sync-tm.everesttech.net^
-||sync.adotmob.com^
-||sync.mathtag.com^
 
 !５ちゃんねる、２ちゃんねる 全面見直し2019年10月
 ||5ch.net/js/top_ad.js
@@ -1068,23 +1019,18 @@ abema.tv##.com-tv-top-CommercialBannerCarousel
 !||spcdnpc.i-mobile.co.jp/ad_creative.ashx
 ||spsvcpc-tls.i-mobile.co.jp/ad_spot.aspx
 ||stimg.thench.net/bbs-ad/
-||spdeliver.i-mobile.co.jp^
 ||5ch.net/css/ad.css
 ||softserve.bbspink.com/gichin/stim/$image
-bbspink.com##.sidemenu_banner
 bbspink.com##.ticker
 bbspink.com##div[class^="banner_area_"]
 bbspink.com###bbspink-bottom-ads
 bbspink.com###top_banner
-||bbspink.com/_gichin/js/ads.js
-bbspink.com##.js--ad--bottom
 bbspink.com###float-bnr
 bbspink.com###topleft
 bbspink.com###topright
 pinktower.com##ul
 pinktower.com##div[style="width:100%;text-align:right"]
 ||aktrack.pubmatic.com/AdServer/
-||ads.pubmatic.com^
 !すすコインの広告
 5ch.net##p[style="margin: 0.75em 30% 0 30%; padding: 0.5em; border-radius: 0.50em / 0.50em; background: #FFF; color: #666;"]
 5ch.net##.ad--bottom
@@ -1145,7 +1091,6 @@ jbbs.shitaraba.net##.jbbsCustomHeader > table + br + table
 rentalbbs.shitaraba.com##.banner-300_250
 jbbs.shitaraba.net##div[id$="_INSERT_SLOT_ID_HERE"]:upward(1)
 !https://egg.5ch.net/test/read.cgi/software/1562160518/627
-jbbs.shitaraba.net###recommend_ad
 
 !ログ速
 ||ads.logsoku.com^
@@ -1158,8 +1103,6 @@ logsoku.com##div[style="text-align:left;margin:10px;min-height:90px;"]
 logsoku.com##div[style="text-align:center;margin:5px;min-height:90px;"]
 
 !なろう
-||microad.jp^
-||microad.net^
 
 !Ameba, ameblo
 ameblo.jp##.subAdBannerHeader
@@ -1168,26 +1111,21 @@ ameblo.jp##div[data-slot="injected"]
 ameblo.jp##.subAdBannerArea
 ||ameba.jp/ad/
 ||ameba.jp/adsense/
-||adt.measure.ameblo.jp^
 ||ameba.jp/adcross/pub/js/adLoader-
 !today's topicが消えてしまう
 !||ad.pr.ameba.jp^
 !なんか白くなる
 !||ad.pr.ameba.jp^
 !@@||ad.pr.ameba.jp/tpc/list/
-||cnt.fout.jp^
 ameblo.jp##div[amb-component="entryAd"]
 ||js.fout.jp/beacon.html
-||aff.i-mobile.co.jp^
 ||stat100.ameba.jp/adwords/adwords.js
 !||cdn.amanad.adtdp.com^
 ameblo.jp##.bfl-snews__outer
 !なんか白くなる
 !||ssl-stat.amebame.com/pub/ads/
-ameblo.jp##.skin-entryAd
 !Amebloが直っているみたいだ。2018.3.30
 ||ssl-stat.amebame.com/pub/ads/
-||ad.pr.ameba.jp^
 !https://ameblo.jp/でピックアップブログが表示されない
 @@||ad.pr.ameba.jp/tpc/list/ameblo-atp-br-pctpcs?$xmlhttprequest,domain=ameblo.jp
 @@||ad.pr.ameba.jp/tpc/clk/$domain=ameblo.jp|ameba.jp
@@ -1200,7 +1138,6 @@ profile.ameba.jp##.ad
 !https://ameblo.jp/chahann/entry-10790911661.html
 ||ameblo.jp/_api/adids;$xmlhttprequest
 ||ameba.jp/p_skin/cmn/img/xml*
-||pubmatic.com^
 
 !amebaownd
 ||api.amebaowndme.com/v2/public/pureAds
@@ -1210,7 +1147,6 @@ profile.ameba.jp##.ad
 
 !Amebaニュース
 ||apvdr.com/v2/cs.php
-||socdm.com^
 !||cdn.as.amanad.adtdp.com^
 
 !LINE blog
@@ -1259,7 +1195,6 @@ fc2.com###sh_fc2blogheadbar_link_box
 !→本文も消えてしまう
 !fc2.com##.entry_table:has(iframe)
 !https://mevius.5ch.net/test/read.cgi/esite/1548897768/306
-admin.blog.fc2.com###ad_sidebody
 admin.blog.fc2.com###ad_sidebar
 
 !はてな
@@ -1274,17 +1209,13 @@ hatenablog.com##.sleeping-ads
 !hatenadiary.org
 hatenadiary.org##.sleeping-ads
 !||ad.as.amanad.adtdp.com^
-||adtdp.com^
 
 !価格.com
 kakaku.com###mainLeft > script
 !下記をONにすると解説バルーンが表示されなくなってしまう
 !kakaku.com###mainLeft > script + div
-kakaku.com##.bnrBb
-kakaku.com##.bnSuper
 kakaku.com###boxPR300
 kakaku.com###listingPr
-kakaku.com##.prTitle
 kakaku.com###listingPr2
 !価格.com「ログインで最安お知らせ機能」バナー
 ||img1.kakaku.k-img.com/images/id/id_benefit/bnr/bnr_id_benefit01_740x50.png
@@ -1297,23 +1228,17 @@ kakaku.com##.fixedRightAdContainer
 !左右の広告
 kakaku.com##.s-jack_img
 !他サイトで出る価格.comの広告
-||static.criteo.net^
-||cas.criteo.com^
-||pix.hk.as.criteo.net^
 kakaku.com##.c-ad
 !価格ドットコムのDELLのバナー
 ||i.dell.com/images/jp/banners/banners_l/kakaku_180_60.gif
 !トラッキング
 !||bigminging.com^
 ||cdn.bigmining.com^
-||jp-u.openx.net^
-||kakakucom-d.openx.net^
 ||fp.kakaku.com/tracker.py/
 news.kakaku.com##.pr-bnr
 ! 価格コムトラッカー
 ||script1-s.kakaku.k-img.com/script/analytics/s_code$script
 !||fp.kakaku.com/tracker.py/beacon?$script
-kakaku.com##.sqTwo
 
 !価格.comマガジン
 kakakumag.com##.side-ad-top
@@ -1350,9 +1275,6 @@ jp,net,com,org,me,tv,biz,info##iframe[id^="rakuten"]
 !||thumbnail.image.rakuten.co.jp/@0_mall/$domain=~rakuten.co.jp|~rakuten.ne.jp|~kakaku.com
 ||thumbnail.image.rakuten.co.jp/@0_gold/$domain=~rakuten.co.jp|~rakuten.ne.jp|~kakaku.com
 !楽天の広告がhttp://hktdouga.blog.jp/で出る
-||afl.rakuten.co.jp^$domain=~kakaku.com,third-party
-||hbb.afl.rakuten.co.jp^$third-party
-||hb.afl.rakuten.co.jp^$third-party
 ! 楽天トラッカー
 !/akam/11/*
 !楽天以外のサイトもいろいろあるので汎用化2019.9.27
@@ -1401,7 +1323,6 @@ www.famitsu.com##.ad-header-video
 ||famitsu.com/js/1411/ad.js
 www.famitsu.com##.adArticleBottomWrap
 www.famitsu.com##.adTc
-||ssl.webtracker.jp^
 www.famitsu.com##.adNative
 www.famitsu.com##.banner-top-header
 www.famitsu.com##.banner-pc
@@ -1418,7 +1339,6 @@ automaton-media.com##.td-banner-wrap-full
 
 !impress
 !watch.impress.co.jp##.ad
-watch.impress.co.jp##.ad.billboard
 
 !weblio 一旦見直し2019.10月
 ||googletagservices.com/tag/js/gpt.js$domain=weblio.jp
@@ -1427,11 +1347,9 @@ watch.impress.co.jp##.ad.billboard
 ||connect.facebook.net^$domain=weblio.jp
 ||googleadservices.com/pagead/
 ||google-analytics.com^$domain=weblio.jp
-weblio.jp##.flex-rectangle-ads-frame
 weblio.jp##.premium-service-button
 ||facebook.com/plugins/like.php?$domain=weblio.jp
 ||platform.twitter.com^$domain=weblio.jp
-||googlesyndication.com/pagead/
 ||weblio.hs.llnwd.net/e7/img/ad/
 ! Wikionary英語版の用例が消えてしまう2021.4.4
 !weblio.jp##.hideDictPrs > .mainBlock:nth-child(2)
@@ -1472,7 +1390,6 @@ ejje.weblio.jp##div.mainBlock:has( > div:has-text(/^Weblio英会話$/))
 www.weblio.jp##.firstDictBnr
 www.weblio.jp##.thirdDictBnr
 ejje.weblio.jp###ejjeRightMiddleAdId
-ejje.weblio.jp###footFixAdBar
 weblio.jp###eikaiwa-ejje-content-omonnaimi-sp
 
 !alc
@@ -1482,7 +1399,6 @@ eow.alc.co.jp###AreaUpperLeftInner > p
 eow.alc.co.jp##.pr_text
 eow.alc.co.jp##.mb_0
 !||google.com/ads/
-||ds.advg.jp^
 eow.alc.co.jp###introduceEowp
 ||eow.alc.co.jp/content/img/btn_eijiro_pro.gif$image
 
@@ -1496,19 +1412,16 @@ news.goo.ne.jp##.NR-pr
 news.goo.ne.jp##div[id^="gooad-"]
 news.goo.ne.jp##.gooad_side2nd_pc
 news.goo.ne.jp##.gooad_side1st_pc
-||adcdn.goo.ne.jp^
 !https://tofukko.blog.fc2.com/blog-entry-405.html#comment845
 !NTTドコモログイン後において料金詳細等が表示されない
 @@||adcdn.goo.ne.jp^$domain=www.nttdocomo.co.jp
 ||l.logly.co.jp/lift_widget.js?adspot_id=
-||google.com/adsense/search/ads.js
 oshiete.goo.ne.jp##.pr-unit
 oshiete.goo.ne.jp###gooad-long
 oshiete.goo.ne.jp###gheader
 ||goo.ne.jp/oshiete/ad_loader.js
 dictionary.goo.ne.jp##.NR-ad
 dictionary.goo.ne.jp###gooad-long
-||pulsar.xlisting.jp^
 blog.goo.ne.jp###top_app
 blog.goo.ne.jp##div[style="height: 70px; position: fixed; z-index: 998; bottom: 0; width:100%; display: block; text-align: center; background-color:rgba(59,88,152,0.5);"]
 !gooマップ
@@ -1528,8 +1441,6 @@ myjitsu.jp##article[id^="related-post-ad"]
 !下記で検索フォームが出ない
 !https://mantan-web.jp/search/
 !||popin.cc^$third-party
-||advertising.com^
-||rubiconproject.com^
 
 !ZAKZAK
 ||zakzak.co.jp/common/js/popin/loadPopIn.js
@@ -1542,7 +1453,6 @@ jma.go.jp##div[id^="jma_ad"]
 !||www.jma.go.jp/jma/com/ad_js/production/gptslots3.js
 !||www.jma.go.jp/jma/com/ad_js/production/jma-ga.js
 ||www.jma.go.jp/jma/com/ad_js/
-jma.go.jp###jma_ad_config_button
 ||www.gstatic.com/prose/brandjs.js$domain=jma.go.jp
 ||www.google.com/cse/static/images/1x/ja/branding.png$domain=jma.go.jp
 www.jma.go.jp###jma-common-adsarea
@@ -1554,7 +1464,6 @@ www.jma.go.jp###jma-common-adsarea
 ||www.data.jma.go.jp/hp_message/data/ad_start_flag.txt
 
 !withnews
-withnews.jp###pickupNewsModal_gallary
 
 !日経新聞
 ||nikkei.com/fh/showad_
@@ -1572,15 +1481,12 @@ withnews.jp###pickupNewsModal_gallary
 !下記動画の先頭に動画広告の空白秒１０秒が入る
 !https://natgeo.nikkeibp.co.jp/atcl/news/18/021600072/?P=2
 !||ads.freewheel.tv^
-||demdex.net^
 /b/ss/*&aqe=$domain=nikkeibp.co.jp
 !下記行がないと会員登録のボタンが押せない2018.10.28
 @@||sstats.nikkeibp.co.jp/b/ss/nbpinfprod
-||omtrdc.net^
 ||b97.yahoo.co.jp/pagead/
 ||b92.yahoo.co.jp/search/?
 ||s.yimg.jp/images/listing/tool/cv/conversion.js
-||imrworldwide.com^
 !||1c6e2.v.fwmrm.net/ad/
 @@||adm.fwmrm.net^*/admanager.js$script,domain=nikkeibp.co.jp
 !-----------------------------------------------------------------------
@@ -1612,11 +1518,9 @@ www.jiji.com##div[style="width:300px; height:250px;"]
 jiji.com##aside.ArticleInnerAD
 
 !東洋経済
-toyokeizai.net##.ad-bnr
 toyokeizai.net###information
 toyokeizai.net###topic-board
 toyokeizai.net###trend-library
-toyokeizai.net###adexchange
 
 !共同 KYODO
 !nordot.app
@@ -1625,7 +1529,6 @@ toyokeizai.net###adexchange
 !adblockerが出る
 !||nordot.app/images/newsnor/kiji/js/pc/ads.js
 ||log.nordot.jp^$ping
-||livelylaugh.com^
 ||storage.googleapis.com/didna-prod/latest/didna_prebid.js.gz
 ||static.solutionshindsight.net/hindsightipads/hindsightipads.min.js
 nordot.app##.adFooterDFPMobile
@@ -1634,7 +1537,6 @@ nordot.app##+js(abort-current-inline-script, document.createElement, admiral)
 
 !朝日
 www.asahi.com##.AdMod
-||ad.yieldlab.net^
 !下記ページの画像が見れない
 !http://www.asahi.com/ad/mask/
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/363
@@ -1662,8 +1564,6 @@ www.asahi.com##a[href^="https://digital.asahi.com/pr/"]
 
 !読売
 !||yomiuri.co.jp/cont2/ad/js/ad_world.js
-||impact-ad.jp^
-||adserver.adtechjp.com^
 ||yomiuri.co.jp/cont2/ad/
 !文字列選択したときのポップアップ？
 !http://www.afpbb.com/であわせて読みたいが消えてしまう
@@ -1746,12 +1646,10 @@ news.ntv.co.jp##.publicity-contents:has(> #div-gpt-trenta_pc_1st_rec)
 !TBS
 !||web-jp.ad-v.jp^
 news.tbs.co.jp##.md-banner300x250
-||aka-cdn-ns.adtechus.com^
 !@@imasdk.googleapis.com/js/sdkloader/ima3.js$domain=www.tbs.co.jp
 @@||2mdn.net^$domain=www.tbs.co.jp
 ||ad.auditude.com^
 !||vo.ad-v.jp^
-||ad-v.jp^
 ||tbs.co.jp/muryou-douga/setting/cuAdControl_v8_utf8.js
 www.tbs.co.jp##.over:has( > .wrap > .recta_bg )
 
@@ -1798,9 +1696,7 @@ mainichi.jp##.fixbtm-banner
 !毎日新聞の記事のタイトルが消える
 !mainichi.jp##.header-box
 !||cf.ad-v.jp^
-||a.teads.tv^
 mainichi.jp##.ads
-||s-adserver.cxad.cxense.com^
 !ページ表示が遅い
 !https://egg.5ch.net/test/read.cgi/software/1524667609/424-428
 ||googletagservices.com/tag/js/gpt.js$script,redirect=googletagservices.com/gpt.js
@@ -1814,7 +1710,6 @@ mainichi.jp###cxPageModalBnr
 ||sponichi.co.jp/ad_new/
 ||sponichi.co.jp/css/ad.css
 ||sponichi.co.jp/css/common/ad_freepage.css
-||ad.jp.ap.valuecommerce.com^
 sponichi.co.jp###ad
 sponichi.co.jp##div[id^="crt"]
 sponichi.co.jp###content-sub > p + div[style="width:300px;height:600px;"]
@@ -1822,7 +1717,6 @@ sponichi.co.jp###annex_pc_entertainment_mid_rect
 sponichi.co.jp##.banner03
 sponichi.co.jp###annex_pc_baseball_mid_rect
 sponichi.co.jp###annex_pc_baseball_foot_rect
-sponichi.co.jp##div[data-component="ad-basic"]
 www.sponichi.co.jp##div[class^="gmossp_adnw_"]
 www.sponichi.co.jp##.mb30:has( > div > img[src="/shopping/images/title_a.gif"])
 ||www.sponichi.co.jp/gamble/auto/images/charilotobanner005_pc.jpg
@@ -1857,7 +1751,6 @@ hochi.news##amp-ad
 hochi.news###float-bnr
 !右上新規会員登録のちらちらするアニメーションOFF
 hochi.news###new-register-button::before:style(animation:none !important)
-hochi.news##div[style^="width:600px; height:200px"]
 hochi.news##.header__ad
 
 !東スポ
@@ -1870,19 +1763,14 @@ hochi.news##.header__ad
 ||img.tokyo-sports.co.jp/wp-content/uploads/2019/09/t-spo_300-100.gif|
 www.tokyo-sports.co.jp##.side-bnr
 www.tokyo-sports.co.jp##.recommend-box.post-list-box
-tokyo-sports.co.jp##.head-bnr-area
 
 !東スポWebのような 広告ブロック外して的なモーダルレイヤーはどうやって消してます？
 !https://egg.5ch.net/test/read.cgi/software/1659697272/491
 tokyo-sports.co.jp##+js(remove-attr, oncontextmenu, body)
-||gmossp-sp.jp^
 tokyo-sports.co.jp##.ad
 ||piano.io^$ping
-||widgets.outbrain.com/outbrain.js
-||npttech.com^
 @@||cm-beacon.nakanohito.jp/cm/comment$xhr
 @@||cxense.com/cx.cce.js$script
-||taxel.jp^
 ||www.tokyo-sports.co.jp/oo/life/lsync.js
 ||npttech.com/advertising.js$script,important,redirect-rule=noop.js,domain=~vijesti.me
 !右からぴょっとでてくるBOX
@@ -1892,7 +1780,6 @@ www.tokyo-sports.co.jp##iframe[id^="offer_"]
 !NewsWeekJapan
 www.newsweekjapan.jp##.ad-teads-nw-box
 www.newsweekjapan.jp###sideAdPanel
-||ad.primead.jp^
 ||www.newsweekjapan.jp/brave/adbutler/ad-pulse.js
 
 !NEWSポストセブン
@@ -1903,7 +1790,6 @@ news-postseven.com##.inner-ad
 ||news-postseven.com/img3_renew/banner/
 news-postseven.com##a[href$="?_from=sidebanner"]
 https://www.news-postseven.com/wp-content/plugins/shogakukan-utility/static/ad-pulse-sgk.js
-||news-postseven.com/uploads/*/banner_300x300.png
 news-postseven.com##.su-modal
 news-postseven.com##body[style^="overflow:"]:style(overflow: auto !important;)
 news-postseven.com###ad-pc-top-3
@@ -1912,8 +1798,6 @@ news-postseven.com###ad-pc-top-1
 news-postseven.com##[id^="div-gpt-ad"]:style(width:1px!important;height:1px!important;min-width:1px!important;min-height:1px!important;margin:0!important;padding:0!important;overflow:hidden!important;opacity:0!important)
 
 !dwango
-||adn-d.sp.gmossp-sp.jp^
-||adn-i.sp.gmossp-sp.jp^
 news.dwango.jp##.bnrs
 news.dwango.jp##div[id^="gmossp_ad_"]
 
@@ -1928,7 +1812,6 @@ www.jprime.jp###pc_billboard:upward(1)
 
 !J-Cast
 j-cast.com##.adunit
-j-cast.com##.ad_entry_toptext
 
 !サンスポ
 www.sanspo.com##.adRectangleBanner
@@ -1944,15 +1827,10 @@ www.sanspo.com##.article__inline-gptAd
 ||reuters.com/reuters_ads_framework.js
 !トラッキング
 ||qsearch.media.net/log?
-||async01.admantx.com^
 reuters.com###spacerElement
-reuters.com##[data-testid="ResponsiveAdSlot"]
 
 !investing.com
 i-invdn-com.akamaized.net/js/n/promotion-popup-1.06.min.js
-investing.com###PromoteSignUpPopUp
-investing.com##+js(remove-class, has-ads-free-promo-header, body)
-investing.com##+js(set-constant, window.google_ad_status, 1)
 
 !西日本新聞
 ||luxa.sslcs.cdngc.net/dynimg/
@@ -1992,7 +1870,6 @@ gendai.media###PA_pc_inArticle
 gendai.media###GB_pc_inArticle
 gendai.media###pc_ad1
 gendai.media###BB_pc_inArticle
-||macro.adnami.io^
 ||fireworkapi1.com^
 gendai.media##.ad-slider--list__ad
 gendai.media##.ad-slider
@@ -2013,8 +1890,6 @@ nikkan-spa.jp##.mainColumnBannerArea
 
 !realsound
 realsound.jp###gStickyAd
-realsound.jp###ad_entryBottom
-realsound.jp##.entryBottomAd
 realsound.jp##.ad
 
 !リアルライブ
@@ -2028,12 +1903,10 @@ the-ans.jp##div[class="box box-center side-box side-box-top"]
 japanese.engadget.com###ldrBoardAd
 !||advertising.com^
 ||s.yimg.com/av/curveball/ads/
-||ads.yap.yahoo.com^
 !||b.aol.com/ping?
 !||b.aol.com/vanity/?ts=
 !EasyListから
 @@||aolcdn.com^*/adswrapper.$domain=aol.com|engadget.com|games.com|huffingtonpost.com|mapquest.com|stylelist.ca
-||aka-cdn.adtechus.com^
 ||jp.at.atwola.com/adcount/
 !||adserver-as.adtech.advertising.com^
 japanese.engadget.com###atwAdFrame0
@@ -2042,13 +1915,7 @@ japanese.engadget.com###atwAdFrame0
 !trilltrill
 trilltrill.jp##div[id^="div-gpt-"]:not([style^="width: 1px; height: 1px; position: absolute; left: -10000px; top: -"])
 trilltrill.jp##[id^="div-gpt-ad"]:not([style^="width: 1px; height: 1px; position: absolute; left: -10000px; top: -"])
-trilltrill.jp##.sideBar-GAM_Middle
-trilltrill.jp##.sideBar-GAM
-trilltrill.jp##.main-bottom__container
-||adingo.jp^
 ||flux-cdn.com/client/$script
-||anymind360.com^
-||browsiprod.com^
 
 !Wired
 wired.jp##.ad-background-holder
@@ -2056,7 +1923,6 @@ wired.jp##.banner-pc-banner-wsky
 
 !ギズモード
 gizmodo.jp##.ad-banner
-gizmodo.jp##.s-body-ad
 gizmodo.jp##.p-post-ad
 
 !聯合ニュース
@@ -2072,12 +1938,9 @@ kyoto-np.co.jp##.headerAdArea
 kyoto-np.co.jp##.BnrLnkSbs
 
 !まんたんウェブ
-mantan-web.jp##.ad-rec
 mantan-web.jp##.ad-rec--left
 mantan-web.jp##.ad-rec--right
-mantan-web.jp##.ad-fb
 ||adresult.jp^
-||adresult.genieesspv.jp^
 mantan-web.jp##.conteiner__head:has( > .ad-billboard)
 
 !すらど
@@ -2090,23 +1953,18 @@ srad.jp###gpt-sd_index_rec
 srad.jp##.srad-contentad-banner
 
 !Slashdot 全面見直し2019.10月
-||d3tglifpd8whs6.cloudfront.net^
 ||a.fsdn.com/sd/js/scripts/ad.js?
 ||cdn-social.janrain.com^
 ||ads.pro-market.net/ads/scripts/site-
-||ml314.com^
 ||stack-sonar.com/ping.js
 ||tag.crsspxl.com/s1.js?
 ||rpxnow.com/js/lib/login.slashdot.org/engage.js
 ||a.fsdn.com/sd/js/scripts/min/deals-min.js?
-||ssl.google-analytics.com/ga.js
 ||analytics.slashdotmedia.com/sd.js
 ||licdn.com/li.lms-analytics/
 ||slashdot.org/images/js.gif?
 slashdot.org##.adwrap
 slashdot.org##article:has(div[class="ntv-sponsored-disclaimer"])
-slashdot.org###slashdot_deals
-slashdot.org##.ad-blocked-newsletter
 slashdot.org##.advertisement
 ||a.fsdn.com/sd/font/sdicon.woff?
 slashdot.org##.deals-rail
@@ -2139,9 +1997,7 @@ www.oricon.co.jp##.gmossp_ad_frame
 @@||doubleclick.net^$domain=www.oricon.co.jp
 www.oricon.co.jp##.block-header-banner-wrapper
 www.oricon.co.jp##._popIn_recommend_article:has( > ._popIn_recommend_art_media:has-text(/^AD/))
-oricon.co.jp##.break-ad-box
 www.oricon.co.jp##.overlay-ad-area
-||player.gliacloud.com^$third-party
 oricon.co.jp##+js(remove-attr, oncontextmenu|onmousedown|onselectstart, .all-lyrics)
 www.oricon.co.jp##ins[id^="gpt_unit_/"]
 
@@ -2158,25 +2014,18 @@ www.itmedia.co.jp###ITT
 ||itmedia.co.jp/css/news/ad.css
 ||itmedia.co.jp/js/ad.js
 ||itmedia.co.jp/js/news/ad.js
-||dlv.itmedia.jp/adsv/
-||adserver.cxad.cxense.com^
 www.itmedia.co.jp##.colBox.colBoxArtTopRcm
 !http://www.afpbb.comで、話題の記事が消えてしまう
 !||cdn.cxense.com/cx.js
 ||beacon.watch.impress.co.jp/measure
 !itmedia検索時の広告
-||google.com/afs/ads?
 itmedia.co.jp###ads_content_top
 ||itmedia.co.jp/js/pcuser/ad.js
 ||itmedia.co.jp/css/pcuser/ad.css
 ||static.ads-twitter.com/uwt.js
 www.itmedia.co.jp###body_insert_ad
-itmedia.co.jp##iframe[id^="cxWidget_"]
 www.itmedia.co.jp##.colBoxR50:has(> div[id^="div-gpt-ad-"])
-nlab.itmedia.co.jp##.bannar
 !スクロールすると左からぴょっと出てくるvideo
-||flux-cdn.com^$third-party
-||geniee.jp^$third-party
 ||logly.co.jp/lift_widget.js?adspot_id=
 nlab.itmedia.co.jp##.admsg
 
@@ -2206,27 +2055,15 @@ atmarkit.co.jp###dmp
 fandom.com###top-right-boxad-wrapper
 fandom.com###WikiaTopAds
 fandom.com###WikiaBar
-fandom.com##.top-ads-container
 fandom.com##.bottom-ads-container
 !右バーちらつき
 doubleclick.net^$xhr,redirect-rule=noop.txt
 fandom.com##.ad-slot
-||ad.gt^
 static.wikia.nocookie.net/fandom-ae-assets/prebid.js$from=~prebid.org
-||quantserve.com^
 fandom.com##+js(set-constant, wgAffiliateEnabled, false)
-fandom.com##+js(trusted-set-cookie, addtl_consent, 1~, 1year)
-fandom.com##+js(trusted-set-cookie, tracking-opt-in-status, rejected, 1year)
-fandom.com##+js(trusted-set-cookie, euconsent-v2, CPt3fQAPt3fQACNAFAENDLCgAAAAAAAAACiQAAAOCgDAB-AIsAZ8A6QDBAHBAAAA.YAAAAAAAAAAA, 1year)
-fandom.com##+js(set-constant, optimizely, {})
-fandom.com##+js(set-constant, optimizely.initialized, true)
-fandom.com##+js(set-cookie, Geo, OK)
 fandom.com##.notifications-placeholder
 
 !StackOverflow
-||ssum-sec.casalemedia.com^
-||static.adzerk.net^
-||edge.quantserve.com^
 superuser.com###herobox
 superuser.com##.feed-icon
 superuser.com##.adzerk-vote
@@ -2241,12 +2078,9 @@ wikiwiki.jp###title + br + br + div[id^="div-gpt-ad"] + br
 wikiwiki.jp###title + br + br + div[id^="div-gpt-ad"] + br + br
 wikiwiki.jp###menubar > div[style="width:240px;height:207px;margin: 5px auto;"]:first-child
 wikiwiki.jp###menubar > div[style="width:240px;height:207px;margin: 5px auto;"]:first-child + p
-wikiwiki.jp###inbound-ad-container
 
 !msn
 ||msn.com/advertisement.ad.js
-||aolcdn.com/ads/
-||ads.linkedin.com^
 !誤爆
 !www.msn.com##li[class*='ad']
 www.msn.com##.widead
@@ -2295,13 +2129,10 @@ encount.press###gmo_bb_recommend
 
 !a8.net
 ||a8.net/svt/bgt?
-||a8.net^$third-party
 
 !斧
-||cd.ladsp.com^
 axfc.net##a[href^="http://click.ad-stir.com/"]
 axfc.net##.bnf
-||js.ad-stir.com^
 ||d.href.asia/nw/d/ajs.php?zoneid=
 
 !downdetector
@@ -2309,15 +2140,12 @@ downdetector.jp##.ad
 downdetector.com##.ad
 
 !GIGAZINE
-gigazine.net###EndFooter
 ||i.gzn.jp/images/
 gigazine.net###G_EF2ND
 !gigazine.net###G_EF
 !gigazine
 !関連コンテンツの広告BOX、下記で消えるが表示がずれてしまう
 !gigazine.net##li.rl-list-item:has(> div[id^="div-gpt-ad-"])
-gigazine.net###Google_TC
-gigazine.net###LT
 
 !QuickTimes
 this.kiji.is###hindsight-ads-iframe-1
@@ -2329,7 +2157,6 @@ this.kiji.is###hindsight-ads-iframe
 ||tatic.solutionshindsight.net/hindsightipads/hindsightipads.min.js
 
 !東京ニュース通信社
-nordot.app##.main__ad
 
 !excite
 excite.co.jp##.yadsOverlay
@@ -2357,7 +2184,6 @@ www.excite.co.jp###gpt_pc_news_top_1st_rec
 blog.excite.co.jp###gpt_pc_blog_header
 
 !Asciiデジタル
-||i.t.webtracker.jp^
 ascii.jp##div[class^="ad"]
 !https://egg.5ch.net/test/read.cgi/software/1604519108/435
 ||googletagmanager.com^$domain=ascii.jp
@@ -2392,7 +2218,6 @@ www.tumblr.com##.dfp-ad-container
 www.tumblr.com###sidebar-ad
 
 !住所でポン
-||sda.seesaa.jp^
 
 !AccuWeather
 accuweather.com###header-davek
@@ -2414,7 +2239,6 @@ weathernews.jp##section.block > div:has( > div[id^="div-gpt-ad-"])
 w.atwiki.jp##.atwiki-ads-margin
 
 !bing
-bing.com##.b_ad
 www.bing.com##li:has( > ul > li > div > h2.b_ads1line )
 bing.com##.b_algo:has( > div.b_caption > p:matches-css-before(content: "Ad"))
 bing.com##.b_algo:has( > div.b_caption > p:matches-css-before(content: "広告"))
@@ -2440,14 +2264,11 @@ xrea.com###vdbanner
 www.4gamer.net##.sidetop
 www.4gamer.net##.ad_top
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/313
-4gamer.net##.banner_left_4g
-4gamer.net##.satellite_banner
 !たまにアクセスすると初めに表示される全画面の広告。右上にスキップボタンあり。
 ||polymorphicads.jp^
 ||www.4gamer.net/image/tag_affiliate_ad.gif
 ||ad.poly.admatrix.jp^
 4gamer.net##.ad_container
-4gamer.net##div[data-banner-framename$="AD_01"]
 4gamer.net##body:style(background:none!important)
 4gamer.net###NOTIFY_EVENT
 4gamer.net###NOTIFY_EVENT_BAR
@@ -2483,22 +2304,18 @@ www.pixiv.net##section.ad
 !https://egg.5ch.net/test/read.cgi/software/1540428057/307-313
 !www.pixiv.net##a[target="premium_noads"]:has-text(広告を消す)
 www.pixiv.net##a[href="/premium/lead/lp?g=anchor&i=work_detail_remove_ads"]
-||pixon.ads-pixiv.net^
 !https://egg.5ch.net/test/read.cgi/software/1540428057/314-315
 !www.pixiv.net##section + a[rel="noopener"][class^="sc-"][href^="/member_illust.php?"]
 !https://egg.5ch.net/test/read.cgi/software/1540428057/316-317
 !www.pixiv.net###root > div > div > div > div > div[class^="sc-"]:first-child
 !右サイドの広告
 www.pixiv.net##iframe[name="300x250"]:upward(1)
-dic.pixiv.net##.d_header
 
 !imgur
 ||s.imgur.com/min/advertising.js
 imgur.com###div-ad-top_banner
 ||s.imgur.com/images/house-cta/ad-free/
-||apps.media-lab.ai^
 imgur.com##+js(nano-setTimeout-booster, /function\(\)\{try\{|adBegan/, 5000, 0.02)
-imgur.com##+js(set-constant, ADBLOCKED, false)
 imgur.com##.ad-slot
 
 !BIGLOBE
@@ -2516,7 +2333,6 @@ news.biglobe.ne.jp###gadsOverlayUnit
 !beacon
 ||widget.iid-network.jp^
 ||gamespark.jp/base/scripts/infinite_scroll_article_cxense_ad_tracking.js
-||gamespark.jp/feature/jackAD/
 ||gamespark.jp/feature/advertising/
 gamespark.jp###danglingList
 gamespark.jp##li.item:has(> a > article > img[alt^="【PR】"])
@@ -2525,15 +2341,11 @@ www.gamespark.jp##.jackad
 www.gamespark.jp##.main-ad
 
 !モデルプレス
-||g2.gumgum.com^
 mdpr.jp##span[id^="ad_is_"]
-||moatads.com^
-mdpr.jp##.c-adBottomOverlay
 
 !ナタリー
 natalie.mu###rectanglebanner
 natalie.mu##.NA_ad300x250
-natalie.mu##.NA_ad
 
 !DailyNews
 dailynewsonline.jp###adSideA
@@ -2558,12 +2370,8 @@ tver.jp###ADoverlay
 
 !tver,fod,fuji,2020.05.16
 !https://tver.jp/episode/72014325
-||ad.sxp.smartclip.net^
-||adform.net^
-||dsp.adfarm1.adition.com^
 ||fod.fujitv.co.jp/ad/
 ||fod.fujitv.co.jp/mz/AdJson4_ssl.aspx
-||fod-cm-ad-v.webcdn.stream.ne.jp^
 ||tokyo.in.treasuredata.com/postback/v3/event/010_fod_dl_spotx/ad_log
 
 !TVerでテレ東だけが見れない
@@ -2584,18 +2392,14 @@ spotify.com##.ads-container__inner
 ||spclient.wg.spotify.com/ads/
 !/log/pageview$domain=spotify.com
 !||open.spotify.com/log/pageview
-||fastly-insights.com^
-||adeventtracker.spotify.com^
 open.spotify.com##div[data-testid="test-ref-div"]:upward(1)
 open.spotify.com##span[dir="auto"][draggable="true"]:style(user-select: auto!important;-webkit-touch-callout: default!important;-webkit-user-select: auto!important;-moz-user-select: auto!important;-ms-user-select: auto!important;)
 !vmwareで真っ白になる 2022.7.23
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/453
 !||cookielaw.org^$third-party
-||sentry.io^$third-party
 !プレイリスト内次の曲で左下にぴょこっと出るやつ
 open.spotify.com##div[data-testid="CoverSlotExpanded__container"]
 www.google.*##+js(set-constant, rwt, noopFunc)
-www.google.*##+js(remove-attr, ping, div[id="search"] a[data-ved][ping])
 spotify.com##div > div[aria-live="polite"]:not([data-testid="top-result-card"])
 !Modal start--------------<
 !→show creditが見れなくなるのでやめた。2022.6.29
@@ -2735,7 +2539,6 @@ www.crank-in.net##.ad-list-m
 www.crank-in.net##.ad-area-list
 
 !investing.com
-investing.com##.generalOverlay
 !||i-invdn-com.akamaized.net/js/ads.js
 
 !発言小町
@@ -2753,7 +2556,6 @@ komachi.yomiuri.co.jp##.topi-ad-rec1
 !@@||search.popin.cc/news/select
 !komachi.yomiuri.co.jp###_popIn_recommend_otekomachi
 !komachi.yomiuri.co.jp###_popIn_recommend
-komachi.yomiuri.co.jp##._popIn_recommend_ad_section_articles
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/25463/1598352715/220
 komachi.yomiuri.co.jp##.p-ad_gamBanner
 komachi.yomiuri.co.jp##.p-ad__middleRectangles
@@ -2766,7 +2568,6 @@ gorin.jp###entranceAD
 !https://jbbs.shitaraba.net/bbs/read.cgi/internet/24461/1510462016/455
 !||doubleclick.net^
 ||imasdk.googleapis.com^$domain=gorin.jp
-||spotxchange.com^
 gorin.jp##.vjs-ima3-ad-container
 
 !らんきんグー
@@ -2785,8 +2586,6 @@ thetv.jp##.ad
 
 !archive.today
 ||ads.wowyowapi.com^
-||top-fwz1.mail.ru^
-||liqwid.net^$third-party
 
 !よろずー
 yorozoonews.jp##.module-ad-header
@@ -2794,7 +2593,6 @@ yorozoonews.jp##.module-ad__item
 
 !President
 president.jp##.toggle-panel-ad
-president.jp##.area-billboard
 
 !---------------------------------------------------------------
 !ビーコン
@@ -2904,7 +2702,6 @@ president.jp##.area-billboard
 !||google.com/adsense/
 
 !下記三つはページ内の関連リンクなのであってよい、なくてもよい
-||google.com/adsense/domains/caf.js
 ||google.com/dp/ads?
 ||gstatic.com/domainads/
 
@@ -2965,9 +2762,6 @@ president.jp##.area-billboard
 
 !animate.tv
 ||restonovius.com^
-||data.ad-score.com^
-||tq.adventurefeeds.com^
-||track.tkbo.com^
 ||usa.odysseus-nua.com^
 ||central-messages.com^
 ||clk.rtpdn11.com^
@@ -3053,7 +2847,6 @@ president.jp##.area-billboard
 ||watch-video.net^
 ||findmedia.biz^
 ||ilo134ulih.com^
-||thebestgame2020.com^
 
 !huffingtonpost
 www.huffingtonpost.jp##.ad_spot
@@ -3062,17 +2855,9 @@ www.huffingtonpost.jp##.advertisement
 !----------------------------------------------------
 
 !その他
-||ads.pipaffiliates.com^
-||fam-ad.com^
-||speee-ad.akamaized.net^
-||amoad.com^
-||static.adroute.focas.jp^
-||nend.net^
-||gsspcln.jp^
 ||aspm.jp^
 ||pcmax.jp/image/affiliate/
 ||og-affiliate.com^
-||genieesspv.jp^$third-party
 
 ! END
 
@@ -3198,7 +2983,6 @@ www.google.co.jp,www.google.com###sbfrm_l + div
 !facebook
 !Facebookのアクセス時に下段、スクロールした時に中央に出るコンテンツをFacebookでチェックログイン または 新しいアカウントを作成をブロックするフィルタ
 !https://egg.5ch.net/test/read.cgi/software/1556498678/363
-facebook.com###pagelet_growth_expanding_cta
 
 !weblio
 weblio.jp###footFixBar
@@ -3243,7 +3027,6 @@ abema.tv##:xpath(//span[contains(text(), "詳細を見る")]/parent::p/parent::a
 
 !abematimes
 !左下のオンエアボックス
-times.abema.tv##.on-air
 
 !Yahoo!Japan
 yahoo.co.jp###promoarea
@@ -3279,7 +3062,6 @@ yahoo.co.jp###yjSearchPop
 
 !Yahooショッピング
 shopping.yahoo.co.jp##.uiStickyCrm
-shopping.yahoo.co.jp##.mdNorthBuyee
 shopping.yahoo.co.jp##.mdPenetrateBanner
 shopping.yahoo.co.jp##.mdItemInfoCartCount
 shopping.yahoo.co.jp###glonavi
@@ -3569,12 +3351,10 @@ www.sankei.com###footerFloatingMenu
 
 !Slashdot
 !タグ
-||tag.1rx.io^
 
 !朝日
 !ビーコン、トラッキング：１０秒ごとにビーコンが発信されてうざい
 !||pixel.parsely.com^
-||static.parsely.com^
 
 !まんたんウェブ
 mantan-web.jp##.back-to-top
@@ -3639,7 +3419,6 @@ oshiete.goo.ne.jp###are_search_footer_popup
 oshiete.goo.ne.jp###searchBtn_popup
 
 !slashdot
-slashdot.org###announcement
 
 !日経
 www.nikkei.com##.JSID_yudoMotion_closeAction
@@ -3647,7 +3426,6 @@ www.nikkei.com##.JSID_yudoMotion_closeAction
 !トラッカー
 ||atlas-endpoint.data.n8s.jp^
 ||nikkei.d1.sc.omtrdc.net/b/
-||tr.webantenna.info^
 
 !web.archive.org
 archive.org###donate_banner
@@ -3708,7 +3486,6 @@ www.youtube.com###masthead-ad > #rendering-content
 |https://pic*.zhimg.com/*|ad*.*$image
 zhihu.com##.shameimaru-section
 ! 知乎移动版下方滚动的广告 2017年3月3日
-zhihu.com##.AppMagicBanner
 ! 「在 app 中打开」按钮，放大后非常占地方
 zhihu.com##.OpenInApp
 zhuanlan.zhihu.com##.OpenInAppButton
@@ -3746,13 +3523,11 @@ view.inews.qq.com##div[data-action-id="3"]
 ! 腾讯视频 暂停时的广告内容
 v.qq.com##.txp_recommend_content
 ! 腾讯视频 嵌入式播放器下方的广告
-v.qq.com##.txp_tipbar
 
 ! 土豆视频 页面上方不断滑动的消息
 compaign.tudou.com###topbar-slider
 
 ! 凤凰网 页面下方不断滑动的消息
-ifeng.com##div[class^="bottom_box"]
 
 ! Golang 中国
 ||is.golangtc.com/bar/*
@@ -3796,7 +3571,6 @@ www.etymonline.com##.fixed.bottom-0
 zh.moegirl.org.cn###moe-open-in-app
 
 ! CSDN blog "APP内打开"
-blog.csdn.net##.feed-Sign-span
 ! CSDN blog bottom banner
 blog.csdn.net###operate
 
@@ -3834,7 +3608,6 @@ hjenglish.com##.bottomActive1212
 resu8.hjfile.cn/*$image
 
 ! B站视频上的「在App中打开」
-m.bilibili.com##.mplayer-widescreen-callapp
 ! B站文章的「在App中打开」
 bilibili.com##bili-open-app.float-btn
 ! 直播间滚动横幅
@@ -3843,7 +3616,6 @@ live.bilibili.com##div:has(> div > div.announcement-wrapper.clearfix.no-select)
 live.bilibili.com###sections-vm
 
 ! 萌百「App内打开」浮动按钮
-mzh.moegirl.org.cn###open-in-app-wrapper
 
 ! 简单心理移动版占空间的底栏
 www.jiandanxinli.com###bottom_msg
@@ -3962,192 +3734,53 @@ twitch.tv#?#.tw-avatar > img.tw-border-radius-rounded:style(border-radius: unset
 
 
 ! ===== SOURCE: local:manual-blocklist.txt
+! (all rules already included from earlier sources)
 ! Manual blocklist
 ! Additional explicit blocking rules for endpoints tested by the tester tool.
 ! These fill gaps that upstream filter lists (EasyList, EasyPrivacy, uBlock,
 ! AdGuard, Hagezi, Polish-specific lists, etc.) may not fully cover.
 !
 ! Polish SaaS / Marketing / Ads
-||d.edrone.me/api/init
-||data.sarehub.com^
-||web.snrbox.com/sdk.min.js
-||cux.io/cux-tracker.js
-||adrino.pl/adx/request
-||myao.adocean.pl/files/js/ado.js
-||app2.salesmanago.pl/static/sm.js
-||widget.intercom.io/widget/
-||widget.intercom.io/widget/0
-||widget.user.com/widget.js
 !
 ! B2B Data Brokers / DMP / Intent Data
-||j.6sc.co/6si.min.js
-||tag.clearbitscripts.com/v1/
-||ws.zoominfo.com/pixel/
-||tag.demandbase.com/
-||ml314.com/tag.aspx
-||ps.eyeota.net/pixel
-||aa.agkn.com/adscores/g.js
-||loadm.exelator.com/load/
-||ds.rlcdn.com/rlpixelid/
 !
 ! Session Replay / Advanced Analytics
-||cdn.lr-in-prod.com/LogRocket.min.js
-||web-sdk.smartlook.com/recorder.js
-||t.contentsquare.net/uxa/
-||jssdkcdns.mparticle.com/js/v2/
-||cdn.rudderlabs.com/v1.1/rudder-analytics.min.js
 !
 ! Google tracking / ads / measurement
 ! NOTE: These rules intentionally do NOT use $important so that site-specific
 ! exception rules (@@) can override them when blocking would break functionality.
-||google-analytics.com/analytics.js
-||www.google-analytics.com/analytics.js
-||www.google-analytics.com/collect
-||www.google-analytics.com/g/collect
-||www.google-analytics.com/j/collect
-||region1.google-analytics.com/g/collect
-||region1.google-analytics.com/j/collect
-||www.googletagmanager.com/gtag/js
-||www.googletagmanager.com/gtm.js
-||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
-||www.googleadservices.com/pagead/conversion.js
-||www.googleadservices.com/pagead/conversion_async.js
-||pagead2.googleadservices.com^
-||www.google.com/adsense/search/async-ads.js
-||securepubads.g.doubleclick.net/tag/js/gpt.js
-||pubads.g.doubleclick.net/gampad/ads
-||ad.doubleclick.net/ddm/activity/
-||stats.g.doubleclick.net^
-||static.doubleclick.net^
-||m.doubleclick.net^
-||mediavisor.doubleclick.net^
-||googleads.g.doubleclick.net^
-||admob-sdk.google.com/adunit
-||us.posthog.com/static/array.js
-||eu.posthog.com/static/array.js
-||us.posthog.com/static/array.full.js
-||us.posthog.com/static/exception-autocapture.js
-||us.posthog.com/static/surveys.js
-||eu.posthog.com/static/array.full.js
-||eu.posthog.com/static/exception-autocapture.js
-||eu.posthog.com/static/surveys.js
-||eu.posthog.com/static/array.full.js$script
-||eu.posthog.com/static/exception-autocapture.js$script
-||eu.posthog.com/static/surveys.js$script
-||www.datadoghq-browser-agent.com/datadog-rum-v5.js
-||www.datadoghq-browser-agent.com/datadog-logs-v5.js
-||www.datadoghq-browser-agent.com/us1/v5/datadog-logs.js
-||www.datadoghq-browser-agent.com/us1/v5/datadog-rum-slim.js
-||cdn.pendo.io/agent/static/
-||app.pendo.io/data/ptm.gif
 !
 ! Anti-Adblock / Ad Recovery
-||v.getadmiral.com/v1/script/
-||btloader.com/tag
-||files.adrecover.com/adrcvr.js
-||uponit.com/front.js
-||asset.pagefair.com/measures.js
-||cdn.blockadblock.com/blockadblock.js
-||cdnjs.cloudflare.com/ajax/libs/fuckadblock/3.2.1/fuckadblock.min.js$important
-||cdnjs.cloudflare.com/ajax/libs/fuckadblock/3.2.1/fuckadblock.min.js$script,important
-||detectadblock.com^$important
-||www.detectadblock.com^$important
-||gdpr-tcfv2.sp-prod.net/wrapperMessagingWithoutDetection.js
 !
 ! Email Tracking Pixels
-||u0.ct.sendgrid.net/wf/open
-||track.hubspot.com/__ptq.gif
-||list-manage.com/track/open.php
-||cmail.createsend.com/t/
-||lt.actcampaign.com/open
-||email.mailgun.net/o/
-||email.mailgun.net/o/0
-||sibautomation.com/sa.js
-||f.convertkit.com/ckjs/ck.5.js
-||trk.klclick.com^
 !
 ! Consent / CMP exact overrides
 ! NOTE: $important needed — upstream @@||app.termly.io^$third-party in cookies filter negates the block,
 ! and the tester first checks this URL via fetch(), not only as a <script>.
-||app.termly.io/embed-policy.min.js$important
-||app.termly.io/embed-policy.min.js$script,important
-||cdn.consentmanager.net/delivery/autoblocking/
 !
 ! Ad and telemetry hosts on otherwise allowed first-party domains
-||ads.microsoft.com^$important
-||analytics.allegro.pl^$important
-||reklama.wp.pl^$important
-||static.cloudflareinsights.com/beacon.min.js$important
-||ads.tiktok.com^$important
-||api-adservices.apple.com^$important
-||books-analytics-events.apple.com^$important
-||weather-analytics-events.apple.com^$important
-||xp.apple.com^$important
-||notes-analytics-events.apple.com^$important
-||metrics.icloud.com^$important
 !
 ! Retargeting / Affiliate Tracking
-||creativecdn.com/tags
-||tag.perfectaudience.com/serve/
-||ad.atdmt.com/m/a.js
-||d.impactradius-event.com^
-||pf.tradedoubler.com/pf/tr
-||cdn.viglink.com/api/vglnk.js
 !
 ! Fingerprinting / Identity Resolution
-||cdn.id5-sync.com/api/
-||launch.ats.rlcdn.com/ats.min.js
-||content.zeotap.com/sdk/idp.min.js
-||pixel.mathtag.com/event/js
-||h.online-metrix.net/fp/tags.js
-||mpsnare.iesnare.com/snare.js
 ! NOTE: $important needed — upstream @@||arkoselabs.com^$third-party in cookies filter negates the block
-||client-api.arkoselabs.com/v2/0/api.js$important
 !
 ! Native Telemetry (Smart TV, IoT, Gaming)
-||analytics.sonos.com^
-||gfe.nvidia.com/telemetry
-||steamcommunity.com/actions/LogFriendActivityUpvote
-||dis.cstream.binding.samba.tv^
-||mon.musical.ly/monitor/collect/$important
 !
 ! Ad / Monetization / Video / Widgets
-||g.ezoic.net/ezoic/ezoic.js
-||g.ezoic.net/detroitchicago/imp.gif
-||linkvertise.com/cdn/publisher.js
-||fast.wistia.com/assets/external/E-v1.js
-||fast.wistia.com/assets/external/channel.js
-||fast.wistia.com/assets/external/popover-v1.js
-||play.vidyard.com/embed/v4.js
-||widget.taggbox.com/embed-lite.min.js
-||cdn.reamaze.com/assets/reamaze.js
-||vk.com/js/api/openapi.js
-||wisepops.net/loader.js
 !
 ! Malware / Phishing / Threat Intelligence test domains
 ! NOTE: These block known malware/phishing test and threat intelligence URLs
 ! that the tester checks. $important ensures upstream exceptions don't negate them.
-||testsafebrowsing.appspot.com^$important
-||phishing.army/download/phishing_army_blocklist.txt$important
-||secure.eicar.org/eicar.com.txt$important
-||isc.sans.edu/api/threatlist/shodan/$important
-||disconnect.me/trackerprotection$important
 !
 ! Cryptojacking / Mining Pools
-||2miners.com^$important
 !
 ! Error Tracking / Telemetry Ingestion
 ! NOTE: $important needed — upstream @@||*ingest.sentry.io* in anti-adblock filter negates the block
-||o0.ingest.sentry.io^$important
-||cdnjs.cloudflare.com/ajax/libs/rollbar.js/2.26.0/rollbar.min.js$important
-||cdnjs.cloudflare.com/ajax/libs/rollbar.js/2.26.0/rollbar.min.js$script,important
-||cdn.catchjs.com^
 !
 ! Social Media Tracking
-||connect.facebook.net/en_US/fbevents.js$important
 !
 ! trybox.app players: ad popups the upstream lists miss.
-*$popup,domain=vidcore.org
 
 
 ! ===== SOURCE: local:manual-allowlist.txt
@@ -4167,5 +3800,7 @@ twitch.tv#?#.tw-avatar > img.tw-border-radius-rounded:style(border-radius: unset
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 1913
+! Total unique rules: 1545
 ! Duplicates removed: 16
+! Covered by parent domain: 53
+! Kept by an earlier category: 315
