@@ -44,6 +44,21 @@ test("assemble skips rules an earlier category already kept, except exceptions",
 	expect(stats.keptByEarlierCategory).toBe(1)
 })
 
+test("assemble drops a rule inside !#if when the same rule already ships unconditionally", () => {
+	const unconditional = source("a", "email.tracker.com$image")
+	const conditional = source("b", ["!#if (!adguard_ext_safari)", "email.tracker.com$image", "!#endif", "!#if ext_ublock", "||ad.net^", "!#endif"].join("\n"))
+	const shared = createSharedDedup(new Set())
+	const { lines } = assemble(["a", "b"], [unconditional, conditional], [], undefined, shared)
+	expect(lines.filter((line) => line.startsWith("!#") || (line !== "" && !line.startsWith("!") && !line.startsWith("[")))).toEqual([
+		"email.tracker.com$image",
+		"!#if ext_ublock",
+		"||ad.net^",
+		"!#endif",
+	])
+	const later = assemble(["c"], [conditional], [], undefined, shared)
+	expect(later.lines.some((line) => line.startsWith("email."))).toBe(false)
+})
+
 test("collectBadfilteredHosts finds plain badfiltered hosts in raw sources", () => {
 	const results = [
 		source("a", ["||example.com^$badfilter", "||other.com^$third-party,badfilter", "||kept.com^"].join("\n")),
