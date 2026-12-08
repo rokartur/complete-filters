@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test"
-import { findBadlistedUrls } from "./build-categories.ts"
+import { findBadlistedUrls, sortByPriority } from "./build-categories.ts"
 
 test("findBadlistedUrls flags manifest URLs listed in uBO badlists", () => {
 	const badlists = [
@@ -16,5 +16,15 @@ test("findBadlistedUrls flags manifest URLs listed in uBO badlists", () => {
 	expect(findBadlistedUrls(urls, badlists)).toEqual([
 		"https://easylist-downloads.adblockplus.org/exceptionrules.txt",
 		"https://hosts-file.net/ad_servers.txt",
+	])
+})
+
+test("sortByPriority builds main categories first and unlisted ones last", () => {
+	expect(sortByPriority(["zz.txt", "hagezi.txt", "aa.txt", "privacy.txt", "ads.txt"])).toEqual([
+		"ads.txt",
+		"privacy.txt",
+		"hagezi.txt",
+		"aa.txt",
+		"zz.txt",
 	])
 })

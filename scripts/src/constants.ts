@@ -11,6 +11,11 @@ export const ROOT = resolve(SCRIPT_DIR, "..")
 
 export const CATEGORIES_DIR = resolve(ROOT, "categories")
 export const FILTER_DIR = resolve(ROOT, "filter")
+// Unlisted categories go last, alphabetically.
+export const CATEGORY_PRIORITY = [
+	"ads", "privacy", "malware", "annoyances", "cookies", "polish", "regional", "social",
+	"anti-adblock", "video", "mobile", "brave", "compatibility", "mixed", "hagezi",
+]
 export const MANUAL_RULES = [
 	resolve(ROOT, "manual-rules", "manual-blocklist.txt"),
 	resolve(ROOT, "manual-rules", "manual-allowlist.txt"),

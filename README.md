@@ -16,10 +16,11 @@ Complete Filters is an aggregator of public upstream filter sources. The project
 
 - merges multiple community-maintained filter lists,
 - groups them into practical categories,
-- removes duplicate rules within each generated category,
+- ships each rule once across all categories: a rule shared by several categories stays only in the first one in the order `ads`, `privacy`, `malware`, `annoyances`, `cookies`, `polish`, `regional`, `social`, `anti-adblock`, `video`, `mobile`, `brave`, `compatibility`, `mixed`, `hagezi`; exception rules (`@@`, `#@#`) stay in every category,
+- drops `||sub.example.com^` when `||example.com^` is already kept, since it blocks every subdomain,
 - adds local compatibility and manual rules where needed.
 
-The repository is meant to provide ready-to-use category lists so you can subscribe only to the parts that fit your setup.
+The repository is meant to provide ready-to-use category lists so you can subscribe only to the parts that fit your setup. A later category leaves out what an earlier one has, so subscribe to `ads`, `privacy` and `malware` as the base and add the rest on top.
 
 ## What gets blocked
 
