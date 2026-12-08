@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 07 Dec 2026 01:06:53 UTC
+! Last modified: 08 Dec 2026 01:07:21 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 13 / 13
@@ -10646,7 +10646,7 @@ reserveamerica.com##.acm-article-share
 marriott.com,sandiegouniontribune.com,walb.com##.action-bar
 greekcitytimes.com##.adasprso-inline-container
 wccftech.com##.add-google
-bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
+bgr.com,chowhound.com,engadget.com,foodie.com,foodrepublic.com,gardenguides.com,glam.com,grunge.com,healthdigest.com,housedigest.com,hunker.com,islands.com,jalopnik.com,looper.com,nickiswift.com,planetware.com,sciencing.com,slashfilm.com,slashgear.com,thedailymeal.com,thelist.com,thetakeout.com,tvline.com,women.com,wrestlinginc.com##.add-on-google-widget
 consequence.net##.add-to-google
 usmagazine.com##.add-to-google-banner
 womansworld.com##.add-to-google-banner__wrapper___1PWZa
@@ -14109,7 +14109,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1796382635-3600.patch
+! Diff-Path: ../patches/4/4-s-1796649098-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -14718,6 +14718,16 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+google.*##div[id^="osuid_"][jsowner] > div[jscontroller] > div[class]:not([jsname]):has(> a[role="link"] svg[height="24px"] path[d^="M 0,0 14.029,76.396"][d$="30.288,1.831 L -67.63,0 Z"])
+private-banking-magazin.de##.smartIconShare
+connect.de##.footer_socialbar
+sumida-aquarium.com##div[data-sns-bg-white]
+ansa.it##.socials-wrapper
+estrelladigital.es##.sharrre-tools > div:not(.comments)
+ecuavisa.com##div[class^="styles_socialNetworkSection__"]
+ldplayer.net##div > div.inline-flex:has(> button[aria-label="Share"])
+jinsholdings.com##.mantine-Group-root
+brainpad.co.jp##.news-single__share
 unicef.or.jp##.c-sns-nav01
 shiratori-const.co.jp##.ia-Share
 stib.jp##.sns_share_box
@@ -18456,7 +18466,6 @@ nepszava.hu##.article--social-holder
 ubisoft.com##h2[data-innertext="Share"]
 stars.glavred.info##.navigation__share-btn
 bigumigu.com##.sharing-is-caring
-ak.sv##.sub_socialMedia
 cgmagonline.com##i[id$="-share"]
 doradvokat.com.ua###jp-relatedposts + h3
 techraptor.net,sexadultcomics.com,flb.ru,srsly.ru,support.mozilla.org,oita-press.co.jp,uteka.ru##.share-link
@@ -25870,7 +25879,7 @@ halktv.com.tr,alem.com.tr,tv8.com.tr,uzmantv.com,internethaber.com##.tooplay_sha
 urbanlife.tokyo,rnz.co.nz,amp.welt.de,blogs.microsoft.com,kurelife.jp,amp-welt-de.cdn.ampproject.org##.c-social
 uproxx.com##.top_share_widget > div:not(.top_share_get_link)
 cbr.com##.sharing-option > button:not([data-share="comment"])
-grafana.com,ezneering.com,flicks.com.au,gamesatis.com,makyajtrendi.com,cepfix.com##.blog-share
+valtes-sol.co.jp,grafana.com,ezneering.com,flicks.com.au,gamesatis.com,makyajtrendi.com,cepfix.com##.blog-share
 compressor.io###sidebar > .social
 virusler.info.tr##.sidebar_social
 virusler.info.tr##.s-right > .colorbg-grey-social
@@ -31096,7 +31105,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796589449-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796675878-14400.patch
 /Resources/twitter-$~xhr
 fortune.com##.info-surface:contains(Add Fortune on Google)
 marketscreener.com,zonebourse.com##.c-block.btn--action--outter:contains(Share)
@@ -31159,7 +31168,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1796382656-3600.patch
+! Diff-Path: ../patches/4/4-s-1796649120-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -33453,7 +33462,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1796523184-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1796649120-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -47943,5 +47952,5 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 44663
-! Duplicates removed: 62282
+! Total unique rules: 44672
+! Duplicates removed: 62305
