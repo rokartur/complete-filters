@@ -135,9 +135,12 @@ function appendSourceBlock(
 		}
 		const dedupKeyText = makeDedupKey(pline.text)
 		const condKey = `${dedupKeyText}\0${pline.condStack.join("\0")}`
+		// A rule kept outside any !#if already applies inside every !#if block.
+		const unconditionalKey = `${dedupKeyText}\0`
 
-		const isDuplicate = seen.has(condKey)
-		const inEarlierCategory = !isDuplicate && !isException(pline.text) && keptEarlier.has(condKey)
+		const isDuplicate = seen.has(condKey) || seen.has(unconditionalKey)
+		const inEarlierCategory =
+			!isDuplicate && !isException(pline.text) && (keptEarlier.has(condKey) || keptEarlier.has(unconditionalKey))
 		if (isDuplicate || inEarlierCategory) {
 			if (isDuplicate) stats.duplicates++
 			else {
