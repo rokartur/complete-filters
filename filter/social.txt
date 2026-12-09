@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 09 Dec 2026 01:06:46 UTC
+! Last modified: 09 Dec 2026 12:01:57 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1796753613-3600.patch
+! Diff-Path: ../patches/4/4-s-1796811143-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -405,6 +405,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 ||getbtn.com^$third-party
 ||widget.instodom.com^$third-party
 ||mediabuttons.ru^$third-party
+||tgwidget.com^$third-party
 ||d.line-scdn.net/r/web/social-plugin/js/thirdparty/loader.min.js$domain=~weleda.jp
 ||widgets-code.websta.me^$third-party
 ||graph.facebook.com/?id=$third-party
@@ -954,6 +955,8 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+galinos.gr##a[aria-label^="Μοιραστείτε"]
+lettuceclub.net##.content-container > div.pt-6:has(> div.w-full a[onclick^="linksbm"])
 nyk.com##.stories-detail-social-share
 fu-ne.co.jp##.mt-20[data-animation="fadein-up"]:has(a[href^="http://www.facebook.com/share.php?u="])
 persol-serverworks.co.jp##.postShareBox
@@ -1127,7 +1130,6 @@ waszregion.pl##button[onclick^="shareArticle"]
 fp1-siken.com,fp2-siken.com,fp3-siken.com,ap-siken.com,db-siken.com,fe-siken.com,itpassportsiken.com,nw-siken.com,pm-siken.com,sc-siken.com,sg-siken.com,takken-siken.com##.social-btn-list_mini
 united24media.com##footer > div.c-post__props:has(> ul > li > button[data-share-button])
 biggo.com.tw#?#div[class^="InteractionButtons_actionButtons"] > button:contains(分享)
-qiita.com##nav[aria-label="Breadcrumb trail"] ~ div:has(> div > button[aria-label="Share on Facebook"])
 inyourarea.co.uk##.hero-card .flex > .items-center > button
 inyourarea.co.uk##article + .flex .items-center > button
 vclock.com##.ci-share
@@ -1309,7 +1311,7 @@ mp1st.com##.mp1st-floating-bar
 mp1st.com##.mp1st-social-block
 mp1st.com##.mp1st-inline-social-block
 analyticsindiamag.com#?#div[data-radix-popper-content-wrapper] > div[data-side] > div[role="menuitem"]:contains(/^Share on/g)
-chelseafc.com##.share-pane
+encyclopedia.yivo.org,chelseafc.com##.share-pane
 senshi.to##.relative:has(> div.items-center > img[alt="Mascot"])
 politicshome.com##.av-share
 gazetaexpress.com##a[href^="https://3p3x.adj.st/"]
@@ -6412,8 +6414,8 @@ wallpaper.com##.sharingContainer
 polsatsport.pl##.nav--share
 worldsex.com##.pp-social-bar
 live.fc2.com##.m-view-share
-xhamster46.desi,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhchannel2.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhtab4.com,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,pornx.to,xhvid.com,xhamster20.desi,xhmoon5.com,xhwide1.com,48idol.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.com,xhamster14.com,xhamster15.com,xhamster17.com,xhamster18.com,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,xhamsterpremium.com##.share-control
-xhamster46.desi,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhchannel2.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhtab4.com,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,hamsterix.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*##.video-actions > li.video-actions__item:has(> button > i.reply + span)
+xhwebsite.com,xhamster46.desi,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhchannel2.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhtab4.com,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,pornx.to,xhvid.com,xhamster20.desi,xhmoon5.com,xhwide1.com,48idol.*,xhamster.com,xhamster2.com,xhamster7.com,xhamster8.com,xhamster9.com,xhamster10.com,xhamster12.com,xhamster13.com,xhamster14.com,xhamster15.com,xhamster17.com,xhamster18.com,xhamster19.com,xhamster1.desi,xhamster2.desi,xhamster3.*,xhamster4.desi,xhamster22.com,xhamster27.com,openxh.com,xhamster5.desi,xhopen.com,openxh1.com,xhamster40.com,xhamster.one,xhamster.desi,xhamsterpremium.com##.share-control
+xhwebsite.com,xhamster46.desi,xhamster44.desi,aawweb.beauty,colourxh.site,xhamster43.desi,fullxh.com,interxh.site,xhspot.com,xhwide5.com,xhchannel.com,xhchannel2.com,xhtotal.com,xhtree.com,xhwide2.com,xhlease.world,xhamsterporno.mx,valuexh.life,xhdate.world,xhtab4.com,xhbranch5.com,galleryxh.site,xhbig.com,xhaccess.com,xhofficial.com,seexh.com,xhamster42.desi,xhvid.com,xhamster20.desi,xhamster19.desi,xhwebsite2.com,xhadult3.com,xhadult2.com,xhmoon5.com,xhwide1.com,xhplanet2.com,megaxh.com,xhamster16.*,hamsterix.*,xhamster13.*,xhamster18.*,xhamster19.*,xhamster11.*,xhamster5.*,xhamster10.*,xhamster4.*,xhamster3.*,xhamster2.*,xhamster.*##.video-actions > li.video-actions__item:has(> button > i.reply + span)
 sport.tvp.pl##.news-socials
 sport.tvp.pl##.news-tags__social
 plus.nhk.jp##.stream_panel--info--header > div.stream_panel--actions > button
@@ -14870,6 +14872,8 @@ auto.ru#?#.Review__footer-col:has(> div.ReviewShare)
 ! Rambler
 !
 !+ NOT_OPTIMIZED
+qiita.com##nav[aria-label="Breadcrumb trail"] ~ div:has(> div > button[aria-label="Share on Facebook"])
+!+ NOT_OPTIMIZED
 marketingturkiye.com.tr###thb_social_links_widget-4
 !+ NOT_OPTIMIZED
 jiji.com##.web_share_api
@@ -15290,7 +15294,7 @@ href^="https://facebook.com/sharer?u=
 ##.st_twitter_custom
 ##.st_facebook_custom
 ##.st_pinterest_custom
-~kimi.com,~xmind.app,~redgifs.com,~gfycat.com,~tvtime.com,~dropbox.com,~ge.tt,~recite.com,~act.hoyolab.com##.share-page
+~wordle.global,~kimi.com,~xmind.app,~redgifs.com,~gfycat.com,~tvtime.com,~dropbox.com,~ge.tt,~recite.com,~act.hoyolab.com##.share-page
 ##.addthis_button_google_plusone_share
 ##.addthis_button_pinterest_share
 ##.social-links-block
@@ -16857,7 +16861,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796762253-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796805753-14400.patch
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
 bitcoinsensus.com##.elementor-heading-title:contains(SHARE)
@@ -16908,7 +16912,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1796753653-3600.patch
+! Diff-Path: ../patches/4/4-s-1796811162-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -18508,6 +18512,7 @@ auto.ru##.Review__footer-col:has(> div.ReviewShare)
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
+!+ NOT_OPTIMIZED
 film.ru##body > div.block:has(> div.social-likes)
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -19076,7 +19081,8 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1796753653-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1796811162-3600.patch
+!+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21203,7 +21209,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18841
-! Duplicates removed: 45596
+! Total unique rules: 18844
+! Duplicates removed: 45604
 ! Covered by parent domain: 7
-! Kept by an earlier category: 25756
+! Kept by an earlier category: 25755

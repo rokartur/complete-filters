@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Anti Adblock
 ! Description: Combined filter list for the anti-adblock category.
-! Last modified: 09 Dec 2026 01:06:46 UTC
+! Last modified: 09 Dec 2026 12:01:57 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 11 / 11
@@ -1604,6 +1604,7 @@ $subdocument,domain=urlbluemedia.shop
 ! nzz.ch
 ||gc-ingress-prod.danzz.ch/ws-ingress^
 ||tms.nzz.ch/danzz/loggr/pixel^
+||ens.nzz.ch^
 
 ! postfinance.ch
 ||postfinance.ch/*/dcs.gif
@@ -3110,6 +3111,7 @@ astroweb.pl##+js(abort-on-property-read.js, checkAds)
 aternos.org##+js(setTimeout-defuser.js, hasAdblock)
 cvninja.pl##+js(abort-on-property-write.js, fuckAdBlock)
 darmowa-telewizja.online##+js(addEventListener-defuser.js, load, onload)
+dziennikbaltycki.pl,dzienniklodzki.pl,dziennikpolski24.pl,dziennikzachodni.pl,echodnia.eu,expressbydgoski.pl,expressilustrowany.pl,gazetakrakowska.pl,gazetalubuska.pl,gazetawroclawska.pl,gk24.pl,gloswielkopolski.pl,gol24.pl,gp24.pl,gra.pl,gs24.pl,kurierlubelski.pl,motofakty.pl,naszemiasto.pl,nowiny24.pl,nowosci.com.pl,nto.pl,polskatimes.pl,pomorska.pl,poranny.pl,sportowy24.pl,strefaagro.pl,strefabiznesu.pl,stronakobiet.pl,telemagazyn.pl,to.com.pl,wspolczesna.pl##+js(aeld, , show)
 dziwnekomiksy.pl##body>*:style(filter: blur(0px) !important;)
 filmweb.pl##+js(setTimeout-defuser.js, notDetected)
 filmweb.pl#@#+js(abort-current-inline-script.js, decodeURIComponent, newAdblockBoardDisplayed)
@@ -4165,6 +4167,7 @@ telepolis.de#@#.ad
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
+tariffando.it#@#.sponsored-ads
 futureaudiophile.com#@#.adslot_1
 futureaudiophile.com#@#.adslot
 futureaudiophile.com#@#.adunit
@@ -5540,7 +5543,7 @@ sanalkurs.net###toast-container > .toast-error[aria-live="assertive"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 4130
+! Total unique rules: 4133
 ! Duplicates removed: 3015
 ! Covered by parent domain: 7
 ! Kept by an earlier category: 4450

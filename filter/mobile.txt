@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Mobile
 ! Description: Combined filter list for the mobile category.
-! Last modified: 09 Dec 2026 01:06:47 UTC
+! Last modified: 09 Dec 2026 12:01:58 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 7 / 7
@@ -2917,6 +2917,7 @@ zdalnakontrola.pl
 ||baichuan-sdk.alicdn.com^
 ||baichuan-sdk.taobao.com^
 ||bdcdncnc.inter.71edge.com^
+||beaconcdn.qq.com^
 ||bes-mtj.baidu.com^
 ||bgg.baidu.com^
 ||bianxian.com^
@@ -3164,6 +3165,7 @@ zdalnakontrola.pl
 ||search3-search.ixigua.com^
 ||search5-search-hl.ixigua.com^
 ||search5-search.ixigua.com^
+||sentry.music.163.com^
 ||service.changhong.upgrade2.huan.tv^
 ||service.vmos.cn^
 ||shihuo-new.log.shihuocdn.cn^
@@ -3230,6 +3232,7 @@ zdalnakontrola.pl
 ||update.lejiao.tv^
 ||update0.aiclk.com^
 ||upgrade-update.hismarttv.com^
+||uranus.jd.com^
 ||us.l.qq.com^
 ||usr-api.aiclk.com^
 ||v.110route.cn^
@@ -3251,6 +3254,7 @@ zdalnakontrola.pl
 ||w1.kskwai.com^
 ||wcp.taobao.com^
 ||weather-community-drcn.weather.dbankcloud.cn^
+||webstat.qiumibao.com^
 ||wildcard.moatads.com.edgekey.net^
 ||wn.x.jd.com^
 ||ws.sj.qq.com^
@@ -3338,6 +3342,7 @@ x.com,twitter.com,eventbrite.com,wunderground.com,accuweather.com,formula1.com,l
 ||cdn.pornhaven.ai/design/ads/preroll/$media,domain=hentaihaven.xxx
 
 ! golf-live.at consent prereq
+||ioam.de^$3p
 
 ! Scroll fix
 cnn.com##body,html:style(overflow: auto !important; position: initial !important;)
@@ -3345,6 +3350,7 @@ cnn.com##body,html:style(overflow: auto !important; position: initial !important
 ! amgreatness.com
 
 ! corriere.it
+/utag.sync.js
 
 ! notebookcheck
 ||html-load.com/loader.min.js$from=~dogdrip.net|~infinityfree.com|~smsonline.cloud
@@ -3481,6 +3487,7 @@ timesofindia.indiatimes.com##+js(prevent-fetch, tvid.in/log/)
 ||meenetiy.com^
 ||mufaommef.com^
 ||nalraughaksie.net^
+||nakedanalytics.net^
 ||nohcutlips.com^
 ||noticedbibi.com^
 ||nudistsscalma.com^
@@ -3527,8 +3534,10 @@ fmovies.co###ics
 /d3.php?m=
 /sbar.json?key=$script
 /pixel/sbe?
+/pixel/nvrwe?
 /pixel/purst?
 /pixel/pure
+/impr.gif?
 /ren.gif?
 /en/ruwl?
 .com/watch.*&kw=$third-party
@@ -3563,6 +3572,7 @@ tv.youtube.com##+js(trusted-replace-xhr-response, '"adPlacements"', '"no_ads"', 
 www.youtube.com##+js(trusted-replace-fetch-response, /"adPlacements.*?([A-Z]"\}|"\}{2\,4})\}\]\,/, , player?)
 
 ! www.youtube.com##+js(trusted-rpnt, script, (function serverContract(), 0;"YOUTUBE_PREMIUM_LOGO"!==ytInitialData?.topbar?.desktopTopbarRenderer?.logo?.topbarLogoRenderer?.iconImage?.iconType&&(location.href.startsWith("https://www.youtube.com/tv#/")||location.href.startsWith("https://www.youtube.com/embed/")||document.addEventListener("DOMContentLoaded"\,(function(){const t=()=>{const t=document.getElementById("movie_player");if(!t)return;if(!t.getStatsForNerds?.()?.debug_info?.startsWith?.("SSAP\, AD"))return;const e=t.getProgressState?.();e&&e.duration>0&&(e.loaded<e.duration||e.duration-e.current>1)&&t.seekTo?.(e.duration)};t()\,new MutationObserver((()=>{t()})).observe(document\,{childList:!0\,subtree:!0})})));(function serverContract(), sedCount, 1)
+www.youtube.com##+js(nano-stb, [native code], 17000, 0.001)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/20586#issuecomment-2144781835
 www.youtube.com##+js(json-prune-fetch-response, playerAds adPlacements adSlots playerResponse.playerAds playerResponse.adPlacements playerResponse.adSlots, , propsToMatch, /playlist?)
@@ -3570,6 +3580,7 @@ www.youtube.com##+js(json-prune-fetch-response, playerAds adPlacements adSlots p
 www.youtube.com##+js(json-prune-fetch-response, playerAds adPlacements adSlots playerResponse.playerAds playerResponse.adPlacements playerResponse.adSlots [].playerResponse.adPlacements [].playerResponse.playerAds [].playerResponse.adSlots, , propsToMatch, /player?)
 www.youtube.com##+js(json-prune-xhr-response, playerAds adPlacements adSlots playerResponse.playerAds playerResponse.adPlacements playerResponse.adSlots [].playerResponse.adPlacements [].playerResponse.playerAds [].playerResponse.adSlots, , propsToMatch, /\/player(?:\?.+)?$/)
 
+m.youtube.com,music.youtube.com,youtubekids.com,youtube-nocookie.com##+js(json-prune, playerResponse.adPlacements playerResponse.playerAds playerResponse.adSlots adPlacements playerAds adSlots important)
 ! https://github.com/uBlockOrigin/uAssets/commit/dcc916887449356e46aa426cae634954465dedfb
 www.youtube.com##+js(set, yt.config_.EXPERIMENT_FLAGS.web_bind_fetch, false)
 !
@@ -3654,11 +3665,14 @@ courier-journal.com,courierpress.com,detroitnews.com,freep.com,greenbaypressgaze
 ! 5ch.net (japanese)
 ||thench.net^$third-party
 ! cookpad.com (japanese)
+||flux-cdn.com/plugin/common/analytics/
 ||cookpad-ads.com^
 /assets/ad/*
 ! Cleabit tracking
+||clearbit.com^$3p
 ||clearbitjs.com^
 ! bookoffonline.co.jp (japanese) https://community.brave.app/t/topic/483981
+||h-cast.jp^$3p
 ! tn.com.ar
 @@||scdn.cxense.com^$domain=tn.com.ar
 @@||cdn.cxense.com^$domain=tn.com.ar
@@ -3760,6 +3774,7 @@ courier-journal.com,courierpress.com,detroitnews.com,freep.com,greenbaypressgaze
 ||revcontent.com^$third-party
 ! Trackers
 ||google.com/log?format=
+||pagefair.net^
 ! Admiral snippets
 247sports.com,androidpolice.com,bringmethenews.com,mensjournal.com,arstechnica.com,audizine.com,blackenterprise.com,boston.com,britannica.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thenerdstash.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com##+js(acs, document.createElement, admiral)
 howtogeek.com,variety.com,rollingstone.com,artnews.com,wwd.com,bgr.com,dotesports.com,billboard.com,vibe.com,thegatewaypundit.com##+js(acs, document.createElement, googletag)
@@ -3767,6 +3782,7 @@ gbatemp.net##+js(set, admiral, noopFunc)
 howtogeek.com,androidpolice.com,billboard.com,brobible.com,cbr.com,collider.com,destructoid.com,dualshockers.com,gamerant.com,givemesport.com,lehighvalleylive.com,lonestarlive.com,mensjournal.com,nypost.com,qtoptens.com,screenrant.com,si.com,thegamer.com,thenerdstash.com,thestreet.com,simpleflying.com,stealthoptional.com,variety.com##+js(abort-on-property-read, googletag)
 abc17news.com,adoredbyalex.com,agrodigital.com,al.com,aliontherunblog.com,allaboutthetea.com,allmovie.com,allmusic.com,allthingsthrifty.com,amessagewithabottle.com,androidpolice.com,antyradio.pl,artforum.com,artnews.com,awkward.com,awkwardmom.com,bailiwickexpress.com,barnsleychronicle.com,becomingpeculiar.com,bethcakes.com,blogher.com,bluegraygal.com,briefeguru.de,carmagazine.co.uk,cattime.com,cbr.com,chaptercheats.com,cleveland.com,collider.com,comingsoon.net,commercialobserver.com,competentedigitale.ro,crafty.house,dailyvoice.com,decider.com,didyouknowfacts.com,dogtime.com,dualshockers.com,dustyoldthing.com,faithhub.net,femestella.com,footwearnews.com,freeconvert.com,frogsandsnailsandpuppydogtail.com,fsm-media.com,funtasticlife.com,fwmadebycarli.com,gamerant.com,gfinityesports.com,givemesport.com,gulflive.com,helloflo.com,homeglowdesign.com,honeygirlsworld.com,hotcars.com,howtogeek.com,insider-gaming.com,insurancejournal.com,jasminemaria.com,kion546.com,lehighvalleylive.com,lettyskitchen.com,lifeinleggings.com,liveandletsfly.com,lizzieinlace.com,localnews8.com,lonestarlive.com,madeeveryday.com,maidenhead-advertiser.co.uk,makeuseof.com,mardomreport.net,masslive.com,melangery.com,milestomemories.com,mlive.com,modernmom.com,momtastic.com,mostlymorgan.com,motherwellmag.com,movieweb.com,muddybootsanddiamonds.com,musicfeeds.com.au,nationalreview.com,nj.com,nordot.app,nothingbutnewcastle.com,nsjonline.com,oakvillenews.org,observer.com,oregonlive.com,pagesix.com,pennlive.com,pinkonthecheek.com,predic.ro,puckermom.com,qtoptens.com,realgm.com,robbreport.com,royalmailchat.co.uk,samchui.com,sandrarose.com,screenrant.com,sheknows.com,sherdog.com,sidereel.com,silive.com,simpleflying.com,sloughexpress.co.uk,spacenews.com,sportsgamblingpodcast.com,spotofteadesigns.com,stacysrandomthoughts.com,ssnewstelegram.com,superherohype.com,syracuse.com,tablelifeblog.com,thebeautysection.com,thecelticblog.com,thecurvyfashionista.com,thefashionspot.com,thegamer.com,thegamescabin.com,thenerdyme.com,thenonconsumeradvocate.com,theprudentgarden.com,thethings.com,timesnews.net,topspeed.com,toyotaklub.org.pl,travelingformiles.com,tutsnode.org,tvline.com##+js(rmnt, script, '"v4ac1eiZr0"')
 howtogeek.com,baeldung.com,cheatsheet.com,pwinsider.com,mensjournal.com##+js(rmnt, script, admiral)
+usatoday.com##+js(set, gnt.x.adm, '')
 howtogeek.com,247sports.com,cbsnews.com,cbssports.com,indiewire.com,masslive.com,pennlive.com,nypost.com,pagesix.com,syracuse.com##+js(rmnt, script, '"data-adm-url"')
 ! Avoid Admiral bait domain trigger
 @@||succeedscene.com^$script,third-party
@@ -4471,7 +4487,7 @@ howtogeek.com,247sports.com,cbsnews.com,cbssports.com,indiewire.com,masslive.com
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 2347
-! Duplicates removed: 1484
-! Covered by parent domain: 9714
-! Kept by an earlier category: 11503
+! Total unique rules: 2363
+! Duplicates removed: 1477
+! Covered by parent domain: 9997
+! Kept by an earlier category: 11211
