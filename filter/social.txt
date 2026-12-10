@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 09 Dec 2026 12:01:57 UTC
+! Last modified: 10 Dec 2026 01:13:05 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1796811143-3600.patch
+! Diff-Path: ../patches/4/4-s-1796850657-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +955,7 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+phoenix.de##.c-share__main
 galinos.gr##a[aria-label^="Μοιραστείτε"]
 lettuceclub.net##.content-container > div.pt-6:has(> div.w-full a[onclick^="linksbm"])
 nyk.com##.stories-detail-social-share
@@ -1037,7 +1038,7 @@ ncbank.co.jp##.p-single-index-sidebar-ttl:has(+ .p-single-index-sidebar-sns-list
 ncbank.co.jp##.p-single-index-sidebar-sns-list
 thermos.jp##.webmagazine-detail-share
 krcrtv.com##p:has(> a[href="https://www.instagram.com/wearepauserewind/"])
-krcrtv.com###stay-connected
+katu.com,krcrtv.com###stay-connected
 hockeyfeed.com##.mt-4 > div.rounded-lg.print\:hidden
 mprnews.org##.share-social-outer
 i24news.co.il##.i24-share
@@ -16861,7 +16862,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796805753-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1796848781-14400.patch
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
 bitcoinsensus.com##.elementor-heading-title:contains(SHARE)
@@ -16912,7 +16913,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1796811162-3600.patch
+! Diff-Path: ../patches/4/4-s-1796850689-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -19081,7 +19082,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1796811162-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1796850689-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21209,7 +21210,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18844
-! Duplicates removed: 45604
+! Total unique rules: 18845
+! Duplicates removed: 45607
 ! Covered by parent domain: 7
-! Kept by an earlier category: 25755
+! Kept by an earlier category: 25756

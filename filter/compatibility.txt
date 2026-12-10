@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 09 Dec 2026 12:01:58 UTC
+! Last modified: 10 Dec 2026 01:13:07 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1796807673-3600.patch
+! Diff-Path: ../patches/11/11-s-1796814651-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -263,6 +263,7 @@
 ||veta.naver.com^
 ||ir-new-cdn-eu-west-*-hb.rayjump.com^
 ||mtag.mman.kr^
+||d3hdbjtb1686tn.cloudfront.net^
 ||adcs.myappsget.com^
 ||adcs-*.myappsget.com^
 ||ad.simpledesign.ltd^
@@ -4698,7 +4699,6 @@ porndr.com##div[style="text-align: center; display: block; margin: 0px 0px 10px;
 fapnado.xxx,teenager365.to,ebony8.com,zeenite.com,shemalesin.com,sortporn.com,porndr.com,freeporn8.com##.top
 amateur8.com,freeporn8.com##.mobile_nav.pignr
 hotmovs.com##.video-page > div > div > div:empty
-tv.yahoo.co.jp##.adMmon
 kinonews.ru##.place2
 kinonews.ru##div[style^="max-width:728px"]
 hostlove.com##div[style="padding-top:-10px;margin-bottom:20px;"]
@@ -9346,7 +9346,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1796807743-3600.patch
+! Diff-Path: ../patches/11/11-s-1796814700-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12755,6 +12755,6 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 
 
 ! Total unique rules: 9346
-! Duplicates removed: 7973
+! Duplicates removed: 7972
 ! Covered by parent domain: 169
-! Kept by an earlier category: 1008
+! Kept by an earlier category: 1007
