@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 10 Dec 2026 01:13:03 UTC
+! Last modified: 11 Dec 2026 01:12:06 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -6404,7 +6404,6 @@ web.de,gmx.net,gmx.at$$script:contains(redirectToInterceptionPage):contains(/^(?
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
-!+ NOT_OPTIMIZED
 !+ PLATFORM(ios, ext_android_cb, ext_ublock)
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -6703,6 +6702,12 @@ adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_i
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/uBlockOrigin/uAssets/issues/35494
+exellent.be#@##cookie-popup
+! https://github.com/AdguardTeam/AdguardFilters/issues/249286
+skatteetaten.no#@#.cookie-container
+skatteetaten.no#@$##react-cookiebanner { display: none !important; }
+skatteetaten.no#@$#body.cookie-open { overflow: auto !important; }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248996
 clubpuer.com.ua#@##cookies-modal
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248917
@@ -12359,7 +12364,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1796791401-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1796906885-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -12969,7 +12974,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1796854379-3600.patch
+! Diff-Path: ../patches/18/18-s-1796926457-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -13547,7 +13552,6 @@ lighterusa.com#@##shopify-section-age-gate
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
-!+ NOT_OPTIMIZED
 ! https://github.com/AdguardTeam/AdguardFilters/issues/79840
 !+ NOT_OPTIMIZED
 ! https://github.com/AdguardTeam/AdguardFilters/issues/80285
@@ -13727,6 +13731,8 @@ lighterusa.com#@##shopify-section-age-gate
 !+ NOT_OPTIMIZED PLATFORM(windows, mac, android, cli)
 !
 !
+! https://github.com/uBlockOrigin/uAssets/issues/35494
+! https://github.com/AdguardTeam/AdguardFilters/issues/249286
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248996
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248917
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248458
@@ -43595,7 +43601,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29715
-! Duplicates removed: 68557
+! Total unique rules: 29719
+! Duplicates removed: 68582
 ! Covered by parent domain: 8
-! Kept by an earlier category: 56952
+! Kept by an earlier category: 56949
