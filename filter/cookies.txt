@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 11 Dec 2026 01:12:06 UTC
+! Last modified: 12 Dec 2026 01:11:01 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -5786,6 +5786,9 @@ atlanticsuperstore.ca,fortinos.ca,maxi.ca,newfoundlandgrocerystores.ca,nofrills.
 ! reject
 marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 
+! https://github.com/AdguardTeam/AdguardFilters/issues/249471
+gamingonlinux.com##+js(trusted-set-cookie-reload, gol_youtube_consent, yup)
+
 
 ! ===== SOURCE: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_18_Annoyances_Cookies/filter.txt
 !
@@ -6702,6 +6705,16 @@ adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_i
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249468
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=philips.de
+@@||cdn.cookielaw.org/consent/*.json$domain=philips.de
+philips.de#@##onetrust-consent-sdk
+! https://github.com/AdguardTeam/AdguardFilters/issues/249367
+@@||organspende-info.de/_assets/*/Css/cookiebanner.css
+! https://github.com/AdguardTeam/AdguardFilters/issues/249424
+@@||cdn.cookielaw.org/consent/*/OtAutoBlock.js$domain=playstation.com
+@@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=playstation.com
+@@||cdn.cookielaw.org/consent/*.json$domain=playstation.com
 ! https://github.com/uBlockOrigin/uAssets/issues/35494
 exellent.be#@##cookie-popup
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249286
@@ -12364,7 +12377,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1796906885-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1797021500-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -12858,11 +12871,9 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||cdn-cookieyes.com/client_data/$script,xhr
 @@||cdn-national-lottery.co.uk/c/js/cuk_core.min.js
 @@||cdn.appconsent.io^$script,domain=commentcamarche.net|journaldesfemmes.fr|lachainemeteo.com|lefigaro.fr|linternaute.com
-@@||cdn.clarip.com/frontier/cookieconsent/$domain=flyfrontier.com
 @@||cdn.trustcommander.net/privacy/$script,domain=edeka.de|edf.fr|group.vig|tf1.fr|tf1info.fr
 @@||choices.consentframework.com^$domain=01net.com|frandroid.com|numerama.com
 @@||civiccomputing.com^*/cookieControl-$script,domain=amplitude.com|gold.ac.uk|kit.co|marylebonevillage.com|msi.com|pilates.com|ram.ac.uk|romania-insider.com|shop.ordnancesurvey.co.uk|stagecoachbus.com|videogameschronicle.com
-@@||cmp.inmobi.com^*/choice.js$domain=adnkronos.com|cornwalllive.com|cyprus-mail.com|dailystar.co.uk|flash.gr|ilgiornale.it|informazione.it|mirror.co.uk|mymovies.it|open.online|protothema.gr|tuttoeuropei.com|video.lacnews24.it|video.milanofinanza.it
 @@||cmp.osano.com^$script,domain=account.bhvr.com|everand.com|guidepoint.com|lucidchart.com|midnight.gd|scribd.com|sonesta.com
 @@||collector.appconsent.io/hello^$xhr,domain=linternaute.com
 @@||computerbase.de^*/consent/$script,xhr
@@ -12937,6 +12948,8 @@ dansinker.com##.bg-orange-200:contains(I write about)
 people.com##.theme-generic.mntl-sc-block-universal-callout:contains(daily newsletter)
 theguardian.com##[data-spacefinder-role="inline"]:contains(Sign up)
 whispersinthecorridors.in##div.wh-widget:contains(Stay informed)
+kotaku.com##.mt-10:contains(Level up your inbox)
+kotaku.com##div.mt-10:contains(newsletter)
 mashable.com##.md\:p-10:contains(newsletter)
 notateslaapp.com##.mobile-only-on-col-ab:contains(Subscribe)
 reuters.com##.article-body-module__promo-box__hVl8h:contains(newsletter)
@@ -12974,7 +12987,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1796926457-3600.patch
+! Diff-Path: ../patches/18/18-s-1797016323-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -13731,6 +13744,9 @@ lighterusa.com#@##shopify-section-age-gate
 !+ NOT_OPTIMIZED PLATFORM(windows, mac, android, cli)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249468
+! https://github.com/AdguardTeam/AdguardFilters/issues/249367
+! https://github.com/AdguardTeam/AdguardFilters/issues/249424
 ! https://github.com/uBlockOrigin/uAssets/issues/35494
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249286
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248996
@@ -17013,6 +17029,7 @@ cdenv.be#@#div.cookieconsent
 @@||caixabank.com/deployedfiles/common/JavaScript/aplnr/cookie/$~third-party
 @@||campus.arte.tv/js/components/cookie-banner.js
 @@||carport-diagnose.de/script/cookieconsent.min.js$~third-party
+@@||cdn.clarip.com/frontier/cookieconsent/$domain=flyfrontier.com
 @@||cdn.jsdelivr.net/combine/$script,domain=softube.com
 @@||cdn.jsdelivr.net/gh/Wruczek/Bootstrap-Cookie-Alert@gh-pages/cookiealert.js$script,domain=inkblot.art
 @@||cdn.jsdelivr.net/npm/@finsweet/cookie-consent@1/fs-cc.js$domain=zagreb.mozemo.hr
@@ -17031,13 +17048,13 @@ cdenv.be#@#div.cookieconsent
 @@||cmp.inmobi.com/geoip$domain=ilgiornale.it|open.online
 @@||cmp.inmobi.com/GVL-v3/$domain=adnkronos.com|cornwalllive.com|cyprus-mail.com|dailystar.co.uk|flash.gr|ilgiornale.it|informazione.it|mirror.co.uk|mymovies.it|open.online|protothema.gr|tuttoeuropei.com|video.lacnews24.it|video.milanofinanza.it
 @@||cmp.inmobi.com/tcfv2/$domain=adnkronos.com|cornwalllive.com|cyprus-mail.com|dailystar.co.uk|flash.gr|ilgiornale.it|informazione.it|mirror.co.uk|mymovies.it|open.online|protothema.gr|tuttoeuropei.com|video.lacnews24.it|video.milanofinanza.it
+@@||cmp.inmobi.com^*/choice.js$domain=adnkronos.com|cornwalllive.com|cyprus-mail.com|dailystar.co.uk|flash.gr|ilgiornale.it|informazione.it|mirror.co.uk|mymovies.it|open.online|protothema.gr|tuttoeuropei.com|video.lacnews24.it|video.milanofinanza.it
 @@||cmp.osano.com^*/osano.js$domain=alltrails.com|stltoday.com
 @@||cmp.sibbo.net^$domain=tivify.tv
 @@||cmp.springernature.com/production_live/$script,domain=scientificamerican.com
 @@||consent.cookiebot.com/*/cc.js$domain=asket.com
 @@||consent.truste.com/notice$domain=$domain=fortune.com|hsl.fi|philips-hue.com|proximus.be|tmz.com|weather.com
 @@||consentcdn.cookiebot.com/consentconfig/$xmlhttprequest,domain=asket.com
-@@||consentmanager.mgr.consensu.org/delivery/$stylesheet,xmlhttprequest,domain=sourceforge.net
 @@||consilium.europa.eu/assets/chunk/cookie-banner.js$~third-party
 @@||cookie-consent.ingatlancdn.com^$script,domain=immobilienungarn.net|ingatlan.com|realestatehungary.hu
 @@||cookie-script.com^$domain=lr-shop-direkt.de|swiss-sport.tv
@@ -17150,11 +17167,6 @@ cdenv.be#@#div.cookieconsent
 @@||privacypolicies.com/public/uploads/$image,~third-party
 @@||privacyportal-uk-cdn.onetrust.com^$domain=huel.com
 @@||purpleair.com/js/gdpr-cookie-consent-popup-plugin/$~third-party
-@@||quantcast.mgr.consensu.org/cmp.js$script,domain=cyclingnews.com|express.co.uk|independent.co.uk|ladbible.com
-@@||quantcast.mgr.consensu.org/GVL-v2/$domain=adnkronos.com|bsshotel.it|centrometeoitaliano.it|comingsoon.it|express.co.uk|fantacalcio.it|fly4free.com|gianlucadimarzio.com|ilbianconero.com|independent.co.uk|livetennis.it|money.it|skoften.net|vi.nl|wackojaco.com
-@@||quantcast.mgr.consensu.org/tcfv2/$domain=adnkronos.com|centrometeoitaliano.it|comingsoon.it|express.co.uk|fantacalcio.it|fly4free.com|gianlucadimarzio.com|ilbianconero.com|independent.co.uk|livetennis.it|money.it|skoften.net|vi.nl|wackojaco.com
-@@||quantcast.mgr.consensu.org^*/choice.js$domain=centrometeoitaliano.it|cerebriti.com|comingsoon.it|cyclingnews.com|express.co.uk|fantacalcio.it|fly4free.com|gianlucadimarzio.com|gingergeneration.it|ilbianconero.com|kueez.com|livetennis.it|money.it|player.livespotting.com|skoften.net|space.com|tviplayer.iol.pt|vi.nl|wackojaco.com
-@@||quantcast.mgr.consensu.org^*/cmp2.js$script,domain=bikeperfect.com|centrometeoitaliano.it|cerebriti.com|cnews.fr|comingsoon.it|cyclingnews.com|dailyrecord.co.uk|digitalcameraworld.com|einthusan.tv|express.co.uk|f1aldia.com|fantacalcio.it|fly4free.com|gamesradar.com|gianlucadimarzio.com|guitarplayer.com|ilbianconero.com|independent.co.uk|indy100.com|kueez.com|ladbible.com|laptopmag.com|livescience.com|livetennis.it|livingetc.com|mirror.co.uk|musicradar.com|nfl.com|pcgamer.com|player.livespotting.com|porconocer.com|protothema.gr|realhomes.com|researchgate.net|skoften.net|space.com|t3.com|techradar.com|tomsguide.com|tomshardware.com|tumblr.com|vi.nl|wackojaco.com|whathifi.com|whattowatch.com
 @@||reseau.ovation.ca/_scripts/cookie-banner.js
 @@||rgu.ac.uk/media/mod_cookieconsent/js/cookieconsent.js$~third-party
 @@||ringcentral.com/etc.clientlibs/commons/clientlibs/utility/onetrust-helper/$~third-party
@@ -17297,7 +17309,6 @@ cdenv.be#@#div.cookieconsent
 @@||truendo.com^$script,xmlhttprequest,domain=laola1.at
 @@||ukc2.com/assets/bootstrap/js/cookie_consent.min.js$script,domain=ukclimbing.com
 @@||velostreet.com/vendor/orestbida/cookieconsent/dist/cookieconsent.umd.js$~third-party
-@@||vendorlist.consensu.org/vendorlist.json$xmlhttprequest,domain=telegraph.co.uk|tf1.fr
 @@||vesmir.cz/components/eu_cookie/$script
 @@||vrtranspoint.fi/static/studio/pub/SYSTEM/v2/branches/master/js/cookie-consent.min.js$script
 @@||vulcangas.com^*/cookie-notice/$script
@@ -43601,7 +43612,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29719
-! Duplicates removed: 68582
+! Total unique rules: 29722
+! Duplicates removed: 68585
 ! Covered by parent domain: 8
-! Kept by an earlier category: 56949
+! Kept by an earlier category: 56956

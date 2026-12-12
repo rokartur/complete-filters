@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 11 Dec 2026 01:12:08 UTC
+! Last modified: 12 Dec 2026 01:11:03 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1796883443-3600.patch
+! Diff-Path: ../patches/4/4-s-1797012831-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +955,14 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+varlamov.me#?#div.article__section > button.article__section_button:has(> div.button__content > span.button__text:contains(Share))
+getartcraft.com##.min-w-0 > div.grid:has(> a[aria-label^="Share on"])
+getartcraft.com##.grid > div.flex:has(> div + a[href="https://discord.gg/artcraft"])
+getartcraft.com###start
+getartcraft.com##a[href="https://discord.gg/artcraft"]:not(.text-muted)
+cenoteka.rs##button[data-product-action="share"]
+bizocean.jp##.domain-sns-share__icons
+objectiv.tv##.b-social
 ghacks.net##.sg-au__ac > button[data-a="s"]
 go-e.com##.sharing-sticky
 phoenix.de##.c-share__main
@@ -1189,7 +1197,6 @@ hotspawn.com##.elementor-element-9e5c893
 beincrypto.com##div[class^="Socials-"]
 respublika.lt##.p2_social
 sport.rbc.ua##.pub-share
-j-cast.com###entry-content > .align-justify > .sticky-objects:has(> button.web-share-btn)
 csmonitor.com##.dropdown-share
 speedof.me##.share-btn-group > foreignObject > div.result_icon_container > div.result_icon_group:is([aria-label^="Share"], [aria-label="Copy link"])
 zlotowskie.pl##.share__socials > li[class="share__social"]:not(:has(> a[href^="https://news.google.com/publications/"]))
@@ -16864,7 +16871,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1796935125-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1797021500-14400.patch
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
 bitcoinsensus.com##.elementor-heading-title:contains(SHARE)
@@ -16915,7 +16922,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1796883470-3600.patch
+! Diff-Path: ../patches/4/4-s-1797012864-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -17238,6 +17245,7 @@ m.tf.co.kr##li.sBtn_reply:style(float: initial!important; display: inline-block!
 !
 ! NOTE: Specific rules
 !
+varlamov.me##div.article__section > button.article__section_button:has(> div.button__content > span.button__text:contains(Share))
 jpcast.japanpost.jp##.box > div.box:has(> p:contains(この記事をシェアする))
 91cg1.com##.flash:contains(点击分享给色友)
 biggo.com.tw##div[class^="InteractionButtons_actionButtons"] > button:contains(分享)
@@ -19084,7 +19092,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1796883470-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1797012864-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21212,7 +21220,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18847
-! Duplicates removed: 45595
+! Total unique rules: 18855
+! Duplicates removed: 45587
 ! Covered by parent domain: 7
 ! Kept by an earlier category: 25756
