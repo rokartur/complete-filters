@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 12 Dec 2026 01:10:56 UTC
+! Last modified: 13 Dec 2026 01:12:50 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1797019879-3600.patch
+! Diff-Path: ../patches/3/3-s-1797106290-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -567,6 +567,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||stats.crustat.com^
 ||events.easyterra.com^
 ||dm.slim01.jp^
 ||t.fullres.net^
@@ -116965,6 +116966,8 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||prod.events.mwm-publishing-platform.mwmwebapis.com^
+||vitals-prod-*.run.app^
 ||umami.reelix.ac^
 ||analytics.cinecat.eu^
 ||leo-common.hepsiburada.com^
@@ -119941,7 +119944,6 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||carmen.golem.de^
 ||cfa-js.cafe24.com^
 ||s.gofile.io^
-||stats.traffective.cloud^
 ||collect.rebelmouse.io^
 ||ev.mmin.io^
 ||valnet.sentinelpro.com^
@@ -518352,6 +518354,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||matomeantena.com^$ping
 ||electroverse.com/view/speed-insights/script.js
 ||electroverse.com/*/script.js
 ||electroverse.com/api/z|
@@ -532781,6 +532784,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||executeknowledge.com^
 ||exhibitsneeze.com^
 ||exitblocked.com^
+||expertfang.com^
 ||exportdialog.com^
 ||extracover.net^
 ||extractobservation.com^
@@ -532913,6 +532917,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||foodczar.com^
 ||foodfunfestivals.com^
 ||footballmedal.com^
+||fopkit.com^
 ||forecasttiger.com^
 ||foretellfifth.com^
 ||forevergears.com^
@@ -533708,6 +533713,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||pigmentpaper.com^
 ||pinchsquirrel.com^
 ||pincourse.com^
+||pingiris.com^
 ||pingprove.com^
 ||pingsurvey.com^
 ||pinsearcher.com^
@@ -533736,6 +533742,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||playerscache.com^
 ||playfulriver.com^
 ||playwarren.com^
+||plazabots.com^
 ||pleasantpump.com^
 ||plotbest.com^
 ||plotparent.com^
@@ -533824,6 +533831,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||pulsatingmeadow.com^
 ||pumpedpancake.com^
 ||pumpedpurpose.com^
+||punabuse.com^
 ||puncherr.com^
 ||punyplant.com^
 ||puppetcorp.com^
@@ -533833,6 +533841,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
 ||quadquality.com^
+||quantifygolf.com^
 ||quantumlagoon.com^
 ||quantumshine.com^
 ||queenjam.com^
@@ -534007,6 +534016,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||saffronrefuge.com^
 ||sagemosaicart.com^
 ||sagetrack.net^
+||saintlytones.com^
 ||saladbarrel.com^
 ||saladfuel.com^
 ||salmonfin.com^
@@ -534857,16 +534867,17 @@ usaa.com#%#//scriptlet('ubo-set-cookie', 'GPC', '1', '', 'reload', '1')
 bolighub.dk#%#//scriptlet('ubo-acs', 'document.getElementsByTagName', 'gtm.js')
 ! chartbeat.js redirect
 ! Admiral
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
 tweaktown.com#%#//scriptlet('ubo-acis', 'decodeURI', 'QS02')
+sacbee.com#%#//scriptlet('ubo-acs', 'decodeURI', '/Array\.isArray.+?\.unshift/')
 iphoneincanada.ca#%#//scriptlet('ubo-acs', 'document.createElement', '__apNoHold')
-247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,oregonlive.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com#%#//scriptlet('ubo-acs', 'document.createElement', 'admiral')
-10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,oregonlive.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com#%#//scriptlet('ubo-acs', 'document.getElementsByTagName', '.pubads')
+247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com#%#//scriptlet('ubo-acs', 'document.createElement', 'admiral')
+10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com#%#//scriptlet('ubo-acs', 'document.getElementsByTagName', '.pubads')
 hollywoodreporter.com,nj.com,weather.com#%#//scriptlet('ubo-acs', 'setTimeout', 'succeedscene.com')
 foxbusiness.com,foxnews.com#%#//scriptlet('ubo-aeld', '/load|error/', ',G=null),clearTimeout(K),!')
 ranker.com#%#//scriptlet('ubo-aost', 'HTMLElement.prototype.insertBefore', '/[A-Z] .+chunks\/\d{4}\./')
-cleveland.com,fox11online.com,oregonlive.com,reuters.com,weartv.com#%#//scriptlet('ubo-aost', 'admiral', '.js?')
-10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com#%#//scriptlet('ubo-aost', 'decodeURI', '/(?=^(?!.*\.js))/')
+cleveland.com,fox11online.com,reuters.com,weartv.com#%#//scriptlet('ubo-aost', 'admiral', '.js?')
+10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com#%#//scriptlet('ubo-aost', 'decodeURI', '/(?=^(?!.*\.js))/')
 mensjournal.com#%#//scriptlet('ubo-json-edit', '..props.children.*[?.key=="admiral-script"]')
 foxbusiness.com,foxnews.com#%#//scriptlet('ubo-nostif', ',G=null),clearTimeout(K),!')
 247sports.com,cbssports.com,indiewire.com,nypost.com,pagesix.com,pennlive.com#%#//scriptlet('ubo-rmnt', 'script', '"data-adm-url"')
@@ -534956,7 +534967,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1797019898-3600.patch
+! Diff-Path: ../patches/3/3-s-1797106323-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -539358,16 +539369,17 @@ usaa.com##+js(set-cookie, GPC, 1, , reload, 1)
 bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ! chartbeat.js redirect
 ! Admiral
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
+sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
-247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,oregonlive.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com##+js(acs, document.createElement, admiral)
-10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,oregonlive.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
+247sports.com,al.com,arstechnica.com,bringmethenews.com,cattime.com,cbr.com,cheatsheet.com,collider.com,comingsoon.net,crooksandliars.com,cwtv.com,dogtime.com,esportstales.com,forums.hfboards.com,freep.com,fresnobee.com,gamerant.com,gbatemp.net,golfdigest.com,grabify.link,hancinema.net,hemmings.com,howtogeek.com,ijr.com,informazionefiscale.it,inquirer.net,insider-gaming.com,knowyourmeme.com,magesypro.pro,makeuseof.com,mlive.com,money.it,motorbiscuit.com,movieweb.com,nationalreview.com,nbcnews.com,neopets.com,nofilmschool.com,nypost.com,omg.blog,order-order.com,pcwelt.de,pennlive.com,playstationlifestyle.net,pwinsider.com,savvytime.com,screenrant.com,siliconera.com,simpleflying.com,sporcle.com,stealthoptional.com,techlicious.com,technicpack.net,thedraftnetwork.com,thefashionspot.com,thegamer.com,thelayoff.com,thenerdstash.com,theprovince.com,titantv.com,topspeed.com,twinfinite.net,videogamer.com,webmail.wiki,wnd.com,worldpopulationreview.com,wral.com,wrestlezone.com,wrestlinginc.com,xda-developers.com##+js(acs, document.createElement, admiral)
+10tv.com,11alive.com,12news.com,12newsnow.com,13newsnow.com,13wmaz.com,5newsonline.com,9news.com,abc10.com,al.com,aol.com,apnews.com,artforum.com,artnews.com,bellinghamherald.com,billboard.com,birdsandblooms.com,calgaryherald.com,calgarysun.com,cbs19.tv,cbs8.com,chattanoogacw.com,cleveland.com,crazygames.com,crooksandliars.com,cwtv.com,deadline.com,dpreview.com,driving.ca,edmontonjournal.com,edmontonsun.com,familyhandyman.com,financialpost.com,firstcoastnews.com,fox43.com,fox61.com,futbin.com,goldderby.com,golfdigest.com,gulflive.com,indiewire.com,kare11.com,kcentv.com,kens5.com,kgw.com,khou.com,kiiitv.com,king5.com,komonews.com,krem.com,ktvb.com,kvue.com,lehighvalleylive.com,lfpress.com,localmemphis.com,masslive.com,mlive.com,motor1.com,myfoxzone.com,nationalpost.com,news.com.au,newscentermaine.com,newswest9.com,nydailynews.com,ottawacitizen.com,ottawasun.com,pcworld.com,pennlive.com,rd.com,robbreport.com,rollingstone.com,sherdog.com,sidereel.com,silive.com,sportico.com,superherohype.com,syracuse.com,tasteofhome.com,techcrunch.com,thehealthy.com,thv11.com,tj.news,torontosun.com,twinfinite.net,vancouversun.com,variety.com,vibe.com,wbir.com,wcnc.com,weareiowa.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,windsorstar.com,wkyc.com,wltx.com,wnep.com,wowhead.com,wqad.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(acs, document.getElementsByTagName, .pubads)
 hollywoodreporter.com,nj.com,weather.com##+js(acs, setTimeout, succeedscene.com)
 foxbusiness.com,foxnews.com##+js(aeld, /load|error/, \,G=null)\,clearTimeout(K)\,!)
 ranker.com##+js(aost, HTMLElement.prototype.insertBefore, /[A-Z] .+chunks\/\d{4}\./)
-cleveland.com,fox11online.com,oregonlive.com,reuters.com,weartv.com##+js(aost, admiral, .js?)
-10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,oregonlive.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
+cleveland.com,fox11online.com,reuters.com,weartv.com##+js(aost, admiral, .js?)
+10tv.com,11alive.com,12news.com,13newsnow.com,5newsonline.com,9news.com,abc10.com,abc15.com,ajc.com,al.com,artforum.com,artnews.com,attackofthefanboy.com,beavertonvalleytimes.com,cbs8.com,cbsnews.com,destructoid.com,firstcoastnews.com,fox2now.com,fox61.com,gamepur.com,gamerjournalist.com,gameskinny.com,indiewire.com,kare11.com,kens5.com,kgw.com,khou.com,king5.com,ksdk.com,kvue.com,lehighvalleylive.com,lehighvalleylivecom,lgbtqnation.com,macwelt.de,masslive.com,mlive.com,news8000.com,newscentermaine.com,pcwelt.de,pennlive.com,portlandtribune.com,primagames.com,progameguides.com,queerty.com,robbreport.com,rollingstone.com,siliconera.com,silive.com,sporcle.com,techcrunch.com,thebeenews.com,themarysue.com,theoutlookonline.com,timesofindia.indiatimes.com,touchtapplay.com,tweaktown.com,variety.com,vibe.com,wbir.com,wcnc.com,wegotthiscovered.com,wfaa.com,wfmynews2.com,wgrz.com,whas11.com,winnipegfreepress.com,wiz.io,wkyc.com,wltx.com,wnep.com,wqad.com,wsvn.com,wthr.com,wtol.com,wtsp.com,wusa9.com,wwd.com,wwltv.com,wzzm13.com##+js(aost, decodeURI, /(?=^(?!.*\.js))/)
 mensjournal.com##+js(json-edit, ..props.children.*[?.key=="admiral-script"])
 foxbusiness.com,foxnews.com##+js(nostif, \,G=null)\,clearTimeout(K)\,!)
 247sports.com,cbssports.com,indiewire.com,nypost.com,pagesix.com,pennlive.com##+js(rmnt, script, "data-adm-url")
@@ -558420,8 +558432,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||cdn1.static.home.miui.com^
 ||api.accelerator.intl.miui.com^
 ||api.aurogon.intl.miui.com^
-||activity.browser.intl.miui.com^
-||api.browser.intl.miui.com^
 ||hot.browser.intl.miui.com^
 ||r.browser.intl.miui.com^
 ||api.brs.intl.miui.com^
@@ -558448,12 +558458,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||miui-l7-data-other-c3.pt.miui.com^
 ||adv.l7.34.sec.miui.com^
 ||nginx.34.sec.miui.com^
-||analytics.ff.avast.sec.miui.com^
-||apkrep.ff.avast.sec.miui.com^
-||au.ff.avast.sec.miui.com^
-||auth.ff.avast.sec.miui.com^
-||ip-info.ff.avast.sec.miui.com^
-||streamback.ff.avast.sec.miui.com^
 ||cse.avlyun.sec.miui.com^
 ||log-abroad.avlyun.sec.miui.com^
 ||update.avlyun.sec.miui.com^
@@ -558461,7 +558465,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||srv.greenguard.sec.miui.com^
 ||app.greengurad.sec.miui.com^
 ||info.analysis.kp.sec.miui.com^
-||r.sg.sec.miui.com^
 ||cdna.sec.miui.com^
 ||child.sec.miui.com^
 ||chong.sec.miui.com^
@@ -558469,12 +558472,9 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||flash.sec.miui.com^
 ||flow.sec.miui.com^
 ||gamebox.sec.miui.com^
-||nav.sec.miui.com^
 ||p.sec.miui.com^
-||pmir.sec.miui.com^
 ||port.sec.miui.com^
 ||proxy.sec.miui.com^
-||sentry.sec.miui.com^
 ||srv.sec.miui.com^
 ||transfer.sec.miui.com^
 ||xlmc.sec.miui.com^
@@ -558518,22 +558518,13 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||mibi.api.xiaomi.com^
 ||shoes.app-xae.xiaomi.com^
 ||mon.be.xiaomi.com^
-||sentry.be.xiaomi.com^
 ||image.box.xiaomi.com^
 ||package.box.xiaomi.com^
 ||bgp.fe01.c3.xiaomi.com^
 ||api.developer.xiaomi.com^
 ||api.device.xiaomi.net^
-||extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com^
 ||extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com^
-||extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com^
-||extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com^
-||intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com^
-||extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com^
 ||extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com^
-||extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com^
-||extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com^
-||extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com^
 ||extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com^
 ||extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com^
@@ -558585,7 +558576,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||th-miuilog.sms.intl.xiaomi.com^
 ||tr-miuilog.sms.intl.xiaomi.com^
 ||vn-miuilog.sms.intl.xiaomi.com^
-||sec-cdn.static.intl.xiaomi.net^
 ||mistat.intl.xiaomi.com^
 ||sdkconfig.intl.xiaomi.com^
 ||sys.intl.xiaomi.com^
@@ -558614,20 +558604,11 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||invoice.netroam.mihome.xiaomi.net^
 ||file.cdn.mvideo.xiaomi.com^
 ||image.cdn.mvideo.xiaomi.com^
-||staging.appapi.n.xiaomi.com^
-||dev.staging.api.developer.n.xiaomi.com^
 ||dev.market.n.xiaomi.com^
 ||staging.market.n.xiaomi.com^
-||api.account.preview.n.xiaomi.net^
-||micloudevents.preview.n.xiaomi.com^
 ||dev.api.zhuti.n.xiaomi.com^
-||staging.api.zhuti.n.xiaomi.com^
-||logs.n.xiaomi.com^
-||mon.n.xiaomi.com^
-||report.n.xiaomi.com^
 ||11-c3.bigdata.ctc.neo.xiaomi.com^
 ||5-c3.bigdata.ctc.neo.xiaomi.com^
-||tj1.staging.nfcpay.xiaomi.com^
 ||appstore.cdn.pandora.xiaomi.com^
 ||gallery.cdn.pandora.xiaomi.com^
 ||image.cdn.pandora.xiaomi.com^
@@ -558650,12 +558631,10 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||c3mini.pandora.xiaomi.com^
 ||comc4l7.pandora.xiaomi.com^
 ||de.pandora.xiaomi.com^
-||dvb.pandora.xiaomi.com^
 ||gstat.pandora.xiaomi.com^
 ||lg-bgp-misc.pandora.xiaomi.com^
 ||mantual.pandora.xiaomi.com^
 ||mi4crawler.pandora.xiaomi.com^
-||milink.pandora.xiaomi.com^
 ||misc.pandora.xiaomi.com^
 ||mishop.pandora.xiaomi.com^
 ||mob.pandora.xiaomi.com^
@@ -558669,24 +558648,11 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||tvepg.pandora.xiaomi.com^
 ||upgrade.pandora.xiaomi.com^
 ||w.pandora.xiaomi.com^
-||tj1.staging.pay.xiaomi.com^
 ||tj1.stagingouter.pay.xiaomi.com^
-||tj1.test.pay.xiaomi.com^
 ||sentry.pay.xiaomi.com^
-||tj1.staging.ins.pt.xiaomi.com^
-||tj1.master.pt.xiaomi.com^
-||tj1.staging.mifi.pt.xiaomi.com^
-||tj1.payment.pt.xiaomi.com^
-||monitor.scf.pt.xiaomi.com^
-||tj1.scf.pt.xiaomi.com^
-||tj1-new.scf.pt.xiaomi.com^
 ||mibi.stat.pt.xiaomi.com^
-||staging.stat.pt.xiaomi.com^
-||bugreport.pt.xiaomi.com^
 ||cdn-exp-sg-recommend.pt.xiaomi.com^
-||log.pt.xiaomi.com^
 ||sentry.pt.xiaomi.com^
-||staging-analyze.pt.xiaomi.com^
 ||sec.resource.xiaomi.net^
 ||ad.rus.xiaomi.com^
 ||mistat.rus.xiaomi.com^
@@ -558696,8 +558662,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||a.union.xiaomi.com^
 ||p.www.xiaomi.com^
 ||stat.www.xiaomi.com^
-||console.admin.xmpush.xiaomi.com^
-||test.admin.xmpush.xiaomi.com^
 ||api.xmpush.xiaomi.com^
 ||callback.xmpush.xiaomi.com^
 ||emq.xmpush.xiaomi.com^
@@ -558728,7 +558692,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
-||metric.account-samsung.com^
 ||samsung.appnext.com^
 ||samsungrum.beusable.net^
 ||samsungscript.beusable.net^
@@ -558810,7 +558773,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||shealth-analytics-stg-api.samsunghealth.com^
 ||invitation.samsungiotcloud.com^
 ||analytics.samsungknox.com^
-||api-analytics-qa.samsungknox.com^
 ||b2banalytics.samsungknox.com^
 ||gld.samsungosp.com^
 ||osb.samsungqbe.com^
@@ -558818,10 +558780,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||test.samsungrm.net^
 ||sspapi-prd.samsungrs.com^
 ||matomo.samsungsdibs.at^
-||api-samsung.swypeconnect.com^
-||lbs-samsung.swypeconnect.com^
 ||h4g3z1-native-samsung.web.app^
-||samsungallstore.com^
 ||samsungr.com^
 ||samsungrm.com^
 
@@ -558867,12 +558826,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||c.bingapis.com^
 ||measure.office.net.edgesuite.net^
 ||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
-||ecs.nel.measure.office.net.homeonair.net^
-||excelonline.nel.measure.office.net.homeonair.net^
-||m365cdn.nel.measure.office.net.homeonair.net^
-||onenoteonline.nel.measure.office.net.homeonair.net^
-||spo.nel.measure.office.net.homeonair.net^
-||teams.nel.measure.office.net.homeonair.net^
+||measure.office.net.homeonair.net^
 ||auc-visio-telemetry.officeapps.live.com^
 ||brc-visio-telemetry.officeapps.live.com^
 ||cac-visio-telemetry.officeapps.live.com^
@@ -559125,8 +559079,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||diagnostics-eudb.office.com^
 ||measure.office.com^
 ||measure.office.net^
-||identity.nel.measure.office.net.intern.schreinereistumpf.de^
-||prod.editor.ads.trafficmanager.net^
+||measure.office.net.intern.schreinereistumpf.de^
 ||tracker.flightview.com.trafficmanager.net^
 ||events.data.trafficmanager.net^
 ||vortex.data.trafficmanager.net^
@@ -559141,6 +559094,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||ppc-powerpoint-telemetry.wac.trafficmanager.net^
 ||ppc-word-telemetry.wac.trafficmanager.net^
 ||word-telemetry.wac.trafficmanager.net^
+||ads.trafficmanager.net^
 ||adsdk.trafficmanager.net^
 ||agps-location-livenet.trafficmanager.net^
 ||analytics.trafficmanager.net^
@@ -559163,7 +559117,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||o365diagtelemetry.trafficmanager.net^
 ||office-events-data.trafficmanager.net^
 ||oms-analytics.trafficmanager.net^
-||partnerfraudevents.trafficmanager.net^
 ||pixel-sync.trafficmanager.net^
 ||self-events-data.trafficmanager.net^
 ||ssp-prod-eastus-nonmutt.trafficmanager.net^
@@ -559233,7 +559186,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||trace-h5sdk.vivo.com.cn^
 ||tracking-adnet.vivo.com.cn^
 ||ads-marketing-vivofs.vivo.com.cn.ctdns.cn^
-||vhs.wwstat.com.ctdns.cn^
 ||trackercollect.ddxq.mobi^
 ||trackerfeed.ddxq.mobi^
 ||vhs.wwstat.com.eo.dnse0.com^
@@ -559409,7 +559361,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||kz-vcode-api.vivoglobal.com^
 ||kz-vcode-od.vivoglobal.com^
 ||kz-vcode-or.vivoglobal.com^
-||monitor-stsdk.vivoglobal.com^
 ||mx-album-api.vivoglobal.com^
 ||mx-api-stsdk.vivoglobal.com^
 ||mx-cota.vivoglobal.com^
@@ -559427,8 +559378,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||mx-vcode-api.vivoglobal.com^
 ||mx-vcode-od.vivoglobal.com^
 ||mx-vcode-or.vivoglobal.com^
-||onrt-stsdk.vivoglobal.com^
-||ort-stsdk.vivoglobal.com^
 ||pe-api-stsdk.vivoglobal.com^
 ||pe-err-up.vivoglobal.com^
 ||pe-monitor-stsdk.vivoglobal.com^
@@ -559438,8 +559387,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||pe-prt-stsdk.vivoglobal.com^
 ||pe-st-sl.vivoglobal.com^
 ||pe-stsdk.vivoglobal.com^
-||pnrt-stsdk.vivoglobal.com^
-||prt-stsdk.vivoglobal.com^
 ||ro-up.vivoglobal.com^
 ||ru-album-api.vivoglobal.com^
 ||ru-analyzer-appstore.vivoglobal.com^
@@ -571691,7 +571638,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 561337
-! Duplicates removed: 642622
-! Covered by parent domain: 179115
+! Total unique rules: 561284
+! Duplicates removed: 642632
+! Covered by parent domain: 179117
 ! Kept by an earlier category: 1481
