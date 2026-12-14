@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 13 Dec 2026 01:12:54 UTC
+! Last modified: 14 Dec 2026 01:14:55 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -5789,6 +5789,12 @@ marks.hn##+js(trusted-click-element, .ccm--decline-cookies, , 1000)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249471
 gamingonlinux.com##+js(trusted-set-cookie-reload, gol_youtube_consent, yup)
 
+! Accept
+duunitori.fi##+js(trusted-click-element, when-visible:.gdpr-modal__button--accept)
+
+! Mandatory + functional
+hintaseuranta.fi##+js(trusted-set-cookie, cookieyes-consent, 'consent:yes,action:yes,necessary:yes,functional:yes,analytics:no,performance:no,advertisement:no,other:no', 1year)
+
 
 ! ===== SOURCE: https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_18_Annoyances_Cookies/filter.txt
 !
@@ -6705,6 +6711,11 @@ adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_i
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249184
+growfood.pro#@#.cookie-banner:not(body):not(html)
+! https://github.com/AdguardTeam/AdguardFilters/issues/249388
+! Embedded socials not working
+@@||consent.cookiebot.com/uc.js$domain=nius.de
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249468
 @@||cdn.cookielaw.org/scripttemplates/otSDKStub.js$domain=philips.de
 @@||cdn.cookielaw.org/consent/*.json$domain=philips.de
@@ -12377,7 +12388,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1797079481-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1797151303-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -12946,7 +12957,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||wikia.nocookie.net^$script,domain=fandom.com
 @@||wnioski.mpips.gov.pl/ewnioski/js/common/privacyPolicy.js$script,~3p
 dansinker.com##.bg-orange-200:contains(I write about)
-people.com##.theme-generic.mntl-sc-block-universal-callout:contains(daily newsletter)
 theguardian.com##[data-spacefinder-role="inline"]:contains(Sign up)
 whispersinthecorridors.in##div.wh-widget:contains(Stay informed)
 kotaku.com##.mt-10:contains(Level up your inbox)
@@ -12954,6 +12964,7 @@ kotaku.com##div.mt-10:contains(newsletter)
 mashable.com##.md\:p-10:contains(newsletter)
 notateslaapp.com##.mobile-only-on-col-ab:contains(Subscribe)
 reuters.com##.article-body-module__promo-box__hVl8h:contains(newsletter)
+ryanair.com##.ng-trigger-easeAnimation:contains(Why are you not subscribed?)
 thetransmitter.org##.bg-cover:contains(Sign up)
 weather.com##.pr-\[30px\]:contains(Weather in your inbox)
 theverge.com##+js(cookie-remover, blaize_session)
@@ -12987,7 +12998,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1797077725-3600.patch
+! Diff-Path: ../patches/18/18-s-1797160326-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -13744,6 +13755,9 @@ lighterusa.com#@##shopify-section-age-gate
 !+ NOT_OPTIMIZED PLATFORM(windows, mac, android, cli)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249184
+! https://github.com/AdguardTeam/AdguardFilters/issues/249388
+! Embedded socials not working
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249468
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249367
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249424
@@ -43612,7 +43626,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29721
-! Duplicates removed: 68585
+! Total unique rules: 29725
+! Duplicates removed: 68582
 ! Covered by parent domain: 8
-! Kept by an earlier category: 56952
+! Kept by an earlier category: 56938
