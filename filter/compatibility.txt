@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 14 Dec 2026 01:14:58 UTC
+! Last modified: 15 Dec 2026 01:11:07 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797145910-3600.patch
+! Diff-Path: ../patches/11/11-s-1797264820-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -2232,6 +2232,11 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+123telugu.com##.elementor-widget-html:has(> div[style^="width:"] > ins.adsbygoogle)
+milfnut-com.nproxy.org#%#//scriptlet('abort-current-inline-script', 'document.querySelectorAll', 'superPOP')
+milfnut-com.nproxy.org##.rtsc-sponsored-card
+nullpoantenna.com,matomeantena.com##body > footer ~ div[class*="-"]:not([id]):has(> span[onclick])
+nullpoantenna.com,matomeantena.com##div[class*="-"]:not([id]):has(> a[href*="?"][target="_blank"][rel="nofollow noopener"][referrerpolicy="no-referrer"])
 muchohentai.com#$?##content > div.type-post > div[style="display: inline-block !important;"] { remove: true; }
 ||muchohentai.com/spicy-box.gif
 ilan.gov.tr##.banner-top-mobile
@@ -2347,7 +2352,7 @@ russiatoday.ru##.sparrow-banner
 dengekionline.com##div[class$="_headerBannerForSp"]
 dengekionline.com##div[class$="_pickUpBannerForSp"]
 memo.wiki##div[style="width:300px; height:250px; "]
-erogamescape.dyndns.org##div[id^="mobile_ad_"]
+erogamescape.org##.mobile-ad-slot
 2dfan.com##.nexus-banner-ad
 jorudan.co.jp##a[id^="bnr_"]
 op.gg###pubg-m-leaderboard-top
@@ -9352,7 +9357,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797145950-3600.patch
+! Diff-Path: ../patches/11/11-s-1797264896-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12761,7 +12766,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9351
-! Duplicates removed: 7974
+! Total unique rules: 9356
+! Duplicates removed: 7979
 ! Covered by parent domain: 171
 ! Kept by an earlier category: 1005
