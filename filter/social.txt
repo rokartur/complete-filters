@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 15 Dec 2026 01:11:06 UTC
+! Last modified: 16 Dec 2026 01:05:53 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -324,7 +324,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png
@@ -375,7 +374,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1797261195-3600.patch
+! Diff-Path: ../patches/4/4-s-1797358426-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +954,14 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+officelife.by##.article__share_new
+meetingplanner.pl##li.icons--fb
+meetingplanner.pl##li.icons--x-tw
+meetingplanner.pl##li.icons--in
+fujitv.co.jp#$#.sns_btn_area > a[class$="_btn"] { visibility: hidden !important; height: 0 !important; }
+comments.ua##.article-footer-meta__share
+zn.ua##.zn\:site-social-box
+automaton-media.com##div[data-type="accordion-component"]:has(.a2a_button_share)
 haaretz.com##.no-print > a#btn-facebook-article
 corp.timee.co.jp##.info__head__sns
 zeenewsmalayalam.com##.act-share-wrap
@@ -5379,7 +5386,7 @@ zelda.com##.main-footer__share__facebook
 thewrap.com###share-icons-wrapper
 diapazon.kz##.publication__footer
 m.apkpure.*##.banner_share
-jiei.com,linforme.com,uber.com###article-share
+iclnoticias.com.br,jiei.com,linforme.com,uber.com###article-share
 mensxp.com###share-result
 geely.com##.c-news-detail__tool__share
 ansa.it##.social-menu + .hidden-phone > ul:not([class])
@@ -9070,7 +9077,7 @@ acm.org##.rlist > li[title="Share"]
 lifehacker.ru##div[class*="footer__share"]
 lifehacker.ru##.article-card-actions__share
 538.nl##div[data-testid="socialShare"]
-gadgetsnow.com,timesofindia.indiatimes.com##div[data-socialshare]
+gadgetsnow.com##div[data-socialshare]
 timesofindia.indiatimes.com##.ga-headlines + div[style^="top:"]
 indulgexpress.com##.facebook_timeline
 jn.pt##div[class^="mrec-"]
@@ -12096,7 +12103,7 @@ intouch.wunderweib.de##header.sticky > .brand + .metaNavi
 forum.miuiturkiye.net##.sidebar > .WidgetFramework_WidgetRenderer_ShareThisPage
 incrussia.ru##.incshare
 defacto.com.tr##.dfShare
-uscoutfor.com,mgviagrtoomuch.com,melidonium.com,mahsunsports51.xyz,filmyfocus.com,maketecheasier.com,thehealthsite.com,india.com,nnchaber.com,cricxtasy.com,sonichits.com,broadwayworld.com,m.brigitte.de,mahsunsports81.xyz,mahsunsports82.xyz,mahsunsports80.xyz,mahsunsports52.xyz,mahsunsports53.xyz,mahsunsports54.xyz,mahsunsports55.xyz,mahsunsports56.xyz,mahsunsports57.xyz,mahsunsports58.xyz,mahsunsports59.xyz,mahsunsports60.xyz,mahsunsports61.xyz,mahsunsports62.xyz,mahsunsports63.xyz,mahsunsports64.xyz##.social-icon
+uscoutfor.com,mgviagrtoomuch.com,melidonium.com,mahsunsports51.xyz,filmyfocus.com,maketecheasier.com,thehealthsite.com,india.com,nnchaber.com,cricxtasy.com,sonichits.com,broadwayworld.com,m.brigitte.de,mahsunsports81.xyz,mahsunsports82.xyz,mahsunsports80.xyz,mahsunsports52.xyz,mahsunsports53.xyz,mahsunsports54.xyz,mahsunsports55.xyz,mahsunsports56.xyz,mahsunsports57.xyz,mahsunsports58.xyz,mahsunsports59.xyz,mahsunsports60.xyz,mahsunsports61.xyz,mahsunsports62.xyz,mahsunsports63.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.social-icon
 pz-news.de###sebox_213_0
 blick.ch,blickamabend.ch##div[onclick^="shareWith"]
 blickamabend.ch##.shareicons_wrapper
@@ -15880,7 +15887,7 @@ news.feedspot.com#$#body.modal-open { overflow: auto !important; padding-right: 
 news.feedspot.com#$##exitPopupModal { display: none !important; }
 news.feedspot.com#$#.modal-backdrop { display: none !important; }
 strmfree.st,streamfree.top###mirror-modal-overlay
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz##.floating-x
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz##.floating-x
 chillflix.lol#%#//scriptlet('trusted-click-element', 'button', 'containsText:Not now')
 tmovie.tv##button[aria-label="Share"]
 movieshd.watch#%#//scriptlet('set-cookie', 'show_share', 'true')
@@ -16040,6 +16047,9 @@ autonaminuty.org#$#.mfp-bg { display: none!important; }
 ! Bad:  @@||example.org^$stealth (should be in AdGuard Base - allowlist_stealth.txt)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249535
+fujitv.co.jp#@#a[href*="http://twitter.com/share"]
+fujitv.co.jp#@#a[href*="//www.facebook.com/share.php"]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247311
 audacy.com#@#.share-facebook
 audacy.com#@#.share-twitter
@@ -16875,7 +16885,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1797280730-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1797367231-14400.patch
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
 bitcoinsensus.com##.elementor-heading-title:contains(SHARE)
@@ -16926,7 +16936,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1797261222-3600.patch
+! Diff-Path: ../patches/4/4-s-1797358454-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -17249,6 +17259,7 @@ m.tf.co.kr##li.sBtn_reply:style(float: initial!important; display: inline-block!
 !
 ! NOTE: Specific rules
 !
+fujitv.co.jp##.sns_btn_area > a[class$="_btn"]:style(visibility: hidden !important; height: 0 !important;)
 varlamov.me##div.article__section > button.article__section_button:has(> div.button__content > span.button__text:contains(Share))
 jpcast.japanpost.jp##.box > div.box:has(> p:contains(この記事をシェアする))
 91cg1.com##.flash:contains(点击分享给色友)
@@ -18690,6 +18701,7 @@ autonaminuty.org##.mfp-bg:style(display: none!important;)
 ! Bad:  @@||example.org^$stealth (should be in AdGuard Base - allowlist_stealth.txt)
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249535
 ! https://github.com/AdguardTeam/AdguardFilters/issues/247311
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246859
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245066
@@ -19096,7 +19108,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1797261222-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1797358454-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21224,7 +21236,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18859
-! Duplicates removed: 45507
+! Total unique rules: 18869
+! Duplicates removed: 45495
 ! Covered by parent domain: 7
-! Kept by an earlier category: 25757
+! Kept by an earlier category: 25756

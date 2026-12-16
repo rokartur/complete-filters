@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 15 Dec 2026 01:11:04 UTC
+! Last modified: 16 Dec 2026 01:05:51 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -6714,6 +6714,12 @@ adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_i
 ||geolocation.onetrust.com/cookieconsentpub/*/geo/location$xmlhttprequest,redirect-rule=noopjson
 !
 !
+! nordbayern.de - broken social embed
+@@||b.delivery.consentmanager.net/delivery/cmp.php$domain=nordbayern.de
+! https://github.com/AdguardTeam/AdguardFilters/issues/249488
+@@||consent.cookiebot.com/uc.js$domain=stib-mivb.be
+! https://github.com/AdguardTeam/AdguardFilters/issues/249825
+shoop.de#@#accept-cookies-banner
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249448
 apollostore.com#@#.cookies-modal
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249184
@@ -12393,7 +12399,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1797266385-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1797309862-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -12569,7 +12575,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||gen.jut.su/jcdn/minify?charset=*/videojs-share.$script,stylesheet,domain=jut.su
 @@||iconfinder.com/data/icons/$~3p
 @@||instagram.com/p/$subdocument,3p
-@@||jsdelivr.net/npm/sharer.js
 @@||moneyweb.co.za^*/social-shares.min.js?
 @@||nhk.or.jp/common/sns/nol_share.js$script,~3p
 @@||radio24.ilsole24ore.com/plugins/cordova-plugin-x-socialsharing/www/SocialSharing.js$script,~3p
@@ -12917,7 +12922,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||khl.ru^*/cookieconsent.min.js
 @@||logitech.com/etc.clientlibs/logitech-common/clientlibs/onetrust.$~3p
 @@||logitechg.com/etc.clientlibs/logitech-common/clientlibs/onetrust.$~3p
-@@||malighting.com/_assets/*-cookie-banner.json$~3p
 @@||nectar.com/lib/cookieBanner.js$~3p
 @@||news.microsoft.com/wp-content/plugins/microsoft-oembeds/$~3p
 @@||oddschecker.com/cookie-policy-banner/$~3p
@@ -12970,7 +12974,6 @@ mashable.com##.md\:p-10:contains(newsletter)
 notateslaapp.com##.mobile-only-on-col-ab:contains(Subscribe)
 reuters.com##.article-body-module__promo-box__hVl8h:contains(newsletter)
 ryanair.com##.ng-trigger-easeAnimation:contains(Why are you not subscribed?)
-thetransmitter.org##.bg-cover:contains(Sign up)
 weather.com##.pr-\[30px\]:contains(Weather in your inbox)
 theverge.com##+js(cookie-remover, blaize_session)
 theverge.com##+js(cookie-remover, blaize_tracking_id)
@@ -13003,7 +13006,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1797286322-3600.patch
+! Diff-Path: ../patches/18/18-s-1797372771-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -13760,6 +13763,9 @@ lighterusa.com#@##shopify-section-age-gate
 !+ NOT_OPTIMIZED PLATFORM(windows, mac, android, cli)
 !
 !
+! nordbayern.de - broken social embed
+! https://github.com/AdguardTeam/AdguardFilters/issues/249488
+! https://github.com/AdguardTeam/AdguardFilters/issues/249825
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249448
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249184
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249388
@@ -17154,6 +17160,7 @@ cdenv.be#@#div.cookieconsent
 @@||linuxcareers.com/_cachebusted/_resx/common/js/cookie-notice-$~third-party
 @@||lockwood-avenue.com^*/cookielaw/$~third-party
 @@||login.csdisco.com^$generichide
+@@||malighting.com/_assets/*-cookie-banner.json$~third-party
 @@||mediateurfevad.fr/wp-content/plugins/CookieInfo/js/CookieInfo.js$~third-party
 @@||meineems.entega.de/js/lib/cookieconsent.js
 @@||microsoft.com/api/privacy/cookieconsent?$xmlhttprequest,domain=docs.microsoft.com
@@ -43632,7 +43639,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29728
-! Duplicates removed: 68605
+! Total unique rules: 29729
+! Duplicates removed: 68630
 ! Covered by parent domain: 8
-! Kept by an earlier category: 56950
+! Kept by an earlier category: 56975
