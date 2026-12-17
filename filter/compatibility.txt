@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 16 Dec 2026 01:05:54 UTC
+! Last modified: 17 Dec 2026 01:06:01 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797347534-3600.patch
+! Diff-Path: ../patches/11/11-s-1797433798-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -2232,6 +2232,12 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+goxfile.net##.ad-preview-slide
+daily.co.jp##iframe[id^="ad-"]
+kentei.ne.jp###sp_side_pub
+s.minkabu.jp###main div[class^="m"][class*="-"]:not([class*=" "]):has(> .ad)
+spread-sports.jp##div[data-as-slot-id]
+spread-sports.jp##.top-post-list > p[style]
 matomeantena.com###content-area ul.list-group > li:not([class="list-group-item"])
 gamewith.net##.home-tools_ad
 gamewith.net##.home-most-popular_ad
@@ -9359,7 +9365,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797347572-3600.patch
+! Diff-Path: ../patches/11/11-s-1797433872-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12768,7 +12774,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9358
-! Duplicates removed: 7983
+! Total unique rules: 9364
+! Duplicates removed: 7989
 ! Covered by parent domain: 171
 ! Kept by an earlier category: 1006

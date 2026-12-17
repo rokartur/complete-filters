@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 16 Dec 2026 01:05:47 UTC
+! Last modified: 17 Dec 2026 01:05:52 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1797372717-3600.patch
+! Diff-Path: ../patches/3/3-s-1797451751-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -567,6 +567,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||agilesrv.com^
 ||service.wemass.com^
 ||adultbox.hu^
 ||ai-dog-coloring-pages.com^
@@ -1161,7 +1162,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||adsmoloco.com^$third-party
 ||youseasky.com^
 ||tg.meitu.com^
-||telemetrydeck.com^
+||telemetrydeck.com^$third-party
 ||usrpubtrk.com^
 ||superboosty.com^
 ||dyn-rev.app^
@@ -117359,6 +117360,9 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||realtime-signalr.roblox.com^
+||analytics.funsites.app^
+||nelo2-col.navercorp.com^
 ||analytics.morphe-patches.software^
 ||stats.slashed.cloud^
 ||sbs-log.cloud.sbs.co.kr^
@@ -533634,6 +533638,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
+||api.cian.ru/browser-telemetry/v*/send-log/
+||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
@@ -537297,7 +537304,6 @@ ciudad.com.ar###cxense-wrapper
 ||samsungtechwin.com/*.gif?orig=
 ||samsungtechwin.com/*.gif?e=
 ||marche.onward.co.jp/*/sys/top_adobe_analytics.js
-||nelo2-col.navercorp.com^$domain=~map.naver.com
 ||rs.mail.ru^$domain=~account.mail.ru
 ||click.aliexpress.com^$image,script
 ||dw.cbsi.com^$domain=~cbsi.com
@@ -541835,6 +541841,9 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||log.elementagames.com^
+||dp-collect.elementagames.com^
+||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
 ||logging.zozo.com^
 ||model-api.learnings.ai^
@@ -543015,6 +543024,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249780
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249280
@@ -548647,6 +548658,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||limepeal.com^
 ||limitowl.com^
 ||limotrolley.com^
+||linkmil.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -550304,7 +550316,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1797372749-3600.patch
+! Diff-Path: ../patches/3/3-s-1797451771-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -552598,6 +552610,7 @@ mcp.directory##+js(remove-cookie, dotcom_user)
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249780
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249280
 nbcsports.com##+js(set-constant, mParticle.Identity.getCurrentUser, noopFunc)
@@ -587547,7 +587560,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 577193
-! Duplicates removed: 658417
+! Total unique rules: 577204
+! Duplicates removed: 658428
 ! Covered by parent domain: 179409
 ! Kept by an earlier category: 1474
