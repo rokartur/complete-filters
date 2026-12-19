@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 18 Dec 2026 01:05:01 UTC
+! Last modified: 19 Dec 2026 01:05:26 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797534519-3600.patch
+! Diff-Path: ../patches/11/11-s-1797617541-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -97,6 +97,7 @@
 ||ad.buzzvil.com^
 ||screen.buzzvil.com^
 ||geoloc.yospace.com^
+||banner.hpmdnetwork.ru^
 !
 ! DU ads
 /adunion/*
@@ -112,6 +113,15 @@
 !
 !NOTE: Regular rules
 !
+||ontontors.com^
+||pavirobe.run^
+||nvskydaro.run^
+||sober.hely.tech^
+||api.fanzz.tech^
+||nuyila-nvp.maraz.tech^
+||manartrol.online^
+||res.xmoky.tech^
+||bridge.beteen.tech^
 ||meta.rtb.hurelax.com^
 ||api.haobird.site^
 ||otidapi.com^
@@ -2234,6 +2244,8 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+greatandhra.com##.mob-slot
+pixiv.net##div[class^="style_ranking-page_"] > div > div > div:has(> div[style] iframe[data-uid^="_r_"])
 t-j.ru##div[data-tj-layout-id="subheader-banner"]
 t-j.ru##div[class^="_commentsWrap_"] > div[class^="_skeleton_"]
 libero.it##.video-player-cont
@@ -9371,7 +9383,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797534557-3600.patch
+! Diff-Path: ../patches/11/11-s-1797617592-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12780,7 +12792,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9370
-! Duplicates removed: 7995
-! Covered by parent domain: 171
-! Kept by an earlier category: 1006
+! Total unique rules: 9382
+! Duplicates removed: 8008
+! Covered by parent domain: 169
+! Kept by an earlier category: 1007

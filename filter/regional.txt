@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Regional
 ! Description: Combined filter list for the regional category.
-! Last modified: 18 Dec 2026 01:04:59 UTC
+! Last modified: 19 Dec 2026 01:05:24 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 39 / 39
@@ -1950,7 +1950,6 @@ x.bidswitch.net
 ||ninja.akamaized.net^
 ||nitroscripts.com^
 ||nwwais.com^
-||oaphoace.net^
 ||offer.slgnt.eu^
 ||offerwall.yandex.net^
 ||ogads-pa.clients6.google.com^
@@ -7206,7 +7205,6 @@ x.bidswitch.net
 ||proranktracker.com^
 ||protexting.com^
 ||proton-tm.com^
-||protraffic.com^
 ||provexia.com^
 ||ps.bogymentracery.cyou^
 ||psaltauw.net^
@@ -7273,6 +7271,7 @@ x.bidswitch.net
 ||quisma.com^
 ||qujzruvf.com^
 ||qwerfdx.com^
+||qwertize.com^
 ||qwerty24.net^
 ||qzeavzrfaoqn.com^
 ||qzhwkhkpnpjxq.com^
@@ -7622,7 +7621,6 @@ x.bidswitch.net
 ||textlinks.com^
 ||tginspections.com^
 ||tharbadir.com^
-||thaudray.com^
 ||theadhost.com^
 ||thebugs.ws^
 ||theekedgleamed.com^
@@ -23345,6 +23343,7 @@ triplx.dk##.aff-inner-col
 !    You should have received a copy of the GNU General Public License
 !    along with this program. If not, see https://www.gnu.org/licenses/gpl-3.0.en.html.
 ! /\/\/\/\/\/\/\/\/\/\ Baserad på / Based on https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt /\/\/\/\/\/\/\/\/\/\
+.se/api/*/*.js$domain=feber.se|tjock.se
 56kilo.se##.code-block:has(.shop-page-wp-grid, a[href*=trendrehab])
 56kilo.se##.penci-single-block[data-current-url*=cbd]:has(a[href*="?ref="])
 56kilo.se#?#.standard-article:has(a[href*="/adtr.co"], .post-entry > div[style^="background-color: #f5f5f5; font-size: 12px; padding: 10px;"])
@@ -24641,34 +24640,38 @@ browsershots.org#@#.advert_area
 !---------------------------Third-party advertisers---------------------------!
 ! *** easylist:easylist/easylist_adservers.txt ***
 ! Non-flagged (Generic blocks)
-||5704d6ba85.com^
-||adeadissechl.com^
-||biggedmodify.com^
-||bollocksulfas.com^
-||byglixjk.com^
-||cyphinvapmjld.online^
-||dfnljvxvovsrp.online^
-||fthamypohsyoc.space^
-||galyacjuckies.com^
-||gomrykarecuzc.space^
-||h9xvr3xw3oqek8ctw6nnv.cfd^
-||herolauperizepitmans.cyou^
-||hqsgqwijznsra.site^
-||hxwpmqeetodij.online^
-||inwraptbanjosgook.cyou^
-||iuwubrfptunqf.online^
-||mehnjhabsx.com^
-||osjvuthitod.in^
-||oznsetopzuhuj.online^
-||pcqdwnonpnqpf.online^
-||ptlugbr7z2njhlcx.rest^
-||qfluxzmdfyyny.online^
-||stuntsiq.com^
-||uzyavlejgpwpy.website^
-||vrpzfrirmympb.site^
-||xdylecvnjnaxp.space^
-||xehckkzauydox.space^
-||zkbmzheajaplz.online^
+||82f8030784.com^
+||aseemeui.com^
+||bhweadgnbihej.space^
+||chariotsixfoilbumelia.cyou^
+||combofabraea.com^
+||dahhxakbmffeq.site^
+||demvutupcbboo.website^
+||eideticappealsoreodon.cfd^
+||fehhwrauhfype.site^
+||fq75yz8rgxw8yu4w7l34t68yu42v6.rest^
+||ghssnjnbelo.com^
+||hfkjmmzposboa.online^
+||isvatuhojykze.space^
+||mahslwmfzktfo.website^
+||mlpbbontwcvbj.online^
+||ovvfhlxwujuls.online^
+||palledanswer.com^
+||piranhaclavolapewing.cfd^
+||pjqyqyeznfwof.online^
+||qngi4le5l43ro7j.cfd^
+||qrbsawtrxfnaj.site^
+||rhhyfythnddfu.space^
+||rhxwdlaeydtfu.space^
+||rvrnfeialnzxz.online^
+||tagpgilpafcpf.online^
+||uwrvsjuziqpji.website^
+||uytlelkndbwmy.site^
+||uztdjrbvwc.com^
+||wjfftszcsifvz.online^
+||yytebuhqzmkag.space^
+||zdabbhuxqiwxr.website^
+||zuvadtogdlaj.in^
 ! Anti-drainer eth phishing
 ! $document blocks
 ||lockerdome.com^$third-party
@@ -24676,8 +24679,6 @@ browsershots.org#@#.advert_area
 ! Chinese google (https://github.com/easylist/easylist/issues/15643)
 ! PopCash CNAME adservers: don't report duplicates
 ! ad-shield https://github.com/uBlockOrigin/uAssets/issues/26681
-||mountainlashes.com^
-||seminarhost.com^
 ! ad-shield https://github.com/List-KR/List-KR/pull/892
 ! Samsung/LG/Philips smart-TV ad domains
 ! anime47.com / nettruyen.com
@@ -25098,6 +25099,7 @@ datanodes.to##.bg-white\/50.border.p-8 {visibility:hidden !important;}
 distrowatch.com##.TablesTitle > div:not([style="padding"]) {width:100%;}
 euronews.com###o-site-hr__leaderboard-wallpaper.u-show-for-xlarge {remove:true;}
 hindustantimes.com##body {padding-top:0;}
+hltv.org##body[data-href] {background-image:none;}
 iflscience.com###Billboard {height:0px;}
 ilmeteo.it###banner-mnz-topleft {height:80px;}
 metoffice.gov.uk##.header {top:0;}
@@ -28816,7 +28818,7 @@ rr4farmtrof.com#%#//scriptlet('prevent-navigation', '?ft_client_block=1')
 @@||yandex.ru/ads/meta/*?target-ref=$domain=rr4farmtrof.com
 !#safari_cb_affinity(privacy)
 @@||mc.yandex.ru/metrika/tag.js$domain=rr4farmtrof.com
-@@||mc.yandex.com/watch/*?wmode=*&page-url=
+@@||mc.yandex.com/watch/*?wmode=*&page-url=$domain=rr4farmtrof.com
 !#safari_cb_affinity
 ! https://github.com/AdguardTeam/AdguardFilters/issues/233134
 evilmod.ru#@##reklama
@@ -32357,6 +32359,10 @@ sport-express.ru,gorod24.online,vedomosti.ru,kommersant.ru,rg.ru,glavbukh.ru,che
 !
 ! NOTE: Specific rules
 !
+||2sub.movie/wp-content/uploads/promo/
+2sub.movie#%#//scriptlet('trusted-set-local-storage-item', 'yo_player_ad_last_display_at', '9999999999999')
+2sub.movie#%#//scriptlet('set-constant', 'g_promoRolls', 'emptyObj')
+2sub.movie#%#//scriptlet('set-constant', 'g_rollPlan ', 'emptyObj')
 cian.ru##div[data-name="Container"] > section:has(> div[data-name="AdBannerPlaceholder"])
 cian.ru##a[data-name="Recommendation"][href^="https://wcm.weborama-tech.ru/"]
 knigavuhe.org##.type_adf_native
@@ -44744,7 +44750,7 @@ unian.info,unian.ua,unian.net#$#.social-shares { visibility: hidden!important; }
 !-----------------------
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/155108
-meteofor.com.ua,ua.sinoptik.ua$$script[wildcard="*track*ShadowRoot*"][max-length="80000"]
+defence-ua.com,meteofor.com.ua,ua.sinoptik.ua$$script[wildcard="*track*ShadowRoot*"][max-length="80000"]
 ! hochu.ua - удаление брендированного фона
 hochu.ua$$style:contains(.brand-):contains(/^(?=.{0,900}$).*/s)
 ! apostrophe.ua - удаление отступа сверху
@@ -44767,6 +44773,8 @@ citrus.ua,xsport.ua,zi.dn.ua,zi.ua##img[src^="/upload/rk/"]
 !
 !
 !
+defence-ua.com#%#//scriptlet('abort-current-inline-script', 'String.prototype.indexOf', 'ShadowRoot')
+defence-ua.com##.mdtextad
 biz.nv.ua##.nts-ad
 megogo.net##div[class^="AdOverlayStyled-"]
 24tv.ua##div[app-ad]
@@ -44874,7 +44882,7 @@ dailylviv.com##.rightBanner
 day.kyiv.ua##div[class^="_ads-"]
 censor.net##[data-campaign-id]
 048.ua,032.ua##.popup-banner
-life.pravda.com.ua,cntime.cn.ua##.banner
+defence-ua.com,life.pravda.com.ua,cntime.cn.ua##.banner
 trueua.info##.zdorova_usmishka
 champion.com.ua##div.unit_grid_banner
 epicentrk.ua##div[itemprop="mainEntity"] > ul > li:not([data-test-small-card]):has(> aside > div[content*="Epicentr Ads"])
@@ -46340,6 +46348,7 @@ texts.com.ua#@#.topAD
 ! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
 !
 !
+||loader.gutefrage.net^
 ||sqrt-5041.de^
 ||tizofvtuqo.com^
 ||ads.goldbach-germany.de^
@@ -56852,6 +56861,8 @@ mmorpgbr.com.br,mundoisosgratis.com,actualidadiphone.com,lucrandoideias.com,proa
 !
 ! NOTE: Specific rules
 !
+vip.pt###vip_hp_mrecs
+vip.pt##div[style^="min-height:"]:has(> div[data-pub])
 fapfapgames.com##.rodape-flutuante-adulto
 cuevanas3.pro##section#publishers
 ||dai.grupogodo.com/md/adloader.js
@@ -60659,11 +60670,11 @@ kanunyolu.com.tr#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', '
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246266
 [$domain=/turkifsa\d+\.best$/]#%#//scriptlet('prevent-fetch', '/pecannerous\.com|octo25\.me|brigsgunster\.com/')
 !+ PLATFORM(ext_ublock)
-turkifsa34.best#%#//scriptlet('prevent-fetch', '/pecannerous\.com|octo25\.me|brigsgunster\.com/')
+turkifsa35.best#%#//scriptlet('prevent-fetch', '/pecannerous\.com|octo25\.me|brigsgunster\.com/')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
-@@||octo25.me^$domain=turkifsa34.best
-@@||brigsgunster.com^$domain=turkifsa34.best
-@@||pecannerous.com^$domain=turkifsa34.best
+@@||octo25.me^$domain=turkifsa35.best
+@@||brigsgunster.com^$domain=turkifsa35.best
+@@||pecannerous.com^$domain=turkifsa35.best
 !#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241340
 ictihatlar.com.tr#@#.ad-unit:not(.textads)
@@ -61306,7 +61317,6 @@ r10.net#%#//scriptlet('abort-on-property-write', 'rInt')
 ##div[data-free-banner]
 ###preRollBd
 ###footerFixedDivWrapper
-###mPlayerFd
 ##.hrklm_oblong
 ##body > div[style^="bottom:0;height:50px;left:0;position:fixed;right:0;"][style$="width:100%;z-index:999999"]
 ###footer_fad
@@ -66575,6 +66585,8 @@ lovefilmizle.net,elzemfilm.org,dizicaps.*,erotikfilmtube.com,sexfilmleriizle.com
 !
 !
 ! Frequently changed domains: *macvartv.live
+macvartv.live/yayinbasliyor.png
+macvartv.live/banner
 [$domain=/\d+macvartv\.live/]##.footer-links
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
 39macvartv.live##.footer-links
@@ -66708,11 +66720,11 @@ golbettv6.com##.bnr
 [$domain=/bahsinetv\d+\.site$/]##.odds-container
 [$domain=/bahsinetv\d+\.site$/]##.header-top > div.header-text
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-bahsinetv21.site##div[class^="reklam-"]
-bahsinetv21.site##body > header
-bahsinetv21.site##.footer-links
-bahsinetv21.site##.odds-container
-bahsinetv21.site##.header-top > div.header-text
+bahsinetv22.site##div[class^="reklam-"]
+bahsinetv22.site##body > header
+bahsinetv22.site##.footer-links
+bahsinetv22.site##.odds-container
+bahsinetv22.site##.header-top > div.header-text
 !#endif
 !
 ! Frequently changed domains: piatv*.site
@@ -67378,8 +67390,8 @@ turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,
 [$domain=/yavasgir\d+\.(com\|live)/]###ads-inside-main
 [$domain=/yavasgir\d+\.(com\|live)/]#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir188.live,yavasgir189.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir190.live,yavasgir191.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live###ads-inside-main
-yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir188.live,yavasgir189.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir190.live,yavasgir191.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
+yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir188.live,yavasgir189.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir190.live,yavasgir191.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live,yavasgir192.live###ads-inside-main
+yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir188.live,yavasgir189.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir178.live,yavasgir179.live,yavasgir180.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir186.live,yavasgir187.live,yavasgir190.live,yavasgir191.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live,yavasgir192.live#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
 !#endif
 !
 ! Frequently changed domains: cimcime*.*
@@ -68419,7 +68431,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_turkish
 ! Detect Advanced Protection of AdGuard for iOS
 !+ PLATFORM(ios) NOT_OPTIMIZED
 !
-
 !---------------------------------------------------------------------------!
 !-------------- Fixing filtration errors (false-positive) ------------------!
 !---------------------------------------------------------------------------!
@@ -68841,7 +68852,7 @@ tv.free.fr,oqee.tv#%#//scriptlet('prevent-element-src-loading', 'script', 'imasd
 ! https://github.com/AdguardTeam/AdguardFilters/issues/179285
 ! https://github.com/uBlockOrigin/uAssets/issues/22363
 cookomix.com#%#//scriptlet('prevent-requestAnimationFrame', 'Date.now')
-cookomix.com#%#//scriptlet('set-constant', 'dAp', 'true')
+cookomix.com#%#//scriptlet('set-constant', 'dApp', 'true')
 cookomix.com#%#//scriptlet('prevent-setTimeout', 'detected')
 !+ PLATFORM(ios, ext_safari)
 @@||scripts.opti-digital.com/tags/?site=cookomix$domain=cookomix.com
@@ -70552,6 +70563,8 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_french
 ! TEMPORARY
 ! ---
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250087
+everreed.app#@#.marketing-container
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249713
 way2movies.vip#@#div[data-ad]
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249036
@@ -72423,7 +72436,7 @@ unian.info,unian.ua,unian.net#$#.social-shares { visibility: hidden!important; }
 !-----------------------
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/155108
-meteofor.com.ua,ua.sinoptik.ua$$script[wildcard="*track*ShadowRoot*"][max-length="80000"]
+defence-ua.com,meteofor.com.ua,ua.sinoptik.ua$$script[wildcard="*track*ShadowRoot*"][max-length="80000"]
 ! hochu.ua - удаление брендированного фона
 hochu.ua$$style:contains(.brand-):contains(/^(?=.{0,900}$).*/s)
 ! apostrophe.ua - удаление отступа сверху
@@ -72511,6 +72524,7 @@ citrus.ua,xsport.ua,zi.dn.ua,zi.ua##img[src^="/upload/rk/"]
 !
 !
 !
+defence-ua.com#%#//scriptlet('abort-current-inline-script', 'String.prototype.indexOf', 'ShadowRoot')
 biz.nv.ua##.nts-ad
 megogo.net##div[class^="AdOverlayStyled-"]
 24tv.ua##div[app-ad]
@@ -72605,7 +72619,7 @@ dynamo.kiev.ua#$#.dynamo-bb { padding-top: 75px !important; }
 dailylviv.com###google_banner_1
 censor.net##[data-campaign-id]
 048.ua,032.ua##.popup-banner
-life.pravda.com.ua,cntime.cn.ua##.banner
+defence-ua.com,life.pravda.com.ua,cntime.cn.ua##.banner
 trueua.info##.zdorova_usmishka
 champion.com.ua##div.unit_grid_banner
 epicentrk.ua##div[itemprop="mainEntity"] > ul > li:not([data-test-small-card]):has(> aside > div[content*="Epicentr Ads"])
@@ -74375,6 +74389,8 @@ hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspo
 @@||adm.shinobi.jp/abd.js$domain=momoiroadult.com|travel-bookmark.net|presscarry.com|monte-carlo-lab.pages.dev|masa-web.jp|marvelousact.hatenablog.jp|lyrics-jpop.net|jyankuotakarakanteidan.blogspot.com|hirotron.com|erotaredogaonly.xyz|hitorikoubou.com
 !#endif
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249854
+||tabooyna.com/assets/js/tabu-client-guard.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249882
 boxcard.jp#%#//scriptlet('prevent-setTimeout', 'bx-probe')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
@@ -76246,6 +76262,9 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+tabooyna.com##.play-top-ad
+tabooyna.com###turn-summary-ad-footer
+||5ch.io/test/read.cgi/_tadaima/
 world-tt.com##[aria-label="Advertisement"]
 world-tt.com##div[class$="_ad"]
 world-tt.com##div[class$="Slot"]:not(#okoku-article-ad-pc-host)
@@ -88850,12 +88869,6 @@ xfastest.com##div[class]:has(> div#xf728):not(#style_important)
 ||javlibrary.com/img/bnr*.gif
 ||javlibrary.com/js/b3nr*.js
 3dmgame.com##.downlwrap > div[style="width:274px;height:368px; overflow: hidden;float:right;position: relative;margin-top:  45px;"]
-.gif^$image,third-party,domain=4hu.tv|g655p8.com|d44t95.com
-g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
-g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
-g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-local-storage-item', '/^__ad/', '$remove$')
-g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-constant', 'Object.prototype.getAd', 'noopFunc')
-g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('prevent-setTimeout', 'getAd')
 ikanbot.com#%#//scriptlet('prevent-window-open', '_blank')
 ||ikanbot.com/resources/common.js?v=$script
 huangguoai.com##.hg-ssp-slot
@@ -90899,6 +90912,16 @@ csdn.net###footerRightAds
 ||mycodes.net/js/*.js
 !+ NOT_PLATFORM(ext_ublock)
 ofiii.com#%#//scriptlet('json-prune-fetch-response', 'prerolls midrolls postrolls comm_ad house_ad pause_ad block_ad end_ad exit_ad pin_ad content_pool vertical_ad elements', '', 'api/v1/detail')
+!
+! 4hu.tv
+.gif^$image,third-party,domain=4hu.tv|g655p8.com|d44t95.com|32y9de.com
+||portal.instruno.com/public3/json/a.json
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('ubo-set-local-storage-item', '/^__ad/', '$remove$')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv##div[class^="pg-v-sec-"]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv###__nuxt ~ div[data-tag]
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-local-storage-item', '/^__ad/', '$remove$')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('set-constant', 'Object.prototype.getAd', 'noopFunc')
+32y9de.com,g655p8.com,d44t95.com,4hu.tv#%#//scriptlet('prevent-setTimeout', 'getAd')
 !
 ! banzhu* - - frequently changed domains
 ! https://github.com/AdguardTeam/AdguardFilters/issues/217907
@@ -101878,7 +101901,7 @@ greendex.hu#@#.heateor_sss_sharing_container
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 88855
+! Total unique rules: 88874
 ! Duplicates removed: 16814
-! Covered by parent domain: 11072
-! Kept by an earlier category: 124737
+! Covered by parent domain: 11073
+! Kept by an earlier category: 125096

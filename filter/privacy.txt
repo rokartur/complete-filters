@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 18 Dec 2026 01:04:53 UTC
+! Last modified: 19 Dec 2026 01:05:17 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1797523909-3600.patch
+! Diff-Path: ../patches/3/3-s-1797628213-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -533643,6 +533643,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+/^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 ||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
 ||getmatch.ru/api/analytics/
@@ -541794,7 +541795,7 @@ dlsdk.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
 ||*register.appsflyersdk.com^
-||lklfwu-inapps.appsflyersdk.com^
+-inapps.appsflyersdk.com^
 ||adrevenue.appsflyer.com^
 ||api.appsflyer.com^
 ||api2.appsflyer.com^
@@ -541851,6 +541852,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||hermes-api.learnings.ai^
 ||log.elementagames.com^
 ||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
@@ -547507,6 +547509,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^
+||beamboons.com^
 ||beamvolcano.com^
 ||beancontrol.com^
 ||beandelight.com^
@@ -547575,6 +547578,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||bleedlight.com^
 ||blesspizzas.com^
 ||blisscalendar.com^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfullagoon.com^
 ||blitzcampaigns.com^
@@ -547788,6 +547792,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
+||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
 ||clutchcourses.com^
@@ -548283,6 +548288,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||freezingbuilding.com^
 ||frequentflesh.com^
 ||freshlyhuman.com^
+||freshoutlook.net^
 ||friedone.com^
 ||friendlycrayon.com^
 ||friendlyfold.com^
@@ -550331,7 +550337,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1797523948-3600.patch
+! Diff-Path: ../patches/3/3-s-1797628255-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -574761,7 +574767,8 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||raka.bing.com^
 ||c.bingapis.com^
 ||measure.office.net.edgesuite.net^
-||75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net^
+||js.monitor.azure.com.homeonair.net^
+||measure.office.com.homeonair.net^
 ||measure.office.net.homeonair.net^
 ||auc-visio-telemetry.officeapps.live.com^
 ||brc-visio-telemetry.officeapps.live.com^
@@ -574855,6 +574862,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||rad.live.com^
 ||ssw.live.com^
 ||watson.live.com^
+||measure.office.net.wifi.microdoc.com^
 ||pipe.aria.microsoft.com^
 ||collector.azure.microsoft.cloud^
 ||track.notif.careersppe.microsoft.com^
@@ -574934,7 +574942,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||s-ring-fallback.msedge.net^
 ||t-ring.msedge.net^
 ||t-ring-fallback.msedge.net^
-||t-ring-fallback-s2.msedge.net^
 ||t-ring-fallbacks1.msedge.net^
 ||t-ring-s2.msedge.net^
 ||t-ring-trafficshield.msedge.net^
@@ -575722,8 +575729,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||adx-union-us.heytapmobile.com^
 ||adxh3-op-sg.heytapmobile.com^
 ||adxu-bigo-sg.heytapmobile.com^
-||bdapi-ads-in.heytapmobile.com^
-||bdapi-ads-sg.heytapmobile.com^
 ||browser-api-au.heytapmobile.com^
 ||browser-api-br.heytapmobile.com^
 ||browser-api-fr.heytapmobile.com^
@@ -575993,7 +575998,6 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||cdn-xp-ingest.edge.apple^
 ||partiality.itunes.apple.com.edgekey.net^
 ||experiments.apple.com.edgekey.net^
-||iadsdk.apple.com.edgekey.net^
 ||xp.apple.com.edgekey.net^
 ||cstat.apple.com.edgesuite.net^
 ||searchads.apple.com.edgesuite.net^
@@ -587578,7 +587582,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 577219
-! Duplicates removed: 658443
+! Total unique rules: 577223
+! Duplicates removed: 658449
 ! Covered by parent domain: 179409
 ! Kept by an earlier category: 1474
