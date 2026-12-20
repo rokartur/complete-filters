@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 19 Dec 2026 01:05:17 UTC
+! Last modified: 20 Dec 2026 01:05:48 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1797628213-3600.patch
+! Diff-Path: ../patches/3/3-s-1797710979-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -533643,6 +533643,11 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||kurocore.com/analytics.js
+||ukkphczkthpiosuezgfj.supabase.co/rest/v*/rpc/track_view
+||wa.versicherungen.check24.de/js/tracker.php
+||hentaianimezone.com/cdn-cgi/rum
+||hentaianimezone.com/cdn-cgi/speculation
 /^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 ||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
@@ -547337,6 +547342,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||3rdspacetech.com^
 ||4jnzhl0d0.com^
 ||82o9v830.com^
+||abbeybricks.com^
 ||abilityscale.com^
 ||abilitytoucan.com^
 ||abilityworkout.com^
@@ -547430,6 +547436,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||anontimes.com^
 ||answerswave.com^
 ||anxiousapples.com^
+||apeorganics.com^
 ||applocus.com^
 ||applyless.com^
 ||appsecstudio.com^
@@ -547532,6 +547539,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||berrytots.com^
 ||berserkhydrant.com^
 ||bestboundary.com^
+||bestcaradvice.com^
 ||bestclimbers.net^
 ||bestcoffeemachine.net^
 ||bestpriceonly.com^
@@ -547647,6 +547655,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||brownboxgroup.com^
 ||browndogmanor.com^
 ||brownmouse.net^
+||browsecasts.com^
 ||browserguides.net^
 ||bruisebaseball.com^
 ||brunchforher.com^
@@ -547953,6 +547962,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dandyglow.com^
 ||darkartsyoga.com^
 ||darklinear.net^
+||darkmeteor.com^
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
@@ -547989,6 +547999,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||designsgrid.com^
 ||dessertwhiskey.com^
 ||detailedgovernment.com^
+||detailmgr.com^
 ||detectdiscovery.com^
 ||detourgame.com^
 ||devilishdinner.com^
@@ -550337,7 +550348,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1797628255-3600.patch
+! Diff-Path: ../patches/3/3-s-1797711006-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -574367,6 +574378,7 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_tracking_params
 ||ad.mi.com^
 ||ads.mi.com^
 ||e.mi.com^
+||nr.mi.com^
 ||pandora.mi.com^
 ||api.bbs.miui.com^
 ||api.comm.miui.com^
@@ -587582,7 +587594,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 577223
-! Duplicates removed: 658449
+! Total unique rules: 577235
+! Duplicates removed: 658460
 ! Covered by parent domain: 179409
 ! Kept by an earlier category: 1474

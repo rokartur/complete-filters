@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 19 Dec 2026 01:05:22 UTC
+! Last modified: 20 Dec 2026 01:05:54 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -5350,11 +5350,10 @@ helsenorge.no##+js(trusted-set-cookie, HN-Cookie-Consent, base64:eyJWaWRlb0Nvb2t
 ! https://github.com/uBlockOrigin/uAssets/issues/29898
 imaios.com##+js(trusted-click-element, div#continueWithoutAccepting, , 1000)
 
-! DPG Media owns lots of sites which redirect to one of these domains to ask for consent - embedded social media only
+! DPG Media owns lots of sites which redirect to one of these domains to ask for consent
 ! Sample pages: hln.be, nu.nl, tweakers.net
-autotrack.nl,myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,www.dpgmediagroup.com##+js(trusted-click-element, [id^="pg-"][id*="shadow"] >>> button#pg-accept-btn)
-! Clicking doesn't work on myprivacy.dpgmediagroup.net, reloading the page once redirects to www.dpgmediagroup.com, where clicking works
-myprivacy.dpgmediagroup.net##+js(set-cookie, dummy, 1, , reload, 1)
+myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,myprivacy.dpgmediagroup.net##+js(aeld, click, /isTrusted.*stopImmediatePropagation/)
+myprivacy.dpgmedia.be,myprivacy.dpgmedia.nl,myprivacy.dpgmediagroup.net##+js(trusted-click-element, body > div[id] >>> #pg-modal #pg-accept-btn)
 
 ! Necessary + preferences
 viper.patriotmemory.com##+js(trusted-set-cookie, fs-cc, %257B%2522id%2522%253A%2522WsCwWq4mY23eR7nPDUKlP%2522%252C%2522consents%2522%253A%257B%2522analytics%2522%253Afalse%252C%2522essential%2522%253Atrue%252C%2522marketing%2522%253Afalse%252C%2522personalization%2522%253Atrue%252C%2522uncategorized%2522%253Afalse%257D%257D, 1year)
@@ -12408,7 +12407,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1797597583-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1797683832-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -12917,7 +12916,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||cookietractor.com/cookietractor.js$domain=proffsmagasinet.se|staypro.dk|staypro.fi|staypro.no
 @@||destatis.de/SiteGlobals/Modules/CookieBanner/$~3p
 @@||dlcdnimgs.asus.com/vendor/cookie-banner/$~3p
-@@||euromaster.de/v/$script,~3p
 @@||files.bbci.co.uk^*/cookie-banner/$script,domain=bbc.co.uk
 @@||fourseasons.com/alt/apps/fshr/shared/gdpr-banner.$~3p
 @@||fourseasons.com/alt/fshr/shared/$~3p
@@ -13020,7 +13018,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1797628284-3600.patch
+! Diff-Path: ../patches/18/18-s-1797714558-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -17125,6 +17123,7 @@ cdenv.be#@#div.cookieconsent
 @@||energie-aanbiedingen.com/dist/assets/cookiebar.js$script,~third-party
 @@||eok.ee/javascripts/cookiebar.js$~third-party
 @@||erlebnissennerei-zillertal.at/typo3conf/ext/bh/Resources/*/cookie-popup.$~third-party
+@@||euromaster.de/v/$script,~third-party
 @@||eurosportplayer.com/cms/articles/cookie-banner?$xmlhttprequest
 @@||evbstatic.com^*/cookie_header.js
 @@||evidon.com/sitenotice/$domain=etonline.com|popsugar.co.uk|telegraph.co.uk
@@ -43660,6 +43659,6 @@ zety.com##._cookiePopup_1fsd7_127
 
 
 ! Total unique rules: 29739
-! Duplicates removed: 68678
+! Duplicates removed: 68657
 ! Covered by parent domain: 8
-! Kept by an earlier category: 57027
+! Kept by an earlier category: 57004
