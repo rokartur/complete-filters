@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 20 Dec 2026 01:05:55 UTC
+! Last modified: 21 Dec 2026 01:10:06 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1797671404-3600.patch
+! Diff-Path: ../patches/4/4-s-1797808187-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +955,11 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+stores.fun##.flex-col.gap-3.justify-center.py-20.md\:flex-row.md\:flex-wrap
+media.bizreach.biz##.share-buttons-wrap
+soup-stock-tokyo.com##.page-comment__share
+kinki-byouin-setsumeikai.com##.diver-sns-btns
+city.tsuyama.lg.jp##.shareContents
 gamedrive.org##.mks_social_widget
 daiwa.jp##.m-sns-area
 bing.com###nativeShareButton
@@ -5537,7 +5542,7 @@ asahi.com##.UtilityBar
 asahi.com##div[x-component-name="TwitterIcon"]
 asahi.com##div[x-component-name="HatenaIcon"]
 asahi.com##.notPrint div[x-component-name="Dialog"]
-prog-8.com##.blog-contents__share
+progate.com,prog-8.com##.blog-contents__share
 zasvetfoto.com##.ya_shring_block
 smulderstextiel.nl##.productdetail-socialmedia
 rte.ie,pridesource.com##.tweets
@@ -16908,7 +16913,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1797712603-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1797799108-14400.patch
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
 bitcoinsensus.com##.elementor-heading-title:contains(SHARE)
@@ -17498,6 +17503,7 @@ iprima.cz##footer > div:has(> a[href^="https://twitter.com/intent/"])
 delikateska.ru##.RecipeCard  div.RecipeCard-actions > div.RecipeCard-actions__action:has(> div.share)
 /yavasgir\d+\.(com|live)/##button[data-tab-id="video-share"]
 /cimcime\d+\.(com|live)/##button[data-tab-id="video-share"]
+prog-8.com##.blog-contents__share
 smule.com##.sc-bxSTMQ:last-child > div[coords]:has(> div[class] > div:contains(/^Share[\s\u00A0]on$/))
 jiji.com##:matches-path(/jc/r) .SnsBtn
 forbes.ru##article[id^="article"] > div[class^="_"] > div[class^="_"] > div[class^="_"] > div:not([class]) > div[class] div[class^="_"] > button[type="button"]
@@ -19132,7 +19138,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1797671435-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1797808203-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21260,7 +21266,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18891
-! Duplicates removed: 45414
+! Total unique rules: 18897
+! Duplicates removed: 45386
 ! Covered by parent domain: 7
-! Kept by an earlier category: 25757
+! Kept by an earlier category: 25760

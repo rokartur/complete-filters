@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 20 Dec 2026 01:05:54 UTC
+! Last modified: 21 Dec 2026 01:10:04 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -6054,6 +6054,11 @@ google.ad,google.ae,google.al,google.am,google.as,google.at,google.az,google.ba,
 !
 ! NOTE: Regular rules
 !
+pte.pl#%#//scriptlet('set-cookie', 'privacyPolicy', 'true')
+fundacjapkobp.pl###PKOBP-Modal-Cookie
+||flamingo-doenerhaus.de/js/consent.js
+breitbandmessung.de,subanalyzer.com##section[data-cookie-banner]
+igraal.pl,pigeoncast.com,cinobo.com,seyredelim.com,cinobo.pl,mining.sandvik##div[data-consent-banner]
 ! causes auto-reload loop
 !onfy.de#%#//scriptlet('trusted-set-cookie-reload', 'onfy_consents', 'necessary%3Dunbedingt_erforderliche_cookies%26targeting%3D%26functional%3D%26performance%3D')
 thefashionspot.com$$script:contains(consentKnown)
@@ -6063,6 +6068,7 @@ doka.guide$$div[class="cookie-notification"]
 ||france24.com/build/js/video-player.*.js$replace=/this.loadConsentNotice/this.loadVideo/
 ||usercentrics.eu^$app=com.ashampoo.droid.optimizer
 
+hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245277
 !#if (ext_ublock)
@@ -6090,7 +6096,7 @@ supermemo.com#$#body { overflow: auto !important; padding-right: 0 !important; }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/23706
 ! Fixes embedded content
 !+ PLATFORM(windows, mac, android, cli, ios, ext_safari)
-moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#(()=>{window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll('.embed-container > [data-blocked-by-rodoguard="true"]').forEach((e=>{const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase(),a=e.attributes;if(!t||!r)return;const o=document.createElement(r);if(o.setAttribute("src",t),"iframe"===r&&a.length)for(const e of a)"src"!==e.name&&"data-blocked-by-rodoguard"!==e.name&&o.setAttribute(e.name,e.value);e.replaceWith(o)}))}));})();
+moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#(()=>{const T=new Set(["embed","iframe","div","img"]),A=new Set(["allow","allowfullscreen","allowtransparency","class","frameborder","height","id","loading","name","referrerpolicy","sandbox","scrolling","style","title","width"]);window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll(".embed-container > [data-blocked-by-rodoguard]").forEach((e=>{if("true"!==e.getAttribute("data-blocked-by-rodoguard"))return;const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase();if(!t||!T.has(r))return;let u;try{u=new URL(t,location.href)}catch(n){return}if("http:"!==u.protocol&&"https:"!==u.protocol)return;const o=document.createElement(r);if(o.setAttribute("src",u.href),"iframe"===r)for(const a of e.attributes)A.has(a.name)&&o.setAttribute(a.name,a.value);e.replaceWith(o)}))}));})();
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/210395
 !#if (ext_ublock)
@@ -6532,6 +6538,7 @@ nomanssky.com##.cli-show
 !
 !
 ! on first visit class is sometimes not removed
+ekonomista.pte.pl,mhwm.pl#%#//scriptlet('set-cookie', 'declineOwnCookiesCookie', '1')
 ! archiveofourown.org#%#//scriptlet("abort-current-inline-script", "$j", "showTOSPrompt")
 !
 !
@@ -6623,7 +6630,7 @@ m.timesofindia.com,m-timesofindia-com.cdn.ampproject.org$$amp-consent
 ! SECTION: Cookies - Specific rules (replace)
 !
 !
-||loewenbraeukeller.com^$replace=/type="text\/plain" data-usercentrics/type="text\/javascript" data-usercentrics/,document
+||loewenbraeukeller.com^$replace=/(<script type=")text\/plain(" data-usercentrics="OpenTable" src="\/\/www\.opentable\.de\/widget\/reservation\/loader\?rid=\d+[^"]*")/\$1text\/javascript\$2/,document
 !
 ||pcformat.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
 ||abczdrowie.pl/$replace=/"use strict";.*\{vendors:.*purposes:.*dataCategories.*purposeList.*consentFormHtmlWPM.*//,script
@@ -12407,7 +12414,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1797683832-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1797799108-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -13018,7 +13025,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1797714558-3600.patch
+! Diff-Path: ../patches/18/18-s-1797797509-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -40598,6 +40605,7 @@ $all,ipaddress=154.223.16.232
 !+ NOT_OPTIMIZED
 
 ! 🇬🇧：Copied over from URLHaus and verified
+||hagebakken.no^
 ||mdb.nu^
 ||idj.no^
 ://1.14.61.188^
@@ -43658,7 +43666,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29739
-! Duplicates removed: 68657
+! Total unique rules: 29747
+! Duplicates removed: 68631
 ! Covered by parent domain: 8
-! Kept by an earlier category: 57004
+! Kept by an earlier category: 56981
