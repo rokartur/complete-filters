@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 21 Dec 2026 01:10:04 UTC
+! Last modified: 22 Dec 2026 01:07:14 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -6054,11 +6054,6 @@ google.ad,google.ae,google.al,google.am,google.as,google.at,google.az,google.ba,
 !
 ! NOTE: Regular rules
 !
-pte.pl#%#//scriptlet('set-cookie', 'privacyPolicy', 'true')
-fundacjapkobp.pl###PKOBP-Modal-Cookie
-||flamingo-doenerhaus.de/js/consent.js
-breitbandmessung.de,subanalyzer.com##section[data-cookie-banner]
-igraal.pl,pigeoncast.com,cinobo.com,seyredelim.com,cinobo.pl,mining.sandvik##div[data-consent-banner]
 ! causes auto-reload loop
 !onfy.de#%#//scriptlet('trusted-set-cookie-reload', 'onfy_consents', 'necessary%3Dunbedingt_erforderliche_cookies%26targeting%3D%26functional%3D%26performance%3D')
 thefashionspot.com$$script:contains(consentKnown)
@@ -6068,7 +6063,6 @@ doka.guide$$div[class="cookie-notification"]
 ||france24.com/build/js/video-player.*.js$replace=/this.loadConsentNotice/this.loadVideo/
 ||usercentrics.eu^$app=com.ashampoo.droid.optimizer
 
-hof-eickhoff.de,mammut-dental.de,regenauer.press,emakin.com,blankensee.de,itw-swiss.ch,limakhotels.com,taliun.com,globaltvapp.net,ntgreekguy.com,ikbalthermal.com,sitemodify.com,wmespeakers.com###d-notification-bar
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/245277
 !#if (ext_ublock)
@@ -6538,7 +6532,6 @@ nomanssky.com##.cli-show
 !
 !
 ! on first visit class is sometimes not removed
-ekonomista.pte.pl,mhwm.pl#%#//scriptlet('set-cookie', 'declineOwnCookiesCookie', '1')
 ! archiveofourown.org#%#//scriptlet("abort-current-inline-script", "$j", "showTOSPrompt")
 !
 !
@@ -12414,7 +12407,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1797799108-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1797871035-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 theintercept.com##.text-\[18px\]:contains(Support Us)
@@ -12982,7 +12975,6 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||wnioski.mpips.gov.pl/ewnioski/js/common/privacyPolicy.js$script,~3p
 dansinker.com##.bg-orange-200:contains(I write about)
 theguardian.com##[data-spacefinder-role="inline"]:contains(Sign up)
-whispersinthecorridors.in##div.wh-widget:contains(Stay informed)
 dexerto.com##.lg\:grid-cols-\[445px_1fr\].gap-y-10 > div:contains(Sign up to Dexerto)
 dexerto.com##.mb-16:contains(Sign up)
 gizmodo.com##.max-w-screen-2xl.py-10:contains(Sign up)
@@ -12993,6 +12985,7 @@ notateslaapp.com##.mobile-only-on-col-ab:contains(Subscribe)
 people.com##strong:contains(daily newsletter)
 reuters.com##.article-body-module__promo-box__hVl8h:contains(newsletter)
 ryanair.com##.ng-trigger-easeAnimation:contains(Why are you not subscribed?)
+theatlantic.com##p.ArticleParagraph_root__4mszW > small:contains(Sign up)
 weather.com##.pr-\[30px\]:contains(Weather in your inbox)
 theverge.com##+js(cookie-remover, blaize_session)
 theverge.com##+js(cookie-remover, blaize_tracking_id)
@@ -13025,7 +13018,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1797797509-3600.patch
+! Diff-Path: ../patches/18/18-s-1797869529-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -38917,6 +38910,9 @@ ilaks.no##.rightcolumn-gallery
 ilaks.no##.rightbar-column-gallery-bottom
 ilaks.no##.gallery-full-post
 ilaks.no##.tagdiv-type:has(.desktop-only-ad)
+nettavisen.no##[class$=-contimo_widget]
+sportsbasen.no##.ad-bred
+sportsbasen.no##.ad
 ! — — — — — — — — — — — — — — — — —
 ! 🇳🇴：Oppføringer for minst 3 nettsteder
 ! 🇬🇧：Entries for at least 3 websites
@@ -43666,7 +43662,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29747
-! Duplicates removed: 68631
+! Total unique rules: 29743
+! Duplicates removed: 68638
 ! Covered by parent domain: 8
-! Kept by an earlier category: 56981
+! Kept by an earlier category: 56972
