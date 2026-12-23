@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 22 Dec 2026 01:07:17 UTC
+! Last modified: 23 Dec 2026 01:05:52 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797872921-3600.patch
+! Diff-Path: ../patches/11/11-s-1797959403-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -1484,6 +1484,8 @@ motherless.xxx$$script:contains(awentw.com):contains(/^(?=.{2000,2500}$).*/s)
 @@77.88.21.122$network,app=ru.yandex.rasp
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250175
+@@||imasdk.googleapis.com^$app=net.uaflix.app
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239946
 @@||imasdk.googleapis.com^$app=com.lazycatsoftware.lmd
 ! https://github.com/AdguardTeam/AdguardFilters/issues/228886
@@ -2418,7 +2420,6 @@ ekitan.com##.ek-forward-display-c_bottom_2
 ekitan.com##.ek-forward-display-c_bottom_2 + div.padding10:has(> div.cirqua-slot)
 gayporntube.com##.btn-bar
 gayporntube.com##.after_header
-goldennews.blog.jp##.smp-normal-wrapper
 search.yahoo.co.jp##div[class^="TimelineYda_TimelineYda_"]
 magmix.jp##.content-box:has(> div[id^="div-gpt-ad-"])
 nogizaka46link.blog.jp###lite_link:has(> ul > li > a[href^="https://manga-map.com/amazon-"])
@@ -2573,6 +2574,7 @@ zoomit.ir##.w-full[class*="hidden"][class*="empty"]
 zoomit.ir##div[class^="AdvertisingStickyMobile"]
 dic.pixiv.net##div[class="h-\[100px\]"]
 dic.pixiv.net##div[class="h-\[50px\]"]
+dic.pixiv.net##div.h-\[50px\]:has(> div[style^="display: block;"] > iframe[data-uid])
 dic.pixiv.net##div.h-\[250px\]:has(> div[style^="display: block;"] > iframe[data-uid])
 pinterest.*###homefeed > div > div[data-test-id="max-width-container"] > div > div[role="list"] > div[role="listitem"]:has(> div[data-grid-item-idx] > div[data-pin-id] div[data-test-id="related-pins-name"])
 zoznam.sk##.adv
@@ -3293,7 +3295,6 @@ meiwasuisan.com##body > .toTheEdge:has(> div[id^="im-"]:only-child)
 meiwasuisan.com##body > .toTheEdge:has(> script[src^="//"]:only-child)
 thewikihow.com##.videoitem.text-center:has(> div[id^="yandex_rtb"])
 digital.asahi.com###main > div > div[class] > ul > li[class]:has(> div[id^="ad-yuryo-rellink"])
-blog.livedoor.jp##.article-body > div[style^="margin:10px 0 30px;padding:10px;background-color:#F7F9F9;"]
 tvfan.kyodo.co.jp##div[style^="height: 80px; position: fixed;"]
 m.tvspielfilm.de##.smartphone_banner_sticky
 pachinkovillage.com##.right-banner
@@ -3313,7 +3314,6 @@ lurenewsr.com##.sp_article_footeroverlay_wrapper
 buhitter.com##aside.row:has(> div[id^="div_fam8_async"])
 j-cast.com###sp_j-cast_overlay_mov
 news4vip.livedoor.biz##img[src^="//ir-jp.amazon-adsystem.com/"]
-news4vip.livedoor.biz##span[style="display: block; margin: 12px auto;"]
 fitnesslove.net#$#body { margin-top: 0 !important; }
 fitnesslove.net#$#body { overflow: auto !important; }
 fitnesslove.net#$#.iminterstitial { display: none !important; }
@@ -9387,7 +9387,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1797872941-3600.patch
+! Diff-Path: ../patches/11/11-s-1797959447-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -9906,6 +9906,7 @@ plus.rtl.de#%#//scriptlet("set-constant", "cbcAdvertisingAdapter.smartClientCore
 ! Yandex ads in mobile apps
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250175
 ! https://github.com/AdguardTeam/AdguardFilters/issues/239946
 ! https://github.com/AdguardTeam/AdguardFilters/issues/228886
 ! https://github.com/AdguardTeam/AdguardFilters/issues/228276
@@ -12796,7 +12797,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9386
-! Duplicates removed: 8011
+! Total unique rules: 9385
+! Duplicates removed: 8009
 ! Covered by parent domain: 169
 ! Kept by an earlier category: 1006

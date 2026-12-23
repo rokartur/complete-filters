@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 22 Dec 2026 01:07:09 UTC
+! Last modified: 23 Dec 2026 01:05:43 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1797894529-3600.patch
+! Diff-Path: ../patches/3/3-s-1797977364-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -513,6 +513,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! The list of bug-tracker services(Sentry, etc.)
 ! Add as commented rules. Will be used in additional list and/or strict DNS
+! ||watson.telemetry.microsoft.com^
 ! ||events.app-performance.music.amazon.dev^
 ! ||cdn.pubnub.com^
 ! ||data.debugbear.com^
@@ -567,9 +568,9 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||tracker-ec-force.com^
 ||g4blin.ru^
 ||rmetrics.ru^
-||centinelanalytica.com^
 ||tryvisitor.com^$third-party
 ||rtbtrackie.com^
 ||agilesrv.com^
@@ -625,7 +626,6 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||nmgassets.com^
 ||bids.ws^
 ||pv-track.venatus.com^
-||cdn.diginetica.net^
 ||adcanvas.com^$third-party
 ||ingest.statdive.com^$third-party
 ||clerk-telemetry.com^
@@ -117365,6 +117365,11 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||matomo.5element.by^
+||snap.licdn.com^
+||px.srvcs.tumblr.com^
+||ter-jrnl-na.vidaahub.com^
+||tracking-vss.vidaahub.com^
 ||tivan.video.yahoo.com^
 ||realtime-signalr.roblox.com^
 ||analytics.funsites.app^
@@ -533649,6 +533654,10 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||cdn.diginetica.net/fingerprint/
+||incogni.com/fpomup/
+||wikily.gg/*/api/event
+||hisarhospital.com/fdyr/
 ||analytics.twitter.com/measurement/personalization_id_sync
 ||kurocore.com/analytics.js
 ||tenbizt.com/w3v?
@@ -547480,9 +547489,12 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||attractionbanana.com^
 ||attractivecap.com^
 ||audioarctic.com^
+||autoanew.com^
 ||autoappearancetraining.com^
+||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
 ||averageactivity.com^
@@ -547515,6 +547527,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||bandborder.com^
 ||bandboxprints.com^
 ||bannerave.com^
+||banyanweb.com^
 ||barbarousbase.com^
 ||barbershirts.com^
 ||barcodetool.com^
@@ -547606,6 +547619,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||blitzcampaigns.com^
 ||blockdial.com^
 ||bloomsend.com^
+||bloomsfair.com^
 ||bluebellbooks.com^
 ||bluebirdteam.com^
 ||bluecollarmuse.com^
@@ -547857,6 +547871,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||comfortablecheese.com^
 ||commitlogs.com^
 ||commswap.com^
+||commzen.com^
 ||comparereaction.com^
 ||compilework.com^
 ||condemnedcomb.com^
@@ -548101,6 +548116,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||echoturkey.com^
 ||economysoil.com^
 ||edshowpigs.com^
+||educationbyte.com^
 ||educationcar.com^
 ||effervescentcoral.com^
 ||effervescentvista.com^
@@ -548259,6 +548275,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||fivesidedsquare.com^
 ||fixedfold.com^
 ||fjordsand.com^
+||flagsflyforever.com^
 ||flakyfeast.com^
 ||flameuncle.com^
 ||flashtexting.com^
@@ -550273,7 +550290,7 @@ usaa.com#%#//scriptlet('ubo-set-cookie', 'GPC', '1', '', 'reload', '1')
 bolighub.dk#%#//scriptlet('ubo-acs', 'document.getElementsByTagName', 'gtm.js')
 ! chartbeat.js redirect
 ! Admiral
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com#%#//scriptlet('ubo-abort-current-inline-script', 'setTimeout', 'succeedscene.com')
 tweaktown.com#%#//scriptlet('ubo-acis', 'decodeURI', 'QS02')
 danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com#%#//scriptlet('ubo-acs', 'decodeURI', '/Array\.isArray.+?\.unshift|\|pubads|blocker/')
 iphoneincanada.ca#%#//scriptlet('ubo-acs', 'document.createElement', '__apNoHold')
@@ -550374,7 +550391,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1797894555-3600.patch
+! Diff-Path: ../patches/3/3-s-1797977385-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -550800,6 +550817,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 !
 ! The list of bug-tracker services(Sentry, etc.)
 ! Add as commented rules. Will be used in additional list and/or strict DNS
+! ||watson.telemetry.microsoft.com^
 ! ||events.app-performance.music.amazon.dev^
 ! ||cdn.pubnub.com^
 ! ||data.debugbear.com^
@@ -554779,7 +554797,7 @@ usaa.com##+js(set-cookie, GPC, 1, , reload, 1)
 bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ! chartbeat.js redirect
 ! Admiral
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
@@ -587537,7 +587555,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 577176
-! Duplicates removed: 658469
-! Covered by parent domain: 179509
+! Total unique rules: 577192
+! Duplicates removed: 658485
+! Covered by parent domain: 179511
 ! Kept by an earlier category: 1474
