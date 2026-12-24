@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 23 Dec 2026 01:05:51 UTC
+! Last modified: 24 Dec 2026 01:06:02 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1797952264-3600.patch
+! Diff-Path: ../patches/4/4-s-1798052901-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +955,15 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+valyuta.az##main div.border-t:has(> h3 + div > a[href^="https://www.facebook.com/sharer/sharer.php"])
+bloomberg.com##div[data-component="social-share"]
+lvz.de##.trm-socialicons
+lalibre.be##.ap-StoryElement button.ap-Button:has(> svg.fa-share-nodes)
+x5.tech##div[class^="ShareBlock_"]
+alodokter.com##share-button-mobile
+ecopowder.com##.c_share_column
+ecoloca.ogaki-tv.co.jp##div.blc:has(> ul.share--list)
+town.miyagi-osato.lg.jp###kanren_share
 interplay.pl##button[data-share-button="twitter"]
 interplay.pl##button[data-share-button="linkedin"]
 interplay.pl##button[data-share-button="facebook"]
@@ -3298,7 +3307,7 @@ xronos.gr##.addtoany-node
 elsiglodedurango.com.mx##aside > .comparte
 canal26.com##.flex-shrink-0:has(path[d*=".603 1.628l-6.718 3.12a2.499"])
 emo.or.jp,liverpoolfc.com,buywholefoodsonline.co.uk,sovsport.ru,drive.com.au,portafolio.co##div[class^="share-"]
-iranintl.com,leedsunited.com,brentfordfc.com##div[class*="_share"]
+ecopowder.com,iranintl.com,leedsunited.com,brentfordfc.com##div[class*="_share"]
 camhub.cc##.col > div.btn-holder:has(> a.btn > i > svg.icon-share)
 androidauthority.com##main button[type="button"]:has(+ div[class] > .viafoura > div[data-widget="sharebar"])
 haaretz.com##section[data-test="articleLayoutRow"] button > svg[data-test^="IconShare"]
@@ -16928,7 +16937,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1797971845-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1798058201-14400.patch
 marketscreener.com,zonebourse.com##.c-block.btn--action--outter:contains(Share)
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
@@ -16980,7 +16989,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1797952297-3600.patch
+! Diff-Path: ../patches/4/4-s-1798052927-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -19155,7 +19164,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1797952297-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1798052927-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21283,7 +21292,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18912
-! Duplicates removed: 45349
+! Total unique rules: 18921
+! Duplicates removed: 45338
 ! Covered by parent domain: 7
-! Kept by an earlier category: 25764
+! Kept by an earlier category: 25763

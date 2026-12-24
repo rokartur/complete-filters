@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 23 Dec 2026 01:05:43 UTC
+! Last modified: 24 Dec 2026 01:05:55 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1797977364-3600.patch
+! Diff-Path: ../patches/3/3-s-1798067439-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -2102,6 +2102,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||fbthirdpartypixel.com^$third-party
 ||tracking.parte.com^$third-party
 ||permutive.app^$third-party
+||prmutv.co^$third-party
 ||f.sen.seg.br^$third-party
 ||analytics.kkb.com.tr^$third-party
 ||scupio.net^$third-party
@@ -117365,6 +117366,8 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||px.washingtonpost.com^
+||rt.hwupgrade.it^
 ||matomo.5element.by^
 ||snap.licdn.com^
 ||px.srvcs.tumblr.com^
@@ -533647,6 +533650,13 @@ mexc.com#%#//scriptlet('set-local-storage-item', '_yjsu_yjad', '$remove$')
 ||google-analytics.com^$object,redirect=noopjs
 ||googletagmanager.com/gtag/$third-party,object,redirect=noopjs
 !
+! Preventing port scanning
+! TODO: remove aglint directives when https://github.com/AdguardTeam/VscodeAdblockSyntax/issues/160 will be resolved
+! aglint-disable no-invalid-modifiers
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
+$domain=gettr.com|raycast.com,permissions=local-network=()
+! aglint-enable no-invalid-modifiers
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234682#issuecomment-4887914109
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.device_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
 naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '3840x2160', '$.evts[*].nlog_id', 'args', '', 'jsonpath')
@@ -533654,7 +533664,11 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||incogni.com/fpomup/
 ||wikily.gg/*/api/event
 ||hisarhospital.com/fdyr/
@@ -539641,6 +539655,8 @@ dreamprogs.net##td[width="88"][height="31"]
 ||google.com/log?$redirect=nooptext
 ||yandex.ru/clck/click|
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250393 - HTTP 500 code by AdGuard CoreLib causes redirection issues
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246720
 ||zeelool.com/*-metrics/
 zeelool.com#%#//scriptlet('prevent-xhr', 'metrics/collect')
@@ -540773,6 +540789,9 @@ $cookie=bf_visit
 ! Bad:  ||monerominer.rocks^$third-party (should be in adservers.txt)
 !
 !
+! nettavisen.no
+||nettavisen.no^$cookie=amedia:fpbid
+||nettavisen.no^$cookie=amedia:visitid
 ! yoursurprise.de
 ||yoursurprise.de^$cookie=ysp_uuid
 ! stuff.co.nz
@@ -547494,6 +547513,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoooze.com^
 ||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
@@ -547849,6 +547869,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||codingunlocked.com^
 ||coffeefire.net^
 ||coffeesidehustle.com^
+||cohesivemind.com^
 ||coldbalance.com^
 ||coldcallpro.com^
 ||coldcrucible.com^
@@ -548063,6 +548084,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||dodgebugs.com^
 ||doeeyeddear.com^
 ||dogcollarfavourbluff.com^
+||doghunter.net^
 ||dollarbouquet.com^
 ||dollardelta.com^
 ||dollarpuzzle.com^
@@ -548180,6 +548202,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||executeknowledge.com^
 ||exhibitsneeze.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitblocked.com^
 ||expertfang.com^
 ||exportdialog.com^
@@ -548188,6 +548211,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||extraliner.com^
 ||extralocker.com^
 ||extramonies.com^
+||extrataco.com^
 ||exuberantedge.com^
 ||fabcharting.com^
 ||fabledglory.com^
@@ -548241,6 +548265,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||feralfop.com^
 ||fewjuice.com^
 ||fewkittens.com^
+||fictioncoop.com^
 ||fieldconfig.com^
 ||figsprotein.com^
 ||figurehunter.net^
@@ -548304,6 +548329,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||flutteringfireman.com^
 ||fluxdecor.com^
 ||flyflightstar.com^
+||flyrighttees.com^
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
@@ -548324,6 +548350,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||forgetfulflowers.com^
 ||forgetfulsnail.com^
 ||fortbeach.com^
+||forthsocial.com^
 ||fortunatemark.com^
 ||fortyninemaps.com^
 ||forwardslashetc.com^
@@ -548345,6 +548372,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||friedone.com^
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -548374,6 +548402,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||gamerone.net^
 ||gammamaximum.com^
 ||gardenovens.com^
+||garterbox.com^
 ||gaslessgrapes.com^
 ||gaudyairplane.com^
 ||gearbubbles.com^
@@ -548408,6 +548437,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||glisteningguide.com^
 ||glisteningsign.com^
 ||glitteringbrook.com^
+||globalgloss.com^
 ||globalorders.net^
 ||globeaqua.com^
 ||gloomyseason.com^
@@ -549927,6 +549957,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||themangotea.com^
 ||themegoats.com^
 ||themepicker.com^
+||themerun.com^
 ||thepetcube.com^
 ||thepowerstones.com^
 ||therapeuticcars.com^
@@ -550220,6 +550251,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||wordchip.com^
 ||wordsthatfit.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workoperation.com^
 ||workplacelight.com^
 ||workwithdrones.com^
@@ -550391,7 +550423,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1797977385-3600.patch
+! Diff-Path: ../patches/3/3-s-1798067476-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -551340,6 +551372,11 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 !
+! Preventing port scanning
+! TODO: remove aglint directives when https://github.com/AdguardTeam/VscodeAdblockSyntax/issues/160 will be resolved
+! aglint-disable no-invalid-modifiers
+! aglint-enable no-invalid-modifiers
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/234682#issuecomment-4887914109
 !
 ! NOTE: Specific rules
@@ -551635,6 +551672,8 @@ novate.ru###right > h2:contains(Рекомендуем)
 specialcom.net###sidebar > div.widget:has(span#openstat1)
 prjaga.ru###right > div#right_nav > h3:contains(Онлайн статистика)
 ||google.com/log?$redirect=noop.txt,image,media,subdocument,stylesheet,script,xhr,other
+!
+! https://github.com/AdguardTeam/AdguardFilters/issues/250393 - HTTP 500 code by AdGuard CoreLib causes redirection issues
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246720
 zeelool.com##+js(no-xhr-if, metrics/collect)
@@ -552235,6 +552274,7 @@ dzen.ru##+js(json-prune, ssrData.exportResponse.feedData.adPixelsData)
 ! Bad:  ||monerominer.rocks^$third-party (should be in adservers.txt)
 !
 !
+! nettavisen.no
 ! yoursurprise.de
 ! stuff.co.nz
 ! theedgesingapore.com
@@ -587555,7 +587595,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 577192
-! Duplicates removed: 658485
+! Total unique rules: 577216
+! Duplicates removed: 658507
 ! Covered by parent domain: 179511
 ! Kept by an earlier category: 1474
