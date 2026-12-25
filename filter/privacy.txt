@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 24 Dec 2026 01:05:55 UTC
+! Last modified: 25 Dec 2026 01:05:53 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1798067439-3600.patch
+! Diff-Path: ../patches/3/3-s-1798139411-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -117366,6 +117366,8 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||pa.cdn.uis.awsstatic.com^
+||monitoring.senpai.house^
 ||px.washingtonpost.com^
 ||rt.hwupgrade.it^
 ||matomo.5element.by^
@@ -124302,8 +124304,11 @@ prd.api.bleacherreport.com^
 ||stat.pravdafrance.com^
 ||gtm.temu.com^
 .prod.pr.analytics.console.aws.a2z.com
-||log.shortbread.analytics.console.aws.a2z.com^
+||log.shortbread.console.api.aws^
 ||log.shortbread.aws.dev^
+||shortbread.analytics.console.aws.a2z.com^
+||tools.shortbread.panorama.console.api.aws^
+||d2c.aws.amazon.com^
 ||minerva.devices.a2z.com^
 ||s.pie.org^
 ||t.pie.org^
@@ -533664,6 +533669,16 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||api.atomicmail.io/v*/users/analytics/
+||api.atomicmail.io/v*/nudges/visit
+||console.aws.amazon.com/panoramaroute|
+||panorama.console.api.aws/panoramaroute|
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
+||assets.voyado.com/jsfiles/analytics_*.min.js
+||blog.hatena.ne.jp/api/log?
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
 ||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
@@ -543080,6 +543095,8 @@ d4?appid*type*
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250502
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 ! https://x.com/etsujiro/status/2133302847160897602
 @@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
@@ -548277,6 +548294,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||finalleague.com^
 ||finaloptics.com^
 ||financefear.com^
+||financegrab.com^
 ||financepunch.com^
 ||findcalculator.com^
 ||findpenny.com^
@@ -548334,6 +548352,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||flysupercars.com^
 ||flyyoung.net^
 ||focalvocabulary.com^
+||focusedrider.com^
 ||focusfitwear.com^
 ||folderplan.com^
 ||followborder.com^
@@ -548373,6 +548392,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||friendlycrayon.com^
 ||friendlyfold.com^
 ||friendlylook.com^
+||friskyfever.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -548386,7 +548406,9 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||fumblingform.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
+||fundguidebook.com^
 ||funkpit.com^
+||funnyhobby.com^
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
@@ -548832,6 +548854,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||manateemotors.com^
 ||mangamad.com^
 ||manilazoo.com^
+||mansempire.com^
 ||manydiamonds.com^
 ||manyfishes.com^
 ||mapbasin.com^
@@ -548991,6 +549014,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||newscompiler.com^
 ||newsuccesssecret.com^
 ||newsvehicles.com^
+||nextfemale.com^
 ||nextsmarty.com^
 ||nexttopchef.com^
 ||nicefollows.com^
@@ -549212,6 +549236,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||popmixradio.com^
 ||popplantation.com^
 ||porksoda.com^
+||poshtubs.com^
 ||possibleboats.com^
 ||possiblepencil.com^
 ||potatoinvention.com^
@@ -549434,6 +549459,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||rollconnection.com^
 ||roosteasy.com^
 ||roseincome.com^
+||rotproof.com^
 ||rottenray.com^
 ||routebug.com^
 ||rovememoirs.com^
@@ -549584,6 +549610,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||shockinggrass.com^
 ||shockingship.com^
 ||shoeboxclubhouse.com^
+||showntour.com^
 ||showsteel.com^
 ||shredform.com^
 ||shredquiz.com^
@@ -549656,6 +549683,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||smoggysongs.com^
 ||smoggystation.com^
 ||smoketester.com^
+||snackmittens.com^
 ||snacksalive.com^
 ||snacktoken.com^
 ||snakenecklace.com^
@@ -549728,6 +549756,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||spicesonwheels.com^
 ||spicevikings.com^
 ||spicyframes.com^
+||spicyprints.com^
 ||spiffymachine.com^
 ||spirebaboon.com^
 ||spiredevelop.com^
@@ -550155,6 +550184,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||vocalsure.com^
 ||voicepins.com^
 ||voicewinds.com^
+||voidcolor.com^
 ||voidgoo.com^
 ||volatileprofit.com^
 ||volatilevessel.com^
@@ -550423,7 +550453,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1798067476-3600.patch
+! Diff-Path: ../patches/3/3-s-1798139445-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -552728,6 +552758,7 @@ mcp.directory##+js(remove-cookie, dotcom_user)
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250502
 ! https://x.com/etsujiro/status/2133302847160897602
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720
@@ -577338,6 +577369,7 @@ $removeparam=igshid,to=instagram.com|threads.com|threads.net
 ! Breaks codepage in Google Search https://yugioh-wiki.net/index.php
 ! ||google.*/search$removeparam=ie
 ! https://github.com/AdguardTeam/AdguardFilters/issues/240242
+! https://github.com/uBlockOrigin/uAssets/issues/35863
 ! ||google.*/search$removeparam=biw
 ! ||google.*/search$removeparam=bih
 ! ||google.*/search$removeparam=sa
@@ -587595,7 +587627,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 577216
-! Duplicates removed: 658507
+! Total unique rules: 577245
+! Duplicates removed: 658536
 ! Covered by parent domain: 179511
 ! Kept by an earlier category: 1474

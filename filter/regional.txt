@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Regional
 ! Description: Combined filter list for the regional category.
-! Last modified: 24 Dec 2026 01:06:01 UTC
+! Last modified: 25 Dec 2026 01:05:59 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 39 / 39
@@ -6765,6 +6765,7 @@ x.bidswitch.net
 ||materialplayground.com^
 ||matheranalytics.com^
 ||matomy.com^
+||matrimonyfeudboss.com^
 ||mattockpackall.com^
 ||mauve-pinkgetawhifftime.com^
 ||mawptuaz.com^
@@ -24022,6 +24023,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget=product-widget])
 /api/popup-block$xmlhttprequest,domain=investeramera.se
 /api/promo-block$xmlhttprequest,domain=investeramera.se
 /betting-link$subdocument,domain=aftonbladet.se
+/detroitchicago$domain=wernamaten.se
 /etc-group/index.html$subdocument,domain=etfmarknaden.se
 /event$ping,xmlhttprequest,domain=lokalti.se|skyscanner.se|feber.se|tjock.se
 /expressen/crypt/?lpkey
@@ -24038,6 +24040,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget=product-widget])
 /prisjakt-ad-carousel$subdocument
 /prylguiden-expressen
 /prylguiden-expressen$popup
+/script.js$domain=siljannews.se|feber.se|tjock.se|atl.nu|land.se|travronden.se
 /spelbolag-$xmlhttprequest,domain=travnet.se
 /sponsrade$xmlhttprequest,domain=hockeysverige.se
 /svenska-spel-coupon$subdocument,domain=aftonbladet.se
@@ -24326,6 +24329,7 @@ gifmagic.com,lalovings.com#@##adcontainer
 about.com#@##adcontainer1
 guloggratis.dk#@##adcontent
 jardinsdubreil.fr#@##adhesion
+focus-news.net#@##ads-container
 ads.nipr.ac.jp#@##ads-header
 miuithemers.com#@##ads-left
 finvtech.com,herstage.com,sportynew.com,travel13.com#@##ads-wrapper
@@ -24649,30 +24653,33 @@ browsershots.org#@#.advert_area
 !---------------------------Third-party advertisers---------------------------!
 ! *** easylist:easylist/easylist_adservers.txt ***
 ! Non-flagged (Generic blocks)
-||50c10e5236.com^
-||8voyzzf4x84znnwl4bxp3tiuuw6t.cfd^
-||adbomvzulxz.in^
-||alichelwaik.com^
-||anemicpitierabohm.cfd^
-||beayhhznsppzc.website^
-||betose.xyz^
-||bgvytjmmawtpq.website^
-||ctywhoxpaxhay.online^
-||g4m34qfnqz8qtqkyrmpcpokql.rest^
-||gavvbpldinaht.space^
-||ncpvujvccobra.online^
-||ofrkavgixkur.in^
-||oneismpastors.com^
-||ongoingpipals.com^
-||prwchbbjafhxm.site^
-||sparklevirilecephas.cfd^
-||ubpiaaqxhaoon.online^
-||uweeknhaygoem.space^
-||wcizvpsuxqznv.website^
-||xwampbtaopdhf.website^
-||ypzifmnnvtqxi.site^
-||zlxyxjhlwxcfw.website^
-||zykzopmllsteg.online^
+||6f88b0fec7.com^
+||bulkierbhowani.com^
+||cgoudusexyecn.online^
+||cvpfagxkjdiih.space^
+||diabiuzelhodf.space^
+||edsiobllukpcq.space^
+||fnnelfsimplvn.site^
+||fphsbzshhoyki.space^
+||fzoxavku.in^
+||hfuor3hxofjhjvukj.rest^
+||kategemmulestichic.cfd^
+||maharmagbote.com^
+||motilebitless.com^
+||mqvnmbgburfti.website^
+||mxttduofnnbtr.website^
+||nabpcwbnhpgcw.site^
+||pdgpnhkixqobm.online^
+||qsxzijeumalbe.site^
+||riceyemil.com^
+||rpf9koe6k15rru.cfd^
+||sanarfovtshi.in^
+||uigsdahtttukm.site^
+||waomcxsrfpheb.space^
+||ykrtfbybujtvw.space^
+||zamangdegagedess.cfd^
+||zryhyrfptqwzs.online^
+||zxytijhhdfzlr.space^
 ! Anti-drainer eth phishing
 ! $document blocks
 ||lockerdome.com^$third-party
@@ -24680,7 +24687,8 @@ browsershots.org#@#.advert_area
 ! Chinese google (https://github.com/easylist/easylist/issues/15643)
 ! PopCash CNAME adservers: don't report duplicates
 ! ad-shield https://github.com/uBlockOrigin/uAssets/issues/26681
-||bisonrainstorm.com^
+||caveheath.pro^
+||rosespark.info^
 ! ad-shield https://github.com/List-KR/List-KR/pull/892
 ! Samsung/LG/Philips smart-TV ad domains
 ! anime47.com / nettruyen.com
@@ -54569,7 +54577,7 @@ remedioscase.xyz#%#//scriptlet('prevent-fetch', 'adsbygoogle')
 pastes.app###support-notice-modal
 ! https://github.com/uBlockOrigin/uAssets/issues/34454
 3xyaoi.com#%#//scriptlet('abort-current-inline-script', 'Math.random', '/_adbTrigger|_lockScreen|bloqueador/')
-3xyaoi.com#%#//scriptlet('abort-current-inline-script', 'RegExp.prototype.test', '/detect/i')
+3xyaoi.com#%#//scriptlet('remove-node-text', 'script', 'offsetHeight===0')
 3xyaoi.com#@#.c-ads
 3xyaoi.com#@#.sponsored-ad
 3xyaoi.com#@#.ad_wrapper
@@ -54577,6 +54585,8 @@ pastes.app###support-notice-modal
 3xyaoi.com#@#.body-top-ads
 3xyaoi.com#@#.adsbygoogle[data-ad-slot]
 !#if (adguard_ext_safari || adguard_app_ios || adguard_ext_android_cb)
+3xyaoi.com#@##ad-banner-placement
+3xyaoi.com#@#.ad-unit:not(.textads)
 @@.js^$xmlhttprequest,domain=3xyaoi.com
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=3xyaoi.com
 3xyaoi.com#@#ins.adsbygoogle[data-ad-slot]
@@ -56474,7 +56484,8 @@ fotise.com,qwanturankpro.net,neworldtravel.com,financialtrust.info#%#(()=>{const
 ! https://github.com/AdguardTeam/AdguardFilters/issues/159538
 ! https://github.com/AdguardTeam/AdguardFilters/issues/159034
 ! Links to tulink.org can be found on pelisenhd.org
-tulink.org,acortados.com#%#!function(){const e=e=>{const o=new XMLHttpRequest;o.open("POST","/check.php",!0),o.setRequestHeader("Content-type","application/x-www-form-urlencoded"),o.send("a");const t=atob(window.ext_site).replace(/[a-z]/gi,(e=>String.fromCharCode(e.charCodeAt(0)+(e.toLowerCase()<="m"?13:-13))));let n=e.replaceAll('\\"','"');n=n.replace("'+ api_key+ '",window.api_key),n=n.replace("'+ link_out+ \"",window.link_out),n=n.replace(/action="'\+ .*?\+ '"/,`action="${t}"`);var a;const i=(a=n,(new DOMParser).parseFromString(a,"text/html")).querySelector("form"),r=new FormData(i),c=new XMLHttpRequest;c.open("POST",t,!0),c.send(r),window.tab2=window,postMessage("_clicked_b",location.origin)},o={apply:(o,t,n)=>{if(n[1]&&n[1].includes("api_key")){const o=window.link_out,t=window.api_key,a=n[1].match(/window\.open\(.*?\(atob\(main_site\)\).*?("\/.*\.php\?.*=").*?("&.*?=").*?(api_key),"view"/),i=a[1].replaceAll('"',""),r=a[2].replaceAll('"',""),c=n[1].match(/<form target=[\s\S]*?<\/form>/)[0];if(n[1]=n[1].replace("window.location.href","var nulled"),n[1]=n[1].replace("window.open(f","location.assign(f"),n[1]=n[1].replace(/(parseInt\(c\.split\("-"\)\[0\]\)<= 0).*?(\)\{)/,"$1$2"),o&&t&&i&&r&&c)try{"loading"===document.readyState?window.addEventListener("load",(()=>{e(c)}),{once:!0}):e(c)}catch(e){console.debug(e)}}return Reflect.apply(o,t,n)}};window.Function.prototype.constructor=new Proxy(window.Function.prototype.constructor,o)}();
+! Probably obsolete. For historical reference only
+! tulink.org,acortados.com#%#!function(){const e=e=>{const o=new XMLHttpRequest;o.open("POST","/check.php",!0),o.setRequestHeader("Content-type","application/x-www-form-urlencoded"),o.send("a");const t=atob(window.ext_site).replace(/[a-z]/gi,(e=>String.fromCharCode(e.charCodeAt(0)+(e.toLowerCase()<="m"?13:-13))));let n=e.replaceAll('\\"','"');n=n.replace("'+ api_key+ '",window.api_key),n=n.replace("'+ link_out+ \\"",window.link_out),n=n.replace(/action="'\\+ .\*?\\+ '"/,`action="${t}"`);var a;const i=(a=n,(new DOMParser).parseFromString(a,"text/html")).querySelector("form");window.tab2=window,postMessage("_clicked_b",location.origin)},o={apply:(o,t,n)=>{if(n[1]&&n[1].includes("api_key")){const o=window.link_out,t=window.api_key,a=n[1].match(/window\\.open\\(.\*?\\(atob\\(main_site\\)\\).\*?("\\/.\*\\.php\\?.\*=").\*?("&.\*?=").\*?(api_key),"view"/),i=a[1].replaceAll('"',""),r=a[2].replaceAll('"',""),c=n[1].match(/\<form target=[\s\S]\*?<\\/form>/)[0];if(n[1]=n[1].replace("window.location.href","var nulled"),n[1]=n[1].replace("window.open(f","location.assign(f"),n[1]=n[1].replace(/(parseInt\\(c\\.split\\("-"\\)\\[0\\]\\)<= 0).\*?(\\)\\{)/,"$1$2"),o&&t&&i&&r&&c)try{"loading"===document.readyState?window.addEventListener("load",(()=>{e(c)}),{once:!0}):e(c)}catch(e){console.debug(e)}}return Reflect.apply(o,t,n)}};window.Function.prototype.constructor=new Proxy(window.Function.prototype.constructor,o)}();
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/174863
 ! gatonplayseries.com
@@ -60703,11 +60714,11 @@ kanunyolu.com.tr#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', '
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246266
 [$domain=/turkifsa\d+\.best$/]#%#//scriptlet('prevent-fetch', '/pecannerous\.com|octo25\.me|brigsgunster\.com/')
 !+ PLATFORM(ext_ublock)
-turkifsa37.best#%#//scriptlet('prevent-fetch', '/pecannerous\.com|octo25\.me|brigsgunster\.com/')
+turkifsa38.best#%#//scriptlet('prevent-fetch', '/pecannerous\.com|octo25\.me|brigsgunster\.com/')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
-@@||octo25.me^$domain=turkifsa37.best
-@@||brigsgunster.com^$domain=turkifsa37.best
-@@||pecannerous.com^$domain=turkifsa37.best
+@@||octo25.me^$domain=turkifsa38.best
+@@||brigsgunster.com^$domain=turkifsa38.best
+@@||pecannerous.com^$domain=turkifsa38.best
 !#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/241340
 ictihatlar.com.tr#@#.ad-unit:not(.textads)
@@ -67017,8 +67028,8 @@ fixbettv84.com##.rnd-qwert
 [$domain=/mahsunsports\d+\.xyz$/]###openWheelBtn
 [$domain=/mahsunsports\d+\.xyz$/]###splash-banner
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports66.xyz###openWheelBtn
-mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports66.xyz###splash-banner
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports67.xyz###openWheelBtn
+mahsunsports51.xyz,mahsunsports52.xyz,mahsunsports64.xyz,mahsunsports65.xyz,mahsunsports67.xyz###splash-banner
 !#endif
 mahsunsports.xyz###splash-banner
 mahsunsports.xyz###openWheelBtn
@@ -67211,12 +67222,12 @@ turkzzersifsa3.blog,turkzzersifsa4.blog,turkzzersifsa5.blog,turkzzersifsa6.blog,
 [$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]###block-2
 [$domain=/^turkifsalife(nt)?\d+\.(blog\|lat\|site)$/]#%#//scriptlet('prevent-addEventListener', 'click', 'tik_sayac')
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-turkifsalifent11.site#%#//scriptlet('remove-node-text', 'script', 'reklamAcildi')
-turkifsalifent11.site#%#//scriptlet('prevent-window-open')
-turkifsalifent11.site#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'app_advert')
-turkifsalifent11.site#%#//scriptlet('prevent-addEventListener', 'click', 'popUnder')
-turkifsalifent11.site###block-2
-turkifsalifent11.site#%#//scriptlet('prevent-addEventListener', 'click', 'tik_sayac')
+turkifsalifent12.site#%#//scriptlet('remove-node-text', 'script', 'reklamAcildi')
+turkifsalifent12.site#%#//scriptlet('prevent-window-open')
+turkifsalifent12.site#%#//scriptlet('prevent-addEventListener', 'DOMContentLoaded', 'app_advert')
+turkifsalifent12.site#%#//scriptlet('prevent-addEventListener', 'click', 'popUnder')
+turkifsalifent12.site###block-2
+turkifsalifent12.site#%#//scriptlet('prevent-addEventListener', 'click', 'tik_sayac')
 !#endif
 !
 ! Frequently changed domains: sotweturkifsa*.blog
@@ -67353,8 +67364,8 @@ turkkizlar31.com,turkkizlar32.com,turkkizlar33.com,turkkizlar34.com,turkkizlar35
 [$domain=/dahahizli\d+\.(com\|live)$/]###ads-inside-main
 [$domain=/dahahizli\d+\.(com\|live)$/]###video-player-ads
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-dahahizli183.live###ads-inside-main
-dahahizli183.live###video-player-ads
+dahahizli185.live###ads-inside-main
+dahahizli185.live###video-player-ads
 !#endif
 !
 ! Frequently changed domains: hepbetspor*.cfd
@@ -67421,16 +67432,16 @@ turkifsaclub237.sbs,turkifsaclub238.sbs,turkifsaclub239.sbs,turkifsaclub240.sbs,
 [$domain=/yavasgir\d+\.(com\|live)/]###ads-inside-main
 [$domain=/yavasgir\d+\.(com\|live)/]#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir179.live,yavasgir180.live,yavasgir186.live,yavasgir187.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live,yavasgir194.live,yavasgir195.live###ads-inside-main
-yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir179.live,yavasgir180.live,yavasgir186.live,yavasgir187.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live,yavasgir194.live,yavasgir195.live#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
+yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir179.live,yavasgir180.live,yavasgir186.live,yavasgir187.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live,yavasgir194.live,yavasgir195.live,yavasgir178.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir188.live,yavasgir189.live,yavasgir190.live,yavasgir191.live,yavasgir192.live,yavasgir193.live,yavasgir196.live###ads-inside-main
+yavasgir137.live,yavasgir138.live,yavasgir142.live,yavasgir145.live,yavasgir146.live,yavasgir157.live,yavasgir143.live,yavasgir147.live,yavasgir148.live,yavasgir154.live,yavasgir164.live,yavasgir144.live,yavasgir149.live,yavasgir150.live,yavasgir151.live,yavasgir152.live,yavasgir153.live,yavasgir156.live,yavasgir158.live,yavasgir159.live,yavasgir161.live,yavasgir162.live,yavasgir163.live,yavasgir165.live,yavasgir166.live,yavasgir167.live,yavasgir168.live,yavasgir169.live,yavasgir170.live,yavasgir171.live,yavasgir172.live,yavasgir173.live,yavasgir175.live,yavasgir176.live,yavasgir177.live,yavasgir179.live,yavasgir180.live,yavasgir186.live,yavasgir187.live,yavasgir139.live,yavasgir140.live,yavasgir141.live,yavasgir155.live,yavasgir160.live,yavasgir174.live,yavasgir194.live,yavasgir195.live,yavasgir178.live,yavasgir181.live,yavasgir182.live,yavasgir183.live,yavasgir184.live,yavasgir185.live,yavasgir188.live,yavasgir189.live,yavasgir190.live,yavasgir191.live,yavasgir192.live,yavasgir193.live,yavasgir196.live#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
 !#endif
 !
 ! Frequently changed domains: cimcime*.*
 [$domain=/cimcime\d+\.\w+$/]###ads-inside-main
 [$domain=/cimcime\d+\.\w+$/]#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-cimcime197.live###ads-inside-main
-cimcime197.live#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
+cimcime198.live###ads-inside-main
+cimcime198.live#%#//scriptlet("prevent-addEventListener", "DOMContentLoaded", "openPopup")
 !#endif
 !
 ! Frequently changed domains: askimyavas*.com
@@ -67438,7 +67449,7 @@ primeembedpanel.com#%#//scriptlet('prevent-window-open')
 ||primeembedpanel.com/ads/
 [$domain=/askimyavas\d+\.(com\|live)/]###ads-inside-main
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-askimyavas170.live###ads-inside-main
+askimyavas226.live###ads-inside-main
 !#endif
 !
 ! Frequently changed domains: gobtv*.com
@@ -67856,11 +67867,11 @@ justintvizle550.top,justintvizle551.top,justintvizle552.top,justintvizle553.top,
 selcuksports2.com,selcuksports3.com,selcuksports4.com,selcuksports5.com,selcuksports6.com,selcuksports7.com,selcuksports8.com,selcuksports9.com,selcuksports10.com,selcuksports11.com,selcuksports12.com,selcuksports13.com,selcuksports14.com,selcuksports15.com,selcuksports16.com,selcuksports17.com,selcuksports18.com,selcuksports19.com,selcuksports20.com,selcuksports21.com##img[id^="top-ads-"]
 !#endif
 ! CASE 3 - probably fake
-||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk41.com
-||blogger.googleusercontent.com/img/$domain=taraftarium24bjk41.com
-taraftarium24bjk41.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
-taraftarium24bjk41.com,taraftarium24tvizle.com###ad-pageskin
-taraftarium24bjk41.com,taraftarium24tvizle.com##.playerStrip
+||video.bsky.app/watch/*/playlist.m3u8$domain=taraftarium24bjk43.com
+||blogger.googleusercontent.com/img/$domain=taraftarium24bjk43.com
+taraftarium24bjk43.com,taraftarium24tvizle.com#%#//scriptlet('trusted-replace-node-text', 'script', 'prerollEnabled', '/prerollEnabled\s*:\s*true/g', 'prerollEnabled: false')
+taraftarium24bjk43.com,taraftarium24tvizle.com###ad-pageskin
+taraftarium24bjk43.com,taraftarium24tvizle.com##.playerStrip
 taraftarium24tvizle.com##.listAd
 24taraftarium12.xyz##.betcio-banner
 24taraftarium12.xyz##.modal-overlay
@@ -68014,11 +68025,11 @@ cinque.668a396e58bcbc27.click#%#//scriptlet('set-constant', 'config.advertisemen
 [$domain=/selcuksportshd[a-z0-9-]+\.click/]##.socials a:is(.meritroyal, .iptv, .streamradar)
 !#endif
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-www.selcuksportshda84a2b6cef.xyz##.banner
-www.selcuksportshda84a2b6cef.xyz##.banners
-www.selcuksportshda84a2b6cef.xyz##.container > aside.sidebar:has(> .banner)
-www.selcuksportshda84a2b6cef.xyz##.footer
-www.selcuksportshda84a2b6cef.xyz##.socials a:is(.meritroyal, .iptv, .streamradar)
+www.selcuksportshda741851b60.xyz##.banner
+www.selcuksportshda741851b60.xyz##.banners
+www.selcuksportshda741851b60.xyz##.container > aside.sidebar:has(> .banner)
+www.selcuksportshda741851b60.xyz##.footer
+www.selcuksportshda741851b60.xyz##.socials a:is(.meritroyal, .iptv, .streamradar)
 !#endif
 ||blogger.googleusercontent.com/img/*/reklambanner.png
 ||blogger.googleusercontent.com/img/b/R29vZ2xl/*/s16000/crtswp-s-min.png
@@ -68359,10 +68370,10 @@ trgoals183.top##.dbad
 [$domain=/inattvizle\d+\.top/]##.dbad
 [$domain=/inattvizle\d+\.top/]##.under-vid-banner
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-www.inattvizle497.top,inattvizle498.top,inattvizle499.top,inattvizle500.top#%#//scriptlet('set-constant', 'puShown', 'true')
-www.inattvizle497.top,inattvizle498.top,inattvizle499.top,inattvizle500.top#%#//scriptlet('prevent-window-open')
-www.inattvizle497.top,inattvizle498.top,inattvizle499.top,inattvizle500.top##.dbad
-www.inattvizle497.top,inattvizle498.top,inattvizle499.top,inattvizle500.top##.under-vid-banner
+www.inattvizle502.top#%#//scriptlet('set-constant', 'puShown', 'true')
+www.inattvizle502.top#%#//scriptlet('prevent-window-open')
+www.inattvizle502.top##.dbad
+www.inattvizle502.top##.under-vid-banner
 !#endif
 !#if (adguard_app_windows || adguard_app_mac || adguard_app_android || adguard_app_cli)
 [$domain=/inattvizle\d+\.top/]#%#//scriptlet('adjust-setInterval', 'reklam_', '*', '0.001')
@@ -68372,8 +68383,8 @@ www.inattvizle497.top,inattvizle498.top,inattvizle499.top,inattvizle500.top##.un
 [$domain=/papazsports\d+\.pro/]##.dbad
 [$domain=/papazsports\d+\.pro/]##.under-vid-banner
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-www.papazsports1027.pro,www.papazsports1028.pro,www.papazsports1029.pro,www.papazsports1030.pro##.dbad
-www.papazsports1027.pro,www.papazsports1028.pro,www.papazsports1029.pro,www.papazsports1030.pro##.under-vid-banner
+papazsports1039.pro##.dbad
+papazsports1039.pro##.under-vid-banner
 !#endif
 [$domain=/papazsports\d+\.pro/]#%#//scriptlet('set-constant', 'puShown', 'true')
 [$domain=/papazsports\d+\.pro/]##.header-banner
@@ -68382,9 +68393,9 @@ www.papazsports1027.pro,www.papazsports1028.pro,www.papazsports1029.pro,www.papa
 !#endif
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
 ! papazsports*.pro
-www.papazsports1027.pro,www.papazsports1028.pro,www.papazsports1029.pro,www.papazsports1030.pro#%#//scriptlet('adjust-setInterval', 'reklam_', '*', '0.001')
-www.papazsports1027.pro,www.papazsports1028.pro,www.papazsports1029.pro,www.papazsports1030.pro#%#//scriptlet('set-constant', 'puShown', 'true')
-www.papazsports1027.pro,www.papazsports1028.pro,www.papazsports1029.pro,www.papazsports1030.pro##.header-banner
+papazsports1039.pro#%#//scriptlet('adjust-setInterval', 'reklam_', '*', '0.001')
+papazsports1039.pro#%#//scriptlet('set-constant', 'puShown', 'true')
+papazsports1039.pro##.header-banner
 !#endif
 !
 ! START: Yandex
@@ -74423,6 +74434,14 @@ hitorikoubou.com,erotaredogaonly.xyz,hirotron.com,jyankuotakarakanteidan.blogspo
 @@||adm.shinobi.jp/abd.js$domain=momoiroadult.com|travel-bookmark.net|presscarry.com|monte-carlo-lab.pages.dev|masa-web.jp|marvelousact.hatenablog.jp|lyrics-jpop.net|jyankuotakarakanteidan.blogspot.com|hirotron.com|erotaredogaonly.xyz|hitorikoubou.com
 !#endif
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250515
+!+ NOT_PLATFORM(ext_chromium_mv3, ext_ff)
+plicy.net#%#(function(){var a=Node.prototype.appendChild;Node.prototype.appendChild=function(b){try{if(b&&b.nodeType===1&&b.getAttribute('aria-hidden')==='true'&&b.style&&b.style.position==='absolute'&&b.style.left==='-9999px')return b}catch(e){}return a.apply(this,arguments)};var c=Document.prototype.querySelectorAll;Document.prototype.querySelectorAll=function(d){try{if(typeof d==='string'&&d.indexOf('adsbygoogle')>-1&&d.indexOf('data-ad-status')>-1)return this.createDocumentFragment().querySelectorAll('*')}catch(e){}return c.apply(this,arguments)}})()
+!+ PLATFORM(ext_chromium_mv3, ext_ff)
+plicy.net#%#//scriptlet("trusted-create-element", "head", "script", "", "(function(){var a=Node.prototype.appendChild;Node.prototype.appendChild=function(b){try{if(b&&b.nodeType===1&&b.getAttribute('aria-hidden')==='true'&&b.style&&b.style.position==='absolute'&&b.style.left==='-9999px')return b}catch(e){}return a.apply(this,arguments)};var c=Document.prototype.querySelectorAll;Document.prototype.querySelectorAll=function(d){try{if(typeof d==='string'&&d.indexOf('adsbygoogle')>-1&&d.indexOf('data-ad-status')>-1)return this.createDocumentFragment().querySelectorAll('*')}catch(e){}return c.apply(this,arguments)}})()")
+!#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb)
+@@||plicy.net^$generichide
+!#endif
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250158
 knshow.com#%#//scriptlet('set-local-storage-item', 'abw', '0')
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
@@ -74445,8 +74464,6 @@ slorepo.com#%#//scriptlet('prevent-fetch', 'doubleclick.net')
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$domain=slorepo.com
 @@||googleads.g.doubleclick.net/pagead/id$xmlhttprequest,domain=slorepo.com
 !#endif
-! https://github.com/AdguardTeam/AdguardFilters/issues/244783
-||plicy.net/Js/pw-guard.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/242937
 onepiecelabs.tonuriaz.info#%#//scriptlet('prevent-setTimeout', '/resolve|native/', '300')
 !+ PLATFORM(ios, ext_safari, ext_android_cb)
@@ -76287,6 +76304,7 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+||digimart.net/app/public/js/widgets.js$domain=snrec.jp
 ||goldennews.blog.jp/js/article_top_
 goldennews.blog.jp##div[class$="sale-wrapper"]
 goldennews.blog.jp##div.article-main2 > div.reprint + div[style^="margin: "]:has(> div > div > div > a[href^="https://www.amazon.co.jp/dp/"])
@@ -76309,7 +76327,7 @@ goxfile.net##.ad-preview-overlay
 roboin.io##article > article > h1 ~ div[class^="_"]:has(> div > ins.adsbygoogle)
 kotaro269.com###pc-footer-ad
 eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.infoseek.co.jp##.ad-box
-/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=\d+$/$script,~third-party,domain=matomeantena.com|nullpoantenna.com
+/\.com\/[0-9a-z]+\/[A-Za-z]+\?z=[0-9]+$/$script,~third-party,match-case,domain=matomeantena.com|nullpoantenna.com
 matomeantena.com,nullpoantenna.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
 matomeantena.com,nullpoantenna.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
 ||kosei.hitorikoubou.com/assets/admax-result.js
@@ -85424,6 +85442,7 @@ dev-dev.net,hamusoku.com,poweruse.seesaa.net,2ch.logpo.jp,mt-soft.sakura.ne.jp,h
 bukknas.hatenablog.com,komykomy7.hatenablog.jp,cofure.hatenablog.com,fireyoshida.com,comic11.hatenablog.com,blog.munieru.jp,anou4649.hatenablog.com,nomolk.hatenablog.com,moognyk.jp,noaboutsnote.hatenablog.com##.hatena-asin-detail
 ogeji.hatenablog.com##.entry-content > .code ~ table[style*="width:300px"]
 wiki.seesaa.jp##.ad-boomapp
+||googletagmanager.com/gtm.js$domain=ejje.weblio.jp
 ||weblio.jp/e7/jsad/
 ejje.weblio.jp##.sideBlock:has(> div.adlantiss_frame)
 ejje.weblio.jp##.sideBlock:has(> div.indexSideAdTop)
@@ -88808,6 +88827,10 @@ $script,xmlhttprequest,third-party,domain=00ksw.com|01zww.com|0biquge.com|114zw.
 !
 ! NOTE: Specific rules
 !
+opendata.vip###mpFootAd
+opendata.vip##.mpAd
+opendata.vip##.mpSlot
+opendata.vip##.mpSlim
 ifeng.com##div[class^="index_box_r_"] > div.clearfix > div[class^="index_center_box_"]:has(> div[class^="index_title_box_"] > a[href^="https://shop41119535.m.youzan.com/"])
 x6g.com##ul[role="tabpanel"] > li:has(> a[rel~="sponsored"])
 setn.com#%#//scriptlet('remove-node-text', 'script', 'GoogleADExecute')
@@ -92763,6 +92786,7 @@ fqsousou.com,kengso.com#@#.user-share
 @@/share/js/*$domain=yunpanjingling.com
 @@/social-share.$domain=patentguru.com
 @@/wp-content/*/social_$domain=servercat.me
+@@||wegame.com.cn/helper/$generichide
 @@||126.net/163/frontend/share/js/
 @@||189.cn^*/shareBox.
 @@||aliyundrive.com^*/share_link/$xmlhttprequest
@@ -101941,7 +101965,7 @@ greendex.hu#@#.heateor_sss_sharing_container
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 88917
+! Total unique rules: 88935
 ! Duplicates removed: 16821
 ! Covered by parent domain: 11076
-! Kept by an earlier category: 126607
+! Kept by an earlier category: 126961
