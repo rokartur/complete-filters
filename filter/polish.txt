@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Polish
 ! Description: Combined filter list for the polish category.
-! Last modified: 25 Dec 2026 01:05:58 UTC
+! Last modified: 26 Dec 2026 01:05:48 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 20 / 20
@@ -50,7 +50,7 @@
 !   GitHub => https://github.com/FiltersHeroes/PolishAnnoyanceFilters/issues
 ! Creator: blocker999
 ! Maintainer: Filters Heroes
-! Aktualizacja: czw, 24 gru 2026, 21:07 UTC+01:00
+! Aktualizacja: pią, 25 gru 2026, 23:30 UTC+00:00
 !
 !
 ! Newslettery (nie popupy)
@@ -125,357 +125,7 @@ login.ingbank.pl#@##cookie-banner-region
 !
 !
 !@ >>>>>>>> https://raw.githubusercontent.com/PolishRoboDogHouse/polish-ads-filter/RTM/cookies_filters/adblock_cookies.txt
-!@ Title: 🇵🇱 Polskie Filtry RODO-Ciasteczkowe
-!@ Polish GDPR-Cookies Filters
-!@ Codename: 🍪
-!@ Description: Filtry ukrywające i blokujące komunikaty dot. ciasteczek i polityki prywatności/RODO.
-!@ Required: Do poprawnego działania wymagana jest lista EasyList Cookie List (EasyList - Cookie Notices) wraz z EasyList (Ads) lub AdGuard Base (w produktach AdGuard)!
-!@ Collaborators: MajkiIT, F4z, xxcriticxx, blocker999, hawkeye116477, krystian3w
-!@ Homepage: https://www.certyficate.it/
-!@ Version: 2026.11.15.0
-!@ Last modified: Sun, 15 Nov 2026, 18:53 UTC+00:00
-!@ Expires: 2 days
-!@ Support:
-!@   Email => errorsfilters@certyficate.it
-!@   GitHub => https://github.com/MajkiIT/polish-ads-filter/issues
-!@   Development => https://github.com/FiltersHeroes/PolishSocialCookiesFiltersDev
-!@ Redundant Checker => https://www.certyficate.it/redundant_checker/redundantRuleChecker.html
-!@ Opcjonalne rozszerzenie uzupełniające „Polska Ciasteczkowa Zgoda" => https://github.com/FiltersHeroes/PolishCookieConsent#jak-zainstalowa%C4%87
-!@ License: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0)
-!@ Copyright © 2026 Certyficate IT
-!@ Copyright © 2026 Filters Heroes
-!@ Najnowsza wersja zawsze na: https://www.certyficate.it/adblock/
-!@ v.2026.11.15.0 aktualizacja: nie, 15 lis 2026, 18:53 UTC+00:00
-!@
-!@
-!@ Specyficzne filtry ukrywające
-!bezglutenowamama.pl###cookieSettingsOpenBtn
-radio.bialystok.pl#@#div.row:nth-of-type(13) > div.columns.small-12.medium-6.large-4:nth-of-type(n+3):nth-of-type(-n+4), .footer2 .text-left.columns > .links2, div.row:nth-of-type(4) > div.columns.large-4:nth-of-type(5)
-!@
-!@
-!@ Specyficzne filtry blokujące
-!||llycw.com/public/global-cookie-management.js$script,domain=lilly.com
-!@
-!@
-!@
-!@ Ogólne filtry blokujące
-!@
-!@
-!@ Ogólne filtry ukrywające
-!@
-!@
-!@ Blokowanie elementów po zastosowaniu generichide
-!@
-!@
-!@ Bugi Prebake
-gg.pl#@#body > div:nth-of-type(2) > div
-!@
-!@
-!@ Bugi IDCAC
-#@##ba_eu_cookie_law
-@@/jquery.cookiebar$domain=pl
-@@/wp-content/plugins/cookie-law-info/*$domain=eu|pl
-@@/wp-content/plugins/cookie-law-info/admin/*
-@@/wp-content/plugins/cookie-law-info/images/*
-@@/wp-content/plugins/cookie-law-info/public/*$stylesheet
-@@||cdn.ampproject.org*consent$script,domain=lelum.pl
-@@||consent.cookiebot.com^$domain=forth.gr
-@@||footroll.pl/js/vendor/cookiebox.min.js
-@@||fundingchoicesmessages.google.com^$domain=spidersweb.pl|stooq.com|stooq.pl
-@@||kawalekkodu.pl/bl-plugins/cookie-consent/js/advert.js
-@@||s.tvp.pl/files/portale-v*/polityka-prywatnosci/js/tvp-embed-cmp.js
-@@||wisla-plock.pl/scripts/jquery.ihavecookies.js$script,domain=www.wisla-plock.pl
-agrohandel.com.pl,gtv.com.pl#@#.panel_cookie:not(body):not(html)
-aion.eu#@#.cookies-notification:not(body)
-al.to#@##app > div:first-child > div
-allecco.pl,f5.pl,swiatleku.pl,zikodermo.pl#@#.cookies-popup:not(body):not(html)
-allecco.pl,mcdonalds.pl,zikodermo.pl#@#.cookies-info:not(body):not(html)
-atelier801.com#@##cookie-bar ~ .modal-backdrop
-avg.com,beko.com,bethesda.net,coca-cola.pl,credit-suisse.com,domiporta.pl,edziecko.pl,eurogamer.pl,haps.pl,moto.pl,olx.pl,panasonic-batteries.com,panasonic.com,pizzahut.pl,plotek.pl,radiopogoda.pl,sport.pl,toteraz.pl,wyborcza.biz#@#.ot-sdk-show-settings
-bgk.pl#@#.cc-revoke:not(body):not(html)
-bsh-group.com#@##cookie-overlay ~ #cookie-layer
-carry.pl#@#.lgcookieslaw_overlay
-czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cliSettingsPopup
-czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-again
-czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-again ~ .cli-modal-backdrop
-czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-bar
-czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-bar ~ .cli-modal-backdrop
-drogeriapigment.pl#@##rodo-popup-overlay
-dziennikbaltycki.pl,dzienniklodzki.pl,dziennikpolski24.pl,dziennikwschodni.pl,dziennikzachodni.pl,e-ogrodek.pl,echodnia.eu,expressbydgoski.pl,expressilustrowany.pl,gazetakrakowska.pl,gazetalubuska.pl,gazetawroclawska.pl,gk24.pl,gloswielkopolski.pl,gol24.pl,gp24.pl,gra.pl,gratka.pl,gs24.pl,heyah.pl,i.pl,kurierlubelski.pl,motofakty.pl,naszahistoria.pl,naszemiasto.pl,nowiny24.pl,nowosci.com.pl,nto.pl,polskatimes.pl,pomorska.pl,poranny.pl,regiodom.pl,sportowy24.pl,strefaagro.pl,strefabiznesu.pl,strefaedukacji.pl,stronakobiet.pl,stronakuchni.pl,stronapodrozy.pl,stronazdrowia.pl,telemagazyn.pl,to.com.pl,wspolczesna.pl#@#body:not(.didomi-popup-open) #didomi-host
-ebilet.pl#@##cookies-info
-electronicbeats.pl#@##BorlabsCookieBox
-elementstore.pl#@##cookie-agree:not(button):not(.btn)
-empik.com#@#.react-box-container[data-box-key="CookiesConsentsBannerRodoBox"]
-epicdrama.pl#@#.cookie_accept:not(body):not(html):not(input):not(a):not([id*="main"])
-fxpro.pl#@#.popup-cookies:not(body):not(html)
-gemini.pl#@#.cookie-agreement:not(body):not(html)
-gemini.pl#@#.vue-portal-target ~ div:last-child, #modal-cookies
-goodram.com#@##cookie-container
-gtv.com.pl#@##panel_cookie_dol
-heyah.pl#@##didomi-notice
-homebook.pl#@#.hb-layout ~ div
-klarta.pl#@#.cookie-message:not(body):not(html):not(.modal-body)
-klarta.pl#@#.cookiebar-close:not(body):not(html)
-kosmetykinaturalne.com.pl#@#.cookie_modal:not(body):not(html)
-lomza.pl#@##komunikat-cookie
-m.facebook.com#@#div[data-testid="cookie-policy-manage-dialog"], body > div[id] ~ script ~ div
-maxelektro.pl#@##cookie-info
-maxizoo.pl#@##cookie-banner:not(a)
-maxizoo.pl,puratos.pl#@#.cookie-banner:not(body):not(html)
-mcdonalds.pl#@#.cookies-container:not(body):not(html)
-mcdonalds.pl#@#body > .cookies[style*="display"]
-mediaexpert.pl#@#.c-alert.is-cookies:not(body):not(html)
-meiko.pl#@#.cc-window[aria-describedby*="consent"]
-meiko.pl#@#.cc-window[aria-label*="consent"]
-metropoliaztm.pl#@##cookieModalCenter ~ .modal-backdrop
-mojeppk.pl#@#.footer-disclaimer:not(body):not(html):not(.container)
-naekranie.pl#@##polityka-cookies
-nask.pl#@##gdprNotice:not(.box)
-noweinwestycje.pl#@#.cookieBar:not(body):not(html)
-o2.pl#@##__next div[class*="PrivacyPolicy"]
-ogloszenia.jmlnet.pl#@#body > #privacy[style*="display"]
-orange.pl#@##__next > div > section[role="region"], .opl-cookie-control
-orange.pl#@##__next > div > section[role="region"],.opl-cookie-control
-pdf24.org#@##cookieBannerOverlay
-poradykomputerowe.pl,portaloswiatowy.pl#@#.container-cookie:not(body):not(html)
-poradykomputerowe.pl,portaloswiatowy.pl#@#.overlay-cookie:not(body):not(html)
-poradykomputerowe.pl,portaloswiatowy.pl#@#.popup-cookie:not(body):not(html)
-przystanki.bialystok.pl#@##cookie-info-box
-ranking.perspektywy.pl#@##cookieModal ~ .modal-backdrop
-rog-forum.asus.com#@##cookie-policy-info-bg
-rog-forum.asus.com#@##cookieTable, #cookie-policy-info
-selgros.pl#@##cookie_accept
-selgros.pl#@##klaro div[class*="cookie-notice"]
-selgros.pl#@#.cookie-notice:not(body):not(html):not(#wrapper):not(#footer)
-sp215.info#@#.cookie-alert:not(body):not(html)
-stilord.pl#@##cookie-overlay:not(.modal):not(.reveal)
-stilord.pl#@#.cookie-bar:not(body):not(html)
-stilord.pl#@#.cookie-info-box:not(body):not(html)
-stilord.pl#@#.widget-cookie-bar
-toteraz.pl#@##cookie-preferences
-venezia.pl#@#.m-cookie-info:not(body):not(html)
-visa.pl#@##CookieReportsBanner
-visa.pl#@##CookieReportsPanel
-!@
-!@
-!@ Bugi ELC
-!dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-cookiebanner-container
-!dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-manage-consent
-#@##acceptCookie
-#@##ck_dsclr_v2
-#@##cmplz-cookiebanner-container
-#@##cookieBackdrop
-#@##cookieBanner
-#@##gdpr_consent
-#@#.configMessages__footer.configMessages
-#@#.consents
-#@#.cookies-wrapper
-#@#.cookify
-#@#.cs-cookie-bar-container
-#@#.grecaptcha-badge
-#@#.sf-consent
-#@#.woocommerce-store-notice
-@@/complianz-$script,domain=grupabiwakowa.pl|nowymarketing.pl
-@@/complianz.$script,domain=grupabiwakowa.pl|nowymarketing.pl
-@@/cookie-bar.js$domain=medicover.pl|medicoversport.pl
-@@/jquery.cookiebar.js$domain=shinden.pl
-@@/otBannerSdk.js$domain=avanti24.pl|bankier.pl|bethesda.net|blaklader.pl|carrefour.pl|cartoonito.pl|czterykaty.pl|dyskusje24.pl|elle.pl|elleman.pl|essilor.pl|focus.pl|focusnauka.pl|glamour.pl|gry.pl|ikea.com|infoladnydom.pl|infozdrowie24.pl|kobieta.pl|magazyn-kuchnia.pl|mojegotowanie.pl|mojpieknyogrod.pl|moto-wiadomosci.pl|national-geographic.pl|olx.pl|pizzahut.pl|player.pl|przyslijprzepis.pl|sport.gwar.pl|toteraz.pl|tvn.pl|tvn24.pl|wpodrozy24.pl|wyborcza.pl
-@@/wpjslib-ecom.js$domain=17bankow.com
-@@/wpjslib-stat.js$domain=nauka.rocks
-@@||assets.jimstatic.com/ckies.js$script,domain=beltone-polska.pl
-@@||assets.jimstatic.com/cookieControl.js$script,domain=beltone-polska.pl
-@@||cdn.cookie-script.com^$script,xmlhttprequest,domain=hellozdrowie.pl
-@@||cdn.cookielaw.org^$domain=rossmann.pl
-@@||cmp.inmobi.com^$domain=aszdziennik.pl|dadhero.pl|innpoland.pl|mamadu.pl|natemat.pl|topnewsy.pl
-@@||fundingchoicesmessages.google.com^$script,domain=mgsm.pl
-@@||sdk.privacy-center.org/*/loader.js$script,domain=bonduelle.pl
-@@||sdk.privacy-center.org^$script,domain=pb.pl|softonic.pl
-@@||usercentrics.eu^$script,subdocument,xmlhttprequest,domain=aldi.pl
-account.transportgzm.pl#@#.mdc-dialog
-acogo.pl,lajtmobile.pl#@#.elementor-popup-modal
-adventuresports.pl,dkms.pl#@#.cc-banner
-adventuresports.pl,dkms.pl#@#.cc-bottom.cc-banner
-allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-info
-allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-info:not(body):not(html)
-allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-info:not(html):not(body)
-allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-popup
-allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-popup:not(body):not(html)
-allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-popup:not(html):not(body)
-apollo.pl#@##cookies_modal
-apollo.pl#@#.cookies__modal
-app.pharmassistant.pl,aptekarz.pl,aptekaszpitalna.pl,farmaceuta.pl,farmacja.edu.pl,farmacja.net,farmacja.pl,farmacja.tv,grupafarmacja.net,mgr.farm,receptura.pl,rx.edu.pl#@#.rodo-modal
-aptelia.pl,dozapteka.pl#@#.popup-cookies
-avanti24.pl,bankier.pl,bethesda.net,blaklader.pl,carrefour.pl,cartoonito.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,elle.pl,elleman.pl,essilor.pl,focus.pl,focusnauka.pl,g.pl,gazeta.pl,gazeta.tv,glamour.pl,gry.pl,haps.pl,hapsvod.pl,ikea.com,infoladnydom.pl,infozdrowie24.pl,kobieta.pl,magazyn-kuchnia.pl,mojegotowanie.pl,mojpieknyogrod.pl,moto-wiadomosci.pl,moto.pl,national-geographic.pl,olx.pl,pizzahut.pl,player.pl,plotek.pl,przyslijprzepis.pl,rossmann.pl,sport.gwar.pl,sport.pl,tokfm.pl,toteraz.pl,tvn.pl,tvn24.pl,wpodrozy24.pl,wyborcza.pl#@##onetrust-banner-sdk
-avanti24.pl,bankier.pl,bethesda.net,blaklader.pl,carrefour.pl,cartoonito.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,elle.pl,elleman.pl,essilor.pl,focus.pl,focusnauka.pl,g.pl,gazeta.pl,gazeta.tv,glamour.pl,gry.pl,haps.pl,hapsvod.pl,ikea.com,infoladnydom.pl,infozdrowie24.pl,kobieta.pl,magazyn-kuchnia.pl,mojegotowanie.pl,mojpieknyogrod.pl,moto-wiadomosci.pl,moto.pl,national-geographic.pl,olx.pl,pizzahut.pl,player.pl,plotek.pl,przyslijprzepis.pl,rossmann.pl,sport.gwar.pl,sport.pl,tokfm.pl,toteraz.pl,tvn.pl,tvn24.pl,wpodrozy24.pl,wyborcza.pl#@##onetrust-consent-sdk
-avanti24.pl,bankier.pl,bethesda.net,blaklader.pl,carrefour.pl,cartoonito.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,elle.pl,elleman.pl,essilor.pl,focus.pl,focusnauka.pl,g.pl,gazeta.pl,gazeta.tv,glamour.pl,gry.pl,haps.pl,hapsvod.pl,ikea.com,infoladnydom.pl,infozdrowie24.pl,kobieta.pl,magazyn-kuchnia.pl,mojegotowanie.pl,mojpieknyogrod.pl,moto-wiadomosci.pl,moto.pl,national-geographic.pl,olx.pl,pizzahut.pl,player.pl,plotek.pl,przyslijprzepis.pl,rossmann.pl,sport.gwar.pl,sport.pl,tokfm.pl,toteraz.pl,tvn.pl,tvn24.pl,wpodrozy24.pl,wyborcza.pl#@#.onetrust-pc-dark-filter
-biuroprasowe.porta.com.pl#@#.cookies-overlay
-canva.com#@#.fFOiLQ.Ekl2FA.RNFNIA._9y-BYQ._1CzyGhb
-danio.com.pl#@##cookies-bar
-danio.com.pl#@#.cookies-container
-danio.com.pl#@#.cookies-content
-danio.com.pl#@#.cookies-header
-danio.com.pl#@#.cookies-modal:not(body):not(html)
-danio.com.pl#@#.cookies-text
-danio.com.pl,nat.pl,pl.genesis-zone.com#@##cookies-modal
-disqus.com#@#.comment-policy-refresh
-dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl#@#.cookie-statement
-dpcraft.pl#@#.cookiesBackground
-dpcraft.pl#@#.cookiesPopup
-dpcraft.pl#@#div#cookiePopup
-gemini.pl#@#.z-100
-grupapsb.com.pl#@#.cookies-footer
-hellozdrowie.pl,uptodown.com#@##cookiescript_injected_wrapper
-horecanet.pl#@##gdpr-cookie-consent-bar
-horecanet.pl#@##gdpr-popup
-horecanet.pl#@#.gdpr-popup
-horecanet.pl#@#.gdprfade
-horecanet.pl#@#.gdprmodal
-horecanet.pl#@#.gdprmodal-backdrop
-horecanet.pl#@#div.gdpr
-hurt.com.pl#@##cookiePolicyBar
-hurt.com.pl#@##cookiesPanel
-iglotex.pl,maxelektro.pl,media2.pl#@##cookie-info
-kakto.pl,pl#@#div.cookie-message
-leki.pl#@#div#cookie-popup
-leki.pl#@#div.cookie-popup
-liderlamp.pl#@##cookieSetting
-liderlamp.pl#@#.cookie-setting
-liderlamp.pl#@#div.cookie-container
-liderlamp.pl#@#div.cookie-content
-mazda-od-reki.pl#@##cookie-widget
-mazda-od-reki.pl#@#.cookie-widget
-mazda-od-reki.pl#@#.cookieWidget
-morele.net#@##cookie-consent
-nat.pl#@##cookieWarning
-pepper.pl#@#.popover--layout-fixed-bottomSheet
-pepper.pl#@#.zIndex--modal.popover-cover
-podlaskie.eu#@#.gdprcookie
-pracujwlogistyce.pl#@##cookie-div
-pracujwlogistyce.pl#@#.cookie-info-wrapper
-profix.com.pl,proline-tools.com.pl#@#div#cookieConsentModal
-san.edu.pl#@#.cookies.show:not(html):not(body)
-secure.checkout.visa.com#@#.eu-cookie-message
-secure.checkout.visa.com#@#section.cookie-banner
-sinsay.com#@##cookiebanner
-sinsay.com#@##cookieBannerOverlay
-softpos.eu#@#.jsModalRodo
-sztolnie.pl,zamekgrodno.pl#@#.cky-consent-bar
-targikielce.pl#@##cookieInfoContainer
-targikielce.pl#@#.cookie-container-overlay
-tesa.com#@#div.cookie-notice
-uniabracka.pl#@##cookie-container
-uniabracka.pl#@#.cookie-window
-vod3.pl#@##cookie-banner
-zus.pl#@#div.cookie-consent-modal
-!@
-!@
-!@ Specyficzne filtry usuwające ABP
-!#if ext_abp
-/assets/*/CookiesMessage_$rewrite=abp-resource:blank-css,stylesheet,domain=pepper.pl
-/assets/*/CookiesMessage_$rewrite=abp-resource:blank-js,script,domain=pepper.pl
-/assets/*/CookiesMessage_$rewrite=abp-resource:blank-js,xmlhttprequest,domain=pepper.pl
-apteline.pl,ortopedio.pl##dialog.cookiefirst-root { remove: true }
-apteline.pl,ortopedio.pl##dialog[aria-label="Cookie baner"] { remove: true }
-bmw-motorrad.pl##.cookielayer { remove: true }
-centrum24.pl#@##__tealiumGDPRecModal
-ceo.org.pl##body:has(.cmplz-cookiebanner.cmplz-show) > :not(#cmplz-cookiebanner-container) { filter: none !important; pointer-events: auto !important; user-select: auto !important }
-cooltura24.co.uk,debica24.eu,korsokolbuszowskie.pl,koscierzyna24.info,lokalna24.pl,radiobonton.pl,tarnowska.tv,truso.tv,zgl.pl###popModal2 { remove: true }
-downdetector.pl###onetrust-consent-sdk:has(.onetrust-pc-dark-filter[style*="z-index"] ~ #onetrust-banner-sdk)
-downdetector.pl#@##onetrust-banner-sdk
-downdetector.pl#@##onetrust-consent-sdk
-downdetector.pl#@#.onetrust-pc-dark-filter
-horecanet.pl###gdpr-popup.gdprmodal { remove: true }
-iworks.pl###scm-dialog.scm-dialog { remove: true }
-jelenia.tv###rodoModal { remove: true }
-kaliber.pl###cookieModal { remove: true }
-mcdonalds.pl##body > .cookies { remove: true }
-piekarniaklos.pl###privacy-policy-info { remove: true }
-pl.canalplus.com###modal-overlayer-cookie-banner { remove: true }
-polska6.pl###modal { remove: true }
-portaltechnologiczny.pl###scm-dialog { remove: true }
-purepc.pl##.cookiesinfo { remove: true }
-rynek-turystyczny.pl###modal-rodo { remove: true }
-vinello.pl##dialog#cookieDialog { remove: true }
-webh.pl##body .cookie-consent { remove: true }
-wmglass.com.pl##dialog[cookies-dialog] { remove: true }
-!#endif
-!@
-!@
-!@ Wyjątki
-@@/jquery-eu-cookie-law-popup.js$script,domain=agagrzelak.pl
-@@/wp-content/plugins/cookie-law-info/js/cookielawinfo.js
-@@||mgr.farm/wp-content/plugins/farmacja-popup/inc/popup.js$script,domain=mgr.farm
-@@||pracatobie.pl/jscripts/cookieLaws.js
-@@||privacy-center.org^$script,xmlhttprequest,domain=dziennikbaltycki.pl|dzienniklodzki.pl|dziennikpolski24.pl|dziennikzachodni.pl|echodnia.eu|expressbydgoski.pl|expressilustrowany.pl|gazetakrakowska.pl|gazetalubuska.pl|gazetawroclawska.pl|gk24.pl|gloswielkopolski.pl|gol24.pl|gp24.pl|gra.pl|gs24.pl|i.pl|kurierlubelski.pl|motofakty.pl|naszahistoria.pl|naszemiasto.pl|nowiny24.pl|nowosci.com.pl|nto.pl|polskatimes.pl|pomorska.pl|poranny.pl|prasa24.pl|regiodom.pl|sportowy24.pl|strefaagro.pl|strefabiznesu.pl|strefaedukacji.pl|stronakobiet.pl|stronakuchni.pl|stronapodrozy.pl|stronazdrowia.pl|telemagazyn.pl|to.com.pl|tygodnikits.pl|urzadzone.pl|wspolczesna.pl
-@@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
-@@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
-adventuresports.pl,dkms.pl#@#.cc-banner:not(body, html)
-allegro.pl,bnpparibas.pl,pikio.pl,sklep.winkhaus.pl,zus.pl#@#[class*="cookie-policy"]:not(body, html)
-amso.pl#@#div[id][class*="iai_cookie"], div[id^="iai_cookie"][class*="iai_cookie"]
-bgk.pl#@#.cc-revoke:not(body, html)
-bgk.pl,dkms.pl,meiko.pl#@#.cc-window[aria-label*="consent"]:not(body, html)
-biblioteka.wroc.pl#@#.cookie-notice-container:not(body, html)
-bskrasnosielc.pl,interhotel.pl,laskonline.pl,piekarniaanka.pl,vaillant.pl#@##cookiewarning:not(body, html)
-calvinklein.pl,pl.tommy.com,selgros.pl#@#.cookie-notice:not(body, html, #footer, #wrapper)
-cupra.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,revolutionrace.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@##cookie-popup:not(body, html)
-cupra.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,revolutionrace.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookie-popup:not(body, html)
-danio.com.pl#@##cookies-bar:not(body, html)
-danio.com.pl#@#.footer-cookies:not(body, html)
-danio.com.pl,mcdonalds.pl#@#.cookies-container:not(body, html)
-dominospizza.pl#@##cookie-message:not(body, html, .fade)
-dominospizza.pl#@#aside[class*="Cookie"]
-drogeriapigment.pl,parkiet.com,rp.pl#@##rodo-popup:not(body, html, .fade, .modal)
-ebilet.pl#@##cookies-overlay:not(body, html)
-ebilet.pl,orange.pl#@##cookies-info:not(body, html)
-elavon.pl#@#.cookiePolicy:not(.reveal, body, html)
-electrolux.pl,senda.pl#@#.CookieConsent:not(body, html)
-eurogamer.pl#@##optanon:not(body, html)
-eurogamer.pl#@#.optanon-alert-box-wrapper:not(body, html)
-forum.gg.pl,viasatexplore.pl,viasathistory.pl,viasatnature.pl,winnicalidla.pl#@#.privacy-policy:not(a, body, html)
-gdansk.pl,gokf.gda.pl,wins.pl#@##cookies:not(body, html, .fade , .section)
-gdansk.pl,gokf.gda.pl,wins.pl#@##cookies:not(body, html, .fade , .section) ~ #backdrop:empty
-grupapsb.com.pl#@#.cookies-footer:not(body, html)
-gry.pl,shinden.pl,wmeritum.pl,wykop.pl#@#div[class^="app_gdpr"]
-hurt.com.pl#@##cookiePolicyBar:not(body, html)
-hurt.com.pl#@##cookiesPanel:not(body, html)
-hurt.com.pl#@#[class*="coockie"]:not(body, html, [class*="button"])
-hurt.com.pl,nat.pl#@#.cookieContent:not(body, html)
-iglotex.pl,maxelektro.pl,media2.pl#@##cookie-info:not(body, html)
-iglotex.pl,mcdonalds.pl,ose.gov.pl,san.edu.pl#@#.cookies:not(body, html, #page, #container, .popup-newsletter, .js-cookies, .wrapper)
-kupbilecik.pl,liderlamp.pl,panbilet.pl,targikielce.pl,wins.pl#@#.cookie-container:not(body, html)
-maxizoo.pl,vod3.pl#@##cookie-banner:not(body, html)
-mazda-od-reki.pl#@##cookie-widget:not(body, html)
-memo-book.pl,zagojeni.pl#@#.rodo-overlay:not(body, html)
-migora.pl,motocombo.pl,opencraft.pl,sympatia.onet.pl#@#[id^="topInfo"]:not(body, html)
-milopiwo.pl#@#.configMessages:has(.closeCookieBtn)
-naekranie.pl#@##modal-rodo-info:not(body, html, .fade, .reveal-modal)
-nat.pl#@##cookieWarning:not(body, html)
-noweinwestycje.pl#@#.cookieBar:not(body, html)
-pap.pl#@##sliding-popup:not(body, html)
-pepper.pl#@##share
-pikio.pl#@##cookie-policy:not(body, html)
-poradykomputerowe.pl,portaloswiatowy.pl#@#.overlay-cookie:not(body, html)
-poradykomputerowe.pl,portaloswiatowy.pl#@#.popup-cookie:not(body, html)
-porno720.pl,tvporno.pl#@##cookieinfo:not(body, html)
-pracujwlogistyce.pl#@##cookie-div:not(body, html)
-pracujwlogistyce.pl#@#.cookie-info:not(body, html)
-przystanki.bialystok.pl#@##cookie-info-box:not(body, html)
-publiczneodtwarzanie.pl,rolmarket.pl,urbancity.pl,wpolu.pl#@##cookie-modal:not(body, html, .reveal)
-puratos.pl,targikielce.pl#@##cookieInfo:not(body, html)
-rolmarket.pl,wpolu.pl#@##RodoCookiesInfo, .modal-backdrop
-selgros.pl#@##cookie_accept:not(body, html)
-sklep-domwhisky.pl#@#.rodo-popup:not(body, html, [style="display: block;"])
-sklep.winkhaus.pl,volcano.pl,webh.pl#@#aside[class*="cookie"]:not([class*="modal" i])
-smsapi.pl#@#body:not([style*="overflow"]) #CybotCookiebotDialog
-stilord.pl#@#.cookie-bar:not(body, html)
-targikielce.pl#@#.cookie-notice:not(body, html, #klaro-cookie-notice, #footer, #wrapper)
-uniabracka.pl#@#body:not(.cookie-opened) #cookie-container
-visa.pl#@#span[class*="Cookie"]:not(.closeCookie, [class*="CookiebotDialog"])
-vulcan.net.pl#@#iframe[class*="cookie"]
-webh.pl#@#.cookie-consent:not(body, html, .paragraph)
-wtk.pl#@#.privacy-container:not(body, html, .content-container)
-!@
-!@
+
 !@ <<<<<<<< https://raw.githubusercontent.com/PolishRoboDogHouse/polish-ads-filter/RTM/cookies_filters/adblock_cookies.txt
 !
 !
@@ -11947,7 +11597,6 @@ computerworld.pl#@#.social-share-button
 couchsurfing.com#@#.mod-social
 cyberdefence24.pl,defence24.pl,energetyka24.com,infosecurity24.pl,space24.pl#@#.article-share
 demotywatory.pl#@#.share-widgets
-disqus.com###thread-share-bar
 disqus.com#@#.follow-text
 dobreprogramy.pl#@#img[alt="Twitter"]
 duckduckgo.com#@#.footer__social-icon
@@ -12143,6 +11792,7 @@ zwierzecisie.pl#@#.fa-youtube
 !
 !
 ! Specyficzne filtry ukrywające
+radio.bialystok.pl#@#div.row:nth-of-type(13) > div.columns.small-12.medium-6.large-4:nth-of-type(n+3):nth-of-type(-n+4), .footer2 .text-left.columns > .links2, div.row:nth-of-type(4) > div.columns.large-4:nth-of-type(5)
 !
 !
 ! Specyficzne filtry blokujące
@@ -12160,21 +11810,304 @@ zwierzecisie.pl#@#.fa-youtube
 !
 !
 ! Bugi Prebake
+gg.pl#@#body > div:nth-of-type(2) > div
 !
 !
 ! Bugi IDCAC
+#@##ba_eu_cookie_law
+@@/jquery.cookiebar$domain=pl
+@@/wp-content/plugins/cookie-law-info/*$domain=eu|pl
+@@/wp-content/plugins/cookie-law-info/admin/*
+@@/wp-content/plugins/cookie-law-info/images/*
+@@/wp-content/plugins/cookie-law-info/public/*$stylesheet
+@@||cdn.ampproject.org*consent$script,domain=lelum.pl
+@@||consent.cookiebot.com^$domain=forth.gr
+@@||footroll.pl/js/vendor/cookiebox.min.js
+@@||fundingchoicesmessages.google.com^$domain=spidersweb.pl|stooq.com|stooq.pl
+@@||kawalekkodu.pl/bl-plugins/cookie-consent/js/advert.js
+@@||s.tvp.pl/files/portale-v*/polityka-prywatnosci/js/tvp-embed-cmp.js
+@@||wisla-plock.pl/scripts/jquery.ihavecookies.js$script,domain=www.wisla-plock.pl
+agrohandel.com.pl,gtv.com.pl#@#.panel_cookie:not(body):not(html)
+aion.eu#@#.cookies-notification:not(body)
+al.to#@##app > div:first-child > div
+allecco.pl,f5.pl,swiatleku.pl,zikodermo.pl#@#.cookies-popup:not(body):not(html)
+allecco.pl,mcdonalds.pl,zikodermo.pl#@#.cookies-info:not(body):not(html)
+atelier801.com#@##cookie-bar ~ .modal-backdrop
+avg.com,beko.com,bethesda.net,coca-cola.pl,credit-suisse.com,domiporta.pl,edziecko.pl,eurogamer.pl,haps.pl,moto.pl,olx.pl,panasonic-batteries.com,panasonic.com,pizzahut.pl,plotek.pl,radiopogoda.pl,sport.pl,toteraz.pl,wyborcza.biz#@#.ot-sdk-show-settings
+bgk.pl#@#.cc-revoke:not(body):not(html)
+bsh-group.com#@##cookie-overlay ~ #cookie-layer
+carry.pl#@#.lgcookieslaw_overlay
+czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cliSettingsPopup
+czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-again
+czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-again ~ .cli-modal-backdrop
+czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-bar
+czyodebrac.pl,czytajsklad.com,ddz24.eu,konecki24.pl,opieka.farm,regioneo.pl,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,szydlowiecki.eu,techno-senior.com,wiadomosci-lodz.pl#@##cookie-law-info-bar ~ .cli-modal-backdrop
+drogeriapigment.pl#@##rodo-popup-overlay
+dziennikbaltycki.pl,dzienniklodzki.pl,dziennikpolski24.pl,dziennikwschodni.pl,dziennikzachodni.pl,e-ogrodek.pl,echodnia.eu,expressbydgoski.pl,expressilustrowany.pl,gazetakrakowska.pl,gazetalubuska.pl,gazetawroclawska.pl,gk24.pl,gloswielkopolski.pl,gol24.pl,gp24.pl,gra.pl,gratka.pl,gs24.pl,heyah.pl,i.pl,kurierlubelski.pl,motofakty.pl,naszahistoria.pl,naszemiasto.pl,nowiny24.pl,nowosci.com.pl,nto.pl,polskatimes.pl,pomorska.pl,poranny.pl,regiodom.pl,sportowy24.pl,strefaagro.pl,strefabiznesu.pl,strefaedukacji.pl,stronakobiet.pl,stronakuchni.pl,stronapodrozy.pl,stronazdrowia.pl,telemagazyn.pl,to.com.pl,wspolczesna.pl#@#body:not(.didomi-popup-open) #didomi-host
+ebilet.pl#@##cookies-info
+electronicbeats.pl#@##BorlabsCookieBox
+elementstore.pl#@##cookie-agree:not(button):not(.btn)
+empik.com#@#.react-box-container[data-box-key="CookiesConsentsBannerRodoBox"]
+epicdrama.pl#@#.cookie_accept:not(body):not(html):not(input):not(a):not([id*="main"])
+fxpro.pl#@#.popup-cookies:not(body):not(html)
+gemini.pl#@#.cookie-agreement:not(body):not(html)
+gemini.pl#@#.vue-portal-target ~ div:last-child, #modal-cookies
+goodram.com#@##cookie-container
+gtv.com.pl#@##panel_cookie_dol
+heyah.pl#@##didomi-notice
+homebook.pl#@#.hb-layout ~ div
+klarta.pl#@#.cookie-message:not(body):not(html):not(.modal-body)
+klarta.pl#@#.cookiebar-close:not(body):not(html)
+kosmetykinaturalne.com.pl#@#.cookie_modal:not(body):not(html)
+lomza.pl#@##komunikat-cookie
+m.facebook.com#@#div[data-testid="cookie-policy-manage-dialog"], body > div[id] ~ script ~ div
+maxelektro.pl#@##cookie-info
+maxizoo.pl#@##cookie-banner:not(a)
+maxizoo.pl,puratos.pl#@#.cookie-banner:not(body):not(html)
+mcdonalds.pl#@#.cookies-container:not(body):not(html)
+mcdonalds.pl#@#body > .cookies[style*="display"]
+mediaexpert.pl#@#.c-alert.is-cookies:not(body):not(html)
+meiko.pl#@#.cc-window[aria-describedby*="consent"]
+meiko.pl#@#.cc-window[aria-label*="consent"]
+metropoliaztm.pl#@##cookieModalCenter ~ .modal-backdrop
+mojeppk.pl#@#.footer-disclaimer:not(body):not(html):not(.container)
+naekranie.pl#@##polityka-cookies
+nask.pl#@##gdprNotice:not(.box)
+noweinwestycje.pl#@#.cookieBar:not(body):not(html)
+o2.pl#@##__next div[class*="PrivacyPolicy"]
+ogloszenia.jmlnet.pl#@#body > #privacy[style*="display"]
+orange.pl#@##__next > div > section[role="region"], .opl-cookie-control
+orange.pl#@##__next > div > section[role="region"],.opl-cookie-control
+pdf24.org#@##cookieBannerOverlay
+poradykomputerowe.pl,portaloswiatowy.pl#@#.container-cookie:not(body):not(html)
+poradykomputerowe.pl,portaloswiatowy.pl#@#.overlay-cookie:not(body):not(html)
+poradykomputerowe.pl,portaloswiatowy.pl#@#.popup-cookie:not(body):not(html)
+przystanki.bialystok.pl#@##cookie-info-box
+ranking.perspektywy.pl#@##cookieModal ~ .modal-backdrop
+rog-forum.asus.com#@##cookie-policy-info-bg
+rog-forum.asus.com#@##cookieTable, #cookie-policy-info
+selgros.pl#@##cookie_accept
+selgros.pl#@##klaro div[class*="cookie-notice"]
+selgros.pl#@#.cookie-notice:not(body):not(html):not(#wrapper):not(#footer)
+sp215.info#@#.cookie-alert:not(body):not(html)
+stilord.pl#@##cookie-overlay:not(.modal):not(.reveal)
+stilord.pl#@#.cookie-bar:not(body):not(html)
+stilord.pl#@#.cookie-info-box:not(body):not(html)
+stilord.pl#@#.widget-cookie-bar
+toteraz.pl#@##cookie-preferences
+venezia.pl#@#.m-cookie-info:not(body):not(html)
+visa.pl#@##CookieReportsBanner
+visa.pl#@##CookieReportsPanel
 !
 !
 ! Bugi ELC
 !dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-cookiebanner-container
 !dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-manage-consent
+#@##acceptCookie
+#@##ck_dsclr_v2
+#@##cmplz-cookiebanner-container
+#@##cookieBackdrop
+#@##cookieBanner
+#@##gdpr_consent
+#@#.configMessages__footer.configMessages
+#@#.consents
+#@#.cookies-wrapper
+#@#.cookify
+#@#.cs-cookie-bar-container
+#@#.grecaptcha-badge
+#@#.sf-consent
+#@#.woocommerce-store-notice
+@@/complianz-$script,domain=grupabiwakowa.pl|nowymarketing.pl
+@@/complianz.$script,domain=grupabiwakowa.pl|nowymarketing.pl
+@@/cookie-bar.js$domain=medicover.pl|medicoversport.pl
+@@/jquery.cookiebar.js$domain=shinden.pl
+@@/otBannerSdk.js$domain=avanti24.pl|bankier.pl|bethesda.net|blaklader.pl|carrefour.pl|cartoonito.pl|czterykaty.pl|dyskusje24.pl|elle.pl|elleman.pl|essilor.pl|focus.pl|focusnauka.pl|glamour.pl|gry.pl|ikea.com|infoladnydom.pl|infozdrowie24.pl|kobieta.pl|magazyn-kuchnia.pl|mojegotowanie.pl|mojpieknyogrod.pl|moto-wiadomosci.pl|national-geographic.pl|olx.pl|pizzahut.pl|player.pl|przyslijprzepis.pl|sport.gwar.pl|toteraz.pl|tvn.pl|tvn24.pl|wpodrozy24.pl|wyborcza.pl
+@@/wpjslib-ecom.js$domain=17bankow.com
+@@/wpjslib-stat.js$domain=nauka.rocks
+@@||assets.jimstatic.com/ckies.js$script,domain=beltone-polska.pl
+@@||assets.jimstatic.com/cookieControl.js$script,domain=beltone-polska.pl
+@@||cdn.cookie-script.com^$script,xmlhttprequest,domain=hellozdrowie.pl
+@@||cdn.cookielaw.org^$domain=rossmann.pl
+@@||cmp.inmobi.com^$domain=aszdziennik.pl|dadhero.pl|innpoland.pl|mamadu.pl|natemat.pl|topnewsy.pl
+@@||sdk.privacy-center.org/*/loader.js$script,domain=bonduelle.pl
+@@||sdk.privacy-center.org^$script,domain=pb.pl|softonic.pl
+@@||usercentrics.eu^$script,subdocument,xmlhttprequest,domain=aldi.pl
+account.transportgzm.pl#@#.mdc-dialog
+acogo.pl,lajtmobile.pl#@#.elementor-popup-modal
+adventuresports.pl,dkms.pl#@#.cc-banner
+adventuresports.pl,dkms.pl#@#.cc-bottom.cc-banner
+allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-info
+allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-info:not(body):not(html)
+allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-info:not(html):not(body)
+allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-popup
+allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-popup:not(body):not(html)
+allecco.pl,aptekadlapacjenta.pl,centrum-apteka.pl,dlapacjenta.pl,e-zikoapteka.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookies-popup:not(html):not(body)
+apollo.pl#@##cookies_modal
+apollo.pl#@#.cookies__modal
+app.pharmassistant.pl,aptekarz.pl,aptekaszpitalna.pl,farmaceuta.pl,farmacja.edu.pl,farmacja.net,farmacja.pl,farmacja.tv,grupafarmacja.net,mgr.farm,receptura.pl,rx.edu.pl#@#.rodo-modal
+aptelia.pl,dozapteka.pl#@#.popup-cookies
+avanti24.pl,bankier.pl,bethesda.net,blaklader.pl,carrefour.pl,cartoonito.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,elle.pl,elleman.pl,essilor.pl,focus.pl,focusnauka.pl,g.pl,gazeta.pl,gazeta.tv,glamour.pl,gry.pl,haps.pl,hapsvod.pl,ikea.com,infoladnydom.pl,infozdrowie24.pl,kobieta.pl,magazyn-kuchnia.pl,mojegotowanie.pl,mojpieknyogrod.pl,moto-wiadomosci.pl,moto.pl,national-geographic.pl,olx.pl,pizzahut.pl,player.pl,plotek.pl,przyslijprzepis.pl,rossmann.pl,sport.gwar.pl,sport.pl,tokfm.pl,toteraz.pl,tvn.pl,tvn24.pl,wpodrozy24.pl,wyborcza.pl#@##onetrust-banner-sdk
+avanti24.pl,bankier.pl,bethesda.net,blaklader.pl,carrefour.pl,cartoonito.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,elle.pl,elleman.pl,essilor.pl,focus.pl,focusnauka.pl,g.pl,gazeta.pl,gazeta.tv,glamour.pl,gry.pl,haps.pl,hapsvod.pl,ikea.com,infoladnydom.pl,infozdrowie24.pl,kobieta.pl,magazyn-kuchnia.pl,mojegotowanie.pl,mojpieknyogrod.pl,moto-wiadomosci.pl,moto.pl,national-geographic.pl,olx.pl,pizzahut.pl,player.pl,plotek.pl,przyslijprzepis.pl,rossmann.pl,sport.gwar.pl,sport.pl,tokfm.pl,toteraz.pl,tvn.pl,tvn24.pl,wpodrozy24.pl,wyborcza.pl#@##onetrust-consent-sdk
+avanti24.pl,bankier.pl,bethesda.net,blaklader.pl,carrefour.pl,cartoonito.pl,czterykaty.pl,dyskusje24.pl,edziecko.pl,elle.pl,elleman.pl,essilor.pl,focus.pl,focusnauka.pl,g.pl,gazeta.pl,gazeta.tv,glamour.pl,gry.pl,haps.pl,hapsvod.pl,ikea.com,infoladnydom.pl,infozdrowie24.pl,kobieta.pl,magazyn-kuchnia.pl,mojegotowanie.pl,mojpieknyogrod.pl,moto-wiadomosci.pl,moto.pl,national-geographic.pl,olx.pl,pizzahut.pl,player.pl,plotek.pl,przyslijprzepis.pl,rossmann.pl,sport.gwar.pl,sport.pl,tokfm.pl,toteraz.pl,tvn.pl,tvn24.pl,wpodrozy24.pl,wyborcza.pl#@#.onetrust-pc-dark-filter
+biuroprasowe.porta.com.pl#@#.cookies-overlay
+canva.com#@#.fFOiLQ.Ekl2FA.RNFNIA._9y-BYQ._1CzyGhb
+danio.com.pl#@##cookies-bar
+danio.com.pl#@#.cookies-container
+danio.com.pl#@#.cookies-content
+danio.com.pl#@#.cookies-header
+danio.com.pl#@#.cookies-modal:not(body):not(html)
+danio.com.pl#@#.cookies-text
+danio.com.pl,nat.pl,pl.genesis-zone.com#@##cookies-modal
+disqus.com#@#.comment-policy-refresh
+dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl#@#.cookie-statement
+dpcraft.pl#@#.cookiesBackground
+dpcraft.pl#@#.cookiesPopup
+dpcraft.pl#@#div#cookiePopup
+gemini.pl#@#.z-100
+grupapsb.com.pl#@#.cookies-footer
+hellozdrowie.pl,uptodown.com#@##cookiescript_injected_wrapper
+horecanet.pl#@##gdpr-cookie-consent-bar
+horecanet.pl#@##gdpr-popup
+horecanet.pl#@#.gdpr-popup
+horecanet.pl#@#.gdprfade
+horecanet.pl#@#.gdprmodal
+horecanet.pl#@#.gdprmodal-backdrop
+horecanet.pl#@#div.gdpr
+hurt.com.pl#@##cookiePolicyBar
+hurt.com.pl#@##cookiesPanel
+iglotex.pl,maxelektro.pl,media2.pl#@##cookie-info
+kakto.pl,pl#@#div.cookie-message
+leki.pl#@#div#cookie-popup
+leki.pl#@#div.cookie-popup
+liderlamp.pl#@##cookieSetting
+liderlamp.pl#@#.cookie-setting
+liderlamp.pl#@#div.cookie-container
+liderlamp.pl#@#div.cookie-content
+mazda-od-reki.pl#@##cookie-widget
+mazda-od-reki.pl#@#.cookie-widget
+mazda-od-reki.pl#@#.cookieWidget
+morele.net#@##cookie-consent
+nat.pl#@##cookieWarning
+pepper.pl#@#.popover--layout-fixed-bottomSheet
+pepper.pl#@#.zIndex--modal.popover-cover
+podlaskie.eu#@#.gdprcookie
+profix.com.pl,proline-tools.com.pl#@#div#cookieConsentModal
+san.edu.pl#@#.cookies.show:not(html):not(body)
+secure.checkout.visa.com#@#.eu-cookie-message
+secure.checkout.visa.com#@#section.cookie-banner
+sinsay.com#@##cookiebanner
+sinsay.com#@##cookieBannerOverlay
+softpos.eu#@#.jsModalRodo
+sztolnie.pl,zamekgrodno.pl#@#.cky-consent-bar
+targikielce.pl#@##cookieInfoContainer
+targikielce.pl#@#.cookie-container-overlay
+tesa.com#@#div.cookie-notice
+uniabracka.pl#@##cookie-container
+uniabracka.pl#@#.cookie-window
+vod3.pl#@##cookie-banner
+zus.pl#@#div.cookie-consent-modal
 !
 !
 ! Specyficzne filtry usuwające ABP
+!#if ext_abp
+/assets/*/CookiesMessage_$rewrite=abp-resource:blank-css,stylesheet,domain=pepper.pl
+/assets/*/CookiesMessage_$rewrite=abp-resource:blank-js,script,domain=pepper.pl
+/assets/*/CookiesMessage_$rewrite=abp-resource:blank-js,xmlhttprequest,domain=pepper.pl
+apteline.pl,ortopedio.pl##dialog.cookiefirst-root { remove: true }
+apteline.pl,ortopedio.pl##dialog[aria-label="Cookie baner"] { remove: true }
+bmw-motorrad.pl##.cookielayer { remove: true }
+centrum24.pl#@##__tealiumGDPRecModal
+ceo.org.pl##body:has(.cmplz-cookiebanner.cmplz-show) > :not(#cmplz-cookiebanner-container) { filter: none !important; pointer-events: auto !important; user-select: auto !important }
+cooltura24.co.uk,debica24.eu,korsokolbuszowskie.pl,koscierzyna24.info,lokalna24.pl,radiobonton.pl,tarnowska.tv,truso.tv,zgl.pl###popModal2 { remove: true }
+downdetector.pl###onetrust-consent-sdk:has(.onetrust-pc-dark-filter[style*="z-index"] ~ #onetrust-banner-sdk)
+downdetector.pl#@##onetrust-banner-sdk
+downdetector.pl#@##onetrust-consent-sdk
+downdetector.pl#@#.onetrust-pc-dark-filter
+horecanet.pl###gdpr-popup.gdprmodal { remove: true }
+iworks.pl###scm-dialog.scm-dialog { remove: true }
+jelenia.tv###rodoModal { remove: true }
+kaliber.pl###cookieModal { remove: true }
+mcdonalds.pl##body > .cookies { remove: true }
+piekarniaklos.pl###privacy-policy-info { remove: true }
+pl.canalplus.com###modal-overlayer-cookie-banner { remove: true }
+polska6.pl###modal { remove: true }
+portaltechnologiczny.pl###scm-dialog { remove: true }
+purepc.pl##.cookiesinfo { remove: true }
+rynek-turystyczny.pl###modal-rodo { remove: true }
+vinello.pl##dialog#cookieDialog { remove: true }
+webh.pl##body .cookie-consent { remove: true }
+wmglass.com.pl##dialog[cookies-dialog] { remove: true }
+!#endif
 !
 !
 ! Wyjątki
+@@/jquery-eu-cookie-law-popup.js$script,domain=agagrzelak.pl
+@@/wp-content/plugins/cookie-law-info/js/cookielawinfo.js
+@@||mgr.farm/wp-content/plugins/farmacja-popup/inc/popup.js$script,domain=mgr.farm
+@@||pracatobie.pl/jscripts/cookieLaws.js
+@@||sdk.privacy-center.org/*/loader.js$domain=filmweb.pl
+@@||sdk.privacy-center.org/sdk.*.js$domain=filmweb.pl
+adventuresports.pl,dkms.pl#@#.cc-banner:not(body, html)
+allegro.pl,bnpparibas.pl,pikio.pl,sklep.winkhaus.pl,zus.pl#@#[class*="cookie-policy"]:not(body, html)
+amso.pl#@#div[id][class*="iai_cookie"], div[id^="iai_cookie"][class*="iai_cookie"]
+bgk.pl#@#.cc-revoke:not(body, html)
+bgk.pl,dkms.pl,meiko.pl#@#.cc-window[aria-label*="consent"]:not(body, html)
+biblioteka.wroc.pl#@#.cookie-notice-container:not(body, html)
+bskrasnosielc.pl,interhotel.pl,laskonline.pl,piekarniaanka.pl,vaillant.pl#@##cookiewarning:not(body, html)
+calvinklein.pl,pl.tommy.com,selgros.pl#@#.cookie-notice:not(body, html, #footer, #wrapper)
+cupra.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,revolutionrace.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@##cookie-popup:not(body, html)
+cupra.pl,effector.pl,f5.pl,hiperpharm.pl,leki.pl,mcdonalds.pl,revolutionrace.pl,swiatleku.pl,zikoapteka.pl,zikodermo.pl#@#.cookie-popup:not(body, html)
+danio.com.pl#@##cookies-bar:not(body, html)
+danio.com.pl#@#.footer-cookies:not(body, html)
+danio.com.pl,mcdonalds.pl#@#.cookies-container:not(body, html)
+dominospizza.pl#@##cookie-message:not(body, html, .fade)
+dominospizza.pl#@#aside[class*="Cookie"]
+drogeriapigment.pl,parkiet.com,rp.pl#@##rodo-popup:not(body, html, .fade, .modal)
+ebilet.pl#@##cookies-overlay:not(body, html)
+ebilet.pl,orange.pl#@##cookies-info:not(body, html)
+elavon.pl#@#.cookiePolicy:not(.reveal, body, html)
+electrolux.pl,senda.pl#@#.CookieConsent:not(body, html)
+eurogamer.pl#@##optanon:not(body, html)
+eurogamer.pl#@#.optanon-alert-box-wrapper:not(body, html)
+forum.gg.pl,viasatexplore.pl,viasathistory.pl,viasatnature.pl,winnicalidla.pl#@#.privacy-policy:not(a, body, html)
+gdansk.pl,gokf.gda.pl,wins.pl#@##cookies:not(body, html, .fade , .section)
+gdansk.pl,gokf.gda.pl,wins.pl#@##cookies:not(body, html, .fade , .section) ~ #backdrop:empty
+grupapsb.com.pl#@#.cookies-footer:not(body, html)
+gry.pl,shinden.pl,wmeritum.pl,wykop.pl#@#div[class^="app_gdpr"]
+hurt.com.pl#@##cookiePolicyBar:not(body, html)
+hurt.com.pl#@##cookiesPanel:not(body, html)
+hurt.com.pl#@#[class*="coockie"]:not(body, html, [class*="button"])
+hurt.com.pl,nat.pl#@#.cookieContent:not(body, html)
+iglotex.pl,maxelektro.pl,media2.pl#@##cookie-info:not(body, html)
+iglotex.pl,mcdonalds.pl,ose.gov.pl,san.edu.pl#@#.cookies:not(body, html, #page, #container, .popup-newsletter, .js-cookies, .wrapper)
+kupbilecik.pl,liderlamp.pl,panbilet.pl,targikielce.pl,wins.pl#@#.cookie-container:not(body, html)
+maxizoo.pl,vod3.pl#@##cookie-banner:not(body, html)
+mazda-od-reki.pl#@##cookie-widget:not(body, html)
+memo-book.pl,zagojeni.pl#@#.rodo-overlay:not(body, html)
+migora.pl,motocombo.pl,opencraft.pl,sympatia.onet.pl#@#[id^="topInfo"]:not(body, html)
+milopiwo.pl#@#.configMessages:has(.closeCookieBtn)
+naekranie.pl#@##modal-rodo-info:not(body, html, .fade, .reveal-modal)
+nat.pl#@##cookieWarning:not(body, html)
+noweinwestycje.pl#@#.cookieBar:not(body, html)
+pap.pl#@##sliding-popup:not(body, html)
+pikio.pl#@##cookie-policy:not(body, html)
+poradykomputerowe.pl,portaloswiatowy.pl#@#.overlay-cookie:not(body, html)
+poradykomputerowe.pl,portaloswiatowy.pl#@#.popup-cookie:not(body, html)
+porno720.pl,tvporno.pl#@##cookieinfo:not(body, html)
+przystanki.bialystok.pl#@##cookie-info-box:not(body, html)
 publiczneodtwarzanie.pl,urbancity.pl#@##cookie-modal:not(body, html, .reveal)
+puratos.pl,targikielce.pl#@##cookieInfo:not(body, html)
+selgros.pl#@##cookie_accept:not(body, html)
+sklep-domwhisky.pl#@#.rodo-popup:not(body, html, [style="display: block;"])
+sklep.winkhaus.pl,volcano.pl,webh.pl#@#aside[class*="cookie"]:not([class*="modal" i])
+smsapi.pl#@#body:not([style*="overflow"]) #CybotCookiebotDialog
+stilord.pl#@#.cookie-bar:not(body, html)
+targikielce.pl#@#.cookie-notice:not(body, html, #klaro-cookie-notice, #footer, #wrapper)
+uniabracka.pl#@#body:not(.cookie-opened) #cookie-container
+visa.pl#@#span[class*="Cookie"]:not(.closeCookie, [class*="CookiebotDialog"])
+vulcan.net.pl#@#iframe[class*="cookie"]
+webh.pl#@#.cookie-consent:not(body, html, .paragraph)
+wtk.pl#@#.privacy-container:not(body, html, .content-container)
 !
 !
 ! Dołączenie listy uzupełniającej do uBlocka Origin i AdGuarda, by użytkownicy nie musieli jej subskrybować
@@ -13296,7 +13229,7 @@ stilord.pl#@#.active-overlay-blur:remove-class(active-overlay-blur)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 12333
-! Duplicates removed: 10933
+! Total unique rules: 12323
+! Duplicates removed: 6373
 ! Covered by parent domain: 14
-! Kept by an earlier category: 49703
+! Kept by an earlier category: 49365

@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Regional
 ! Description: Combined filter list for the regional category.
-! Last modified: 25 Dec 2026 01:05:59 UTC
+! Last modified: 26 Dec 2026 01:05:49 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 39 / 39
@@ -2576,6 +2576,7 @@ x.bidswitch.net
 ||playnomics.net^
 ||adk2.co^
 ||pflexads.com^
+||popadscdn.net^
 ||yieldmanager.com^
 ||rnmd.net^
 ||taboolasyndication.com^
@@ -5975,6 +5976,7 @@ x.bidswitch.net
 ||cd-ads.com^
 ||cdn-server.top^
 ||cdn.adimo.co^
+||cdn.easyads28.mobi^
 ||cdn.exmarketplace.com^
 ||cdn.uponelectabuzzor.club^
 ||cdrvrs.com^
@@ -6281,6 +6283,7 @@ x.bidswitch.net
 ||evasivewashoutsociety.com^
 ||evergage.com^
 ||evzhzppj5kel.com^
+||ewhareey.com^
 ||exactag.com^
 ||exacttargetapis.com^
 ||exchange-it.com^
@@ -6984,6 +6987,7 @@ x.bidswitch.net
 ||ny.damasseakamai.com^
 ||nycvqozkkmzti.com^
 ||o3sxhw5ad.com^
+||oabaubsutha.com^
 ||oalselry.com^
 ||oas.benchmark.fr^
 ||oas.repubblica.it^
@@ -7167,6 +7171,7 @@ x.bidswitch.net
 ||plusungratefulinstruction.com^
 ||pnhoppacwh.com^
 ||po.zuhgg4cxt6noffj8.rest^
+||poawooptugroo.com^
 ||pocitadlo.cz^
 ||pokkt.com^
 ||pokreess.com^
@@ -7465,7 +7470,6 @@ x.bidswitch.net
 ||sitedataprocessing.com^
 ||sitemeter.com^
 ||siweieoyjl.com^
-||sixsigmatraffic.com^
 ||sj.coemptsruesome.shop^
 ||skimlinks.com^
 ||skullhalfway.com^
@@ -7589,6 +7593,7 @@ x.bidswitch.net
 ||syochgrqwze.com^
 ||sypnios.com^
 ||sz.pyrulaupstage.qpon^
+||t.easyads28.mobi^
 ||t84c3srgclc9.com^
 ||tacoda.net^
 ||tailsweep.com^
@@ -23126,6 +23131,13 @@ triplx.dk##.aff-inner-col
 ||tnord.qpon^$popup
 ! 🇬🇧：Copied over from DNS-BH Malware Domains and verified to actually be malicious (as that list has a whole lot of false positives)
 ! 🇬🇧：Copied over from URLHaus and verified
+! Places where you probably don't want to run into any problems regardless of which other lists are enabled
+@@||helsenorge.no^$generichide
+@@||nav.no^$generichide
+@@||altinn.no^$generichide
+@@||idporten.no^$generichide
+@@||3dsecure.no^$generichide
+@@||difi.no^$generichide
 ! 🇬🇧：Intended for Adblock Plus
 @@||prosent.no^$generichide
 @@||tv2.no^$generichide
@@ -23412,6 +23424,7 @@ bobattre.se##img[alt*=banner]
 bodennytt.se###secondary .widget:has(a[target=_blank], a[href*="track.ad"])
 bohuslaningen.se,stromstadstidning.se,markposten.se,harrydaposten.se,partilletidning.se,sttidningen.se,molndalsposten.se,kungalvsposten.se,kungsbackaposten.se,alingsastidning.se,ttela.se,gp.se,hallandsposten.se,hn.se,mellerudsnyheter.se##.c-ad__panorama, .c-ad__insider, #outsiderTop, div[data-k5a-pos^=panorama], .c-article__strossle--bottom, .outsider-ad-column
 bokbesatt.se##[id^="ads300"], [id^=linkcat-]
+boktugg.se##.elementor-section:has(.sponsor, .elementor-post.category-sponsrat)
 boktugg.se##[id^=boktu-]
 booli.se#?#:is(#property-calculator, .sticky.top-24 li, .sticky.top-24 div:last-of-type:not([class])):has(.ad-label--bound)
 booli.se#?#:is(.article-teaser, .article-teaser-section__list-item):has(.article-teaser__sponsor)
@@ -23420,6 +23433,8 @@ borskollen.se##.cell.rp, .promobox, .app-store-box, div[id^=borskollen_desktop]
 borsvarlden.com##.big-block.article:has(img[alt=ANNONS i])
 bostadsrattsnytt.se#?#div[data-widget_type="image.default"]:has(a:not([href^="/"], [href*="bostadsrattsnytt.se"]))
 bostadsrattsnytt.se##div[data-widget_type="image.default"]:has(img[src*=banner])
+bovision.se##.banner-image, .bvads-container, .a-full-width, .ads-container
+bovision.se##.blog-article-card:has(.sponsor-mark)
 branschaktuellt.se##div[id^=indus-], a[href^="https://branschaktuellt.se/linkout/"] img
 branschaktuellt.se##.widget_block:has(div[id^=indus-])
 branschstegen.se##.container:has(a[href*=casino])
@@ -24028,6 +24043,7 @@ zeromagazine.nu##.review_wrap + section:has([data-widget=product-widget])
 /event$ping,xmlhttprequest,domain=lokalti.se|skyscanner.se|feber.se|tjock.se
 /expressen/crypt/?lpkey
 /expressen/crypt/?lpkey$popup
+/getadd$domain=bovision.se
 /idle.min.js$domain=180.se
 /impressions$xmlhttprequest,domain=homeq.se
 /marketmate-prod$subdocument,domain=marketmate.se
@@ -24073,6 +24089,8 @@ zeromagazine.nu##.review_wrap + section:has([data-widget=product-widget])
 @@||trivsio.se/ads.bundle.js
 @@||v.fwmrm.net/ad/g/$xmlhttprequest,domain=tv4play.se|tv4.se|fotbollskanalen.se|koket.se|embed.viaplay.com
 ||aftonbladet.se.*.
+||ahody.com/insight
+||bvads.bovision.se^
 ||online.swedbank.se.swedd.
 ||online.swedbank.se.swedd.$popup
 ||s.arclk.net/tr?
@@ -24391,6 +24409,7 @@ tapahtumat.iijokiseutu.fi,tapahtumat.kaleva.fi,tapahtumat.koillissanomat.fi,tapa
 hulu.com#@#.ad-root
 cermakfreshmarket.com,gov.uk,honor.com#@#.ad-section
 wiki.fextralife.com#@#.ad-sidebar
+wowcalc.net#@#.ad-slot
 wegotads.co.za#@#.ad-source
 gqjapan.jp#@#.ad-stickyhero
 gqjapan.jp#@#.ad-stickyhero--standard
@@ -24653,33 +24672,30 @@ browsershots.org#@#.advert_area
 !---------------------------Third-party advertisers---------------------------!
 ! *** easylist:easylist/easylist_adservers.txt ***
 ! Non-flagged (Generic blocks)
-||6f88b0fec7.com^
-||bulkierbhowani.com^
-||cgoudusexyecn.online^
-||cvpfagxkjdiih.space^
-||diabiuzelhodf.space^
-||edsiobllukpcq.space^
-||fnnelfsimplvn.site^
-||fphsbzshhoyki.space^
-||fzoxavku.in^
-||hfuor3hxofjhjvukj.rest^
-||kategemmulestichic.cfd^
-||maharmagbote.com^
-||motilebitless.com^
-||mqvnmbgburfti.website^
-||mxttduofnnbtr.website^
-||nabpcwbnhpgcw.site^
-||pdgpnhkixqobm.online^
-||qsxzijeumalbe.site^
-||riceyemil.com^
-||rpf9koe6k15rru.cfd^
-||sanarfovtshi.in^
-||uigsdahtttukm.site^
-||waomcxsrfpheb.space^
-||ykrtfbybujtvw.space^
-||zamangdegagedess.cfd^
-||zryhyrfptqwzs.online^
-||zxytijhhdfzlr.space^
+||34aa29a634.com^
+||chsuwimcgsyvl.site^
+||cytose.xyz^
+||ijuidrfilrplp.space^
+||jotisierotemeanion.cfd^
+||kbkjfoqgvgbxp.space^
+||kinlesshokeembelif.cyou^
+||ktodhynaq.in^
+||kzzqswpvkgarg.site^
+||mcoletmcadloh.online^
+||misturekreese.cfd^
+||mxksbflpkztqf.site^
+||nokom85nk5oqv4qgrnrifp.cfd^
+||nzvtbuppawibe.website^
+||pfgutxljprkxq.website^
+||pqyqkidckyxen.website^
+||rzayyzjnrynph.space^
+||ssckesxbewswr.online^
+||v48lg7pj9bt4c5kknjz6p9kyqp4.rest^
+||vvzytfoymyunb.space^
+||wsgrprfeqevog.online^
+||wyqgahzwqtwzc.website^
+||xubdufad.in^
+||zbptrvuuxeddp.website^
 ! Anti-drainer eth phishing
 ! $document blocks
 ||lockerdome.com^$third-party
@@ -24687,8 +24703,8 @@ browsershots.org#@#.advert_area
 ! Chinese google (https://github.com/easylist/easylist/issues/15643)
 ! PopCash CNAME adservers: don't report duplicates
 ! ad-shield https://github.com/uBlockOrigin/uAssets/issues/26681
-||caveheath.pro^
-||rosespark.info^
+||clearkayak.me^
+||fancyriver.me^
 ! ad-shield https://github.com/List-KR/List-KR/pull/892
 ! Samsung/LG/Philips smart-TV ad domains
 ! anime47.com / nettruyen.com
@@ -24779,14 +24795,21 @@ browsershots.org#@#.advert_area
 !
 !------------------------Specific element hiding rules------------------------!
 ! *** easylist:easylist/easylist_specific_hide.txt ***
+mydramalist.com###mdl-game-widget
 cyberchef.org###workspace-wrapper > [id][style*="height"] {height: 100% !important}
 complex.com##.\[\@media\(min-width\:520px\)\]\:px-\[20px\]
 justjared.com##.banner-spacer-top {max-height: 50px !important;}
 temp-mail.io##.fixed.bottom-0.\[\@media\(max-width\:1350px\)\]\:hidden
 complex.com##.lg\:top-\[var\(--sticky-top\)\]
+mydramalist.com##.xrqz_right_2652
 justjared.com##[role="banner"] {top:0 !important}
+blockchair.com#?#.justify-items-start.flex-col:has-text(Sponsored)
+blockchair.com#?#.mt-md.flow-gap-xs:has-text(Sponsored)
 discord.com#?#.wrapper__0d616:has-text(Get Reward)
 gamedev.net#?#.dark\:border-gray-700:has-text(Advertisement)
+gamesdb.launchbox-app.com#?#.text-dark-200.text-center:has-text(Advert)
+interestingengineering.com#?#.t-mb-2.t-text-center:has-text(ADVERT)
+interestingengineering.com#?#.t-pt-3.t-gap-2.t-items-center:has-text(Advert)
 theblock.co#?#.bg-repeat-y:has-text(SPONSORED)
 theblock.co#?#.text-center:has-text(Advertisement)
 thecanadianpressnews.ca#?#.tnt-content-width-container.emphasis-h3:has-text(Sponsored Content)
@@ -27294,6 +27317,7 @@ ucoz.ru/informer/
 ! Bad: /banner.jpg (should be in general_url.txt)
 ! Bad: ||adssubdomain.legitwebsite.com^ (should be in adservers_firstparty.txt)
 !
+||zhctrack.net^
 ||studiodesigner.pro^
 ||gammarock.com^
 ||camelbigboss.com^
@@ -30267,6 +30291,7 @@ eda.yandex.ru##main > div[style^="margin-bottom:"]:has(> div > div > button + di
 ||yandex-pogoda.static-storage.net/*/*/*$script,replace=/adblock//
 !
 ! Yandex.Market
+market.yandex.ru##div[data-apiary-widget-name="@marketfront/RecomContent"]
 market.yandex.ru##div[data-apiary-widget-name="@monetize/MainShowcase"]
 market.yandex.ru##div[data-apiary-widget-name="@monetize/HeroContentCarousel"]
 market.yandex.ru##div[data-apiary-widget-name="@monetize/HeroSlideshow"]
@@ -30416,6 +30441,7 @@ yandex.*##.stack > div[class^="sticky-"]
 ! Yandex.Alice
 alice.yandex.ru##.FuturisAdvTransactionSnippet
 alice.yandex.ru##.MessageBubble-Container_component_futurisAdOnly
+alice.yandex.ru##.MascotAdCard-TriggerPosition
 !
 ! Yandex.Internet
 yandex.*##.layout__banner
@@ -32012,6 +32038,7 @@ avtocod.ru,love.ngs.ru,mmo13.ru,altapress.ru,gastronom.ru,eg.ru,newsmaker.md,del
 !
 ! NOTE: Specific rules
 !
+rbc.ua##article[id^="pub-"] > p.lazyrecreactive
 minfin.com.ua##body > div.mfz-section:has(> div.mfz-container > div.c-content-bn-slot-content)
 ||nikvesti.com/admin/advertisment/
 shtampik.com##.sidebar > a[target="_blank"] > img
@@ -32370,6 +32397,7 @@ sport-express.ru,gorod24.online,vedomosti.ru,kommersant.ru,rg.ru,glavbukh.ru,che
 !
 ! NOTE: Specific rules
 !
+kinoafisha.info##.ivi2023Btn
 ||malsed.site/v*/get_adv?
 ||2sub.movie/wp-content/uploads/promo/
 2sub.movie#%#//scriptlet('trusted-set-local-storage-item', 'yo_player_ad_last_display_at', '9999999999999')
@@ -48591,6 +48619,7 @@ it-administrator.de,formel1.de,krautundrueben.de,motorsport-total.com,traktorpoo
 !
 ! NOTE: Specific rules
 !
+techbook.de##div[data-component-name="Affiliate"]
 lvz.de##.trm-ads
 radio.de##div[data-ad-reserve="true"]
 mz.de###sticky-container
@@ -54474,6 +54503,11 @@ klusidee.nl#@#.header-ad
 !
 !
 !
+! https://github.com/uBlockOrigin/uAssets/issues/29245
+unlimplay.com#%#//scriptlet('abort-current-inline-script', 'Math.random', 'bloqueador')
+@@||unlimplay.com^$generichide
+!+ PLATFORM(ios, ext_android_cb, ext_safari)
+@@.js?_=$domain=unlimplay.com|cinehax.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250215
 darkmahou.cc#%#//scriptlet('set-constant', 'dmSupportConfig', 'undefined')
 darkmahou.cc#@#.ad-slot
@@ -57051,6 +57085,7 @@ jovempan.com.br##.fortytwo-ads-bg
 hardwarepremium.com##[id^="aswift_"]
 hardwarepremium.com##.a-wrap-base
 hardwarepremium.com##a[href="https://go.hardwarepremium.com/r/cpmOiK"]
+webmotors.com.br###search-container > main > div[class^="_card_"]
 webmotors.com.br##div[class^="layout-main-content_IabHeader_"]:has(> #busca_leaderboard)
 peliplayhd.com##.pphd-auto-download-btn
 seriesflixhd.win,seriesflixhd.*#%#//scriptlet('set-constant', '__POP_AD_LOCK__', 'true')
@@ -62123,6 +62158,9 @@ dirilispostasi.com,turkuazgazetesi.net,yenialanya.com,bugunkocaeli.com.tr,cagdas
 !
 ! NOTE: Specific rules
 !
+||canlitv.diy/ta/ta.js
+canlitv.diy##a[rel="sponsored noopener"]
+canlitv.diy##div[aria-label="Kapat"]
 memurlar.net##.slot[data-bik-reklam]
 ilan.gov.tr##.banner-top
 ilan.gov.tr##.banner-middle
@@ -66762,11 +66800,11 @@ golbettv6.com##.bnr
 [$domain=/bahsinetv\d+\.site$/]##.odds-container
 [$domain=/bahsinetv\d+\.site$/]##.header-top > div.header-text
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-bahsinetv22.site##div[class^="reklam-"]
-bahsinetv22.site##body > header
-bahsinetv22.site##.footer-links
-bahsinetv22.site##.odds-container
-bahsinetv22.site##.header-top > div.header-text
+bahsinetv23.site##div[class^="reklam-"]
+bahsinetv23.site##body > header
+bahsinetv23.site##.footer-links
+bahsinetv23.site##.odds-container
+bahsinetv23.site##.header-top > div.header-text
 !#endif
 !
 ! Frequently changed domains: piatv*.site
@@ -67364,8 +67402,8 @@ turkkizlar31.com,turkkizlar32.com,turkkizlar33.com,turkkizlar34.com,turkkizlar35
 [$domain=/dahahizli\d+\.(com\|live)$/]###ads-inside-main
 [$domain=/dahahizli\d+\.(com\|live)$/]###video-player-ads
 !#if (adguard_app_ios || adguard_ext_safari || adguard_ext_android_cb || ext_ublock)
-dahahizli185.live###ads-inside-main
-dahahizli185.live###video-player-ads
+dahahizli184.live###ads-inside-main
+dahahizli184.live###video-player-ads
 !#endif
 !
 ! Frequently changed domains: hepbetspor*.cfd
@@ -76304,6 +76342,8 @@ gundamlog.com###more > iframe[src^="https://richlink.blogsys.jp"]
 !
 ! NOTE: Specific rules
 !
+nlab.itmedia.co.jp##.cx_pp_events_tools_image_amazon
+itmedia.co.jp##.cmsAmazonWrap
 ||digimart.net/app/public/js/widgets.js$domain=snrec.jp
 ||goldennews.blog.jp/js/article_top_
 goldennews.blog.jp##div[class$="sale-wrapper"]
@@ -76330,6 +76370,7 @@ eiga.com,kochinews.co.jp,libre-co.com,livedoor.com,living.jp,mobagate.net,news.i
 /\.com\/[0-9a-z]+\/[A-Za-z]+\?z=[0-9]+$/$script,~third-party,match-case,domain=matomeantena.com|nullpoantenna.com
 matomeantena.com,nullpoantenna.com#%#//scriptlet('abort-current-inline-script', 'document.createElement', '/(adu|wipe)\.js/')
 matomeantena.com,nullpoantenna.com##.list > li:has(> span.text > a[href^="/feed-click/"][rel^="noopener noreferrer"])
+matomeantena.com,nullpoantenna.com###footer ~ div[data-u]
 ||kosei.hitorikoubou.com/assets/admax-result.js
 ||kosei.hitorikoubou.com/assets/interstitial.js
 ||hito.hitorikoubou.com/adstir.html
@@ -101965,7 +102006,7 @@ greendex.hu#@#.heateor_sss_sharing_container
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 88935
-! Duplicates removed: 16821
-! Covered by parent domain: 11076
-! Kept by an earlier category: 126961
+! Total unique rules: 88973
+! Duplicates removed: 16823
+! Covered by parent domain: 11074
+! Kept by an earlier category: 127314
