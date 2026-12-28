@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 26 Dec 2026 01:05:51 UTC
+! Last modified: 28 Dec 2026 01:06:00 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1798218563-3600.patch
+! Diff-Path: ../patches/11/11-s-1798287112-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -261,7 +261,6 @@
 ||playgap.b-cdn.net^
 ||downloadshi.b-cdn.net^
 ||ad.iwhop.cn^
-||s-odx.oleads.com^
 ||appsrv.display.io^
 ||ad.line-scdn.net^
 ||splash-ad.classting.com^
@@ -296,6 +295,7 @@
 ||ad.simpledesign.ltd^
 ||ads-sdk.mattel163.com^
 ||adsmrapi.imbc.com^
+||ads.imbc.com^
 ||skt-asum.com^
 ||hellay.net^
 ||ads-server.mxplay.com^
@@ -3600,7 +3600,6 @@ screenrant.com##div[id^="adsninja-"]:not([id*="-instreamInContent-"])
 afdigitale.it##.herald-da.herald-slide.herald-below-header
 pcgameshardware.de##.commercialMod
 ehime-np.co.jp##.ehime_sp_all_header_wrap
-ourage.jp##*[class^="ad-article"]
 sportskeeda.com##.ad-in-house-banner-container
 h2ch.com###ad_300x250_source
 gendai.media##div[style="width:320px;min-width:320px;min-height:50px"]
@@ -9415,7 +9414,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1798218632-3600.patch
+! Diff-Path: ../patches/11/11-s-1798287166-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12827,7 +12826,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9411
-! Duplicates removed: 8044
+! Total unique rules: 9410
+! Duplicates removed: 8043
 ! Covered by parent domain: 171
 ! Kept by an earlier category: 1011
