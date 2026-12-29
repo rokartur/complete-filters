@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 28 Dec 2026 01:06:00 UTC
+! Last modified: 29 Dec 2026 01:11:35 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1798287112-3600.patch
+! Diff-Path: ../patches/11/11-s-1798467090-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -395,7 +395,6 @@
 ||cdn-adn-*.rayjump.com^
 ||casino-ad-mediation.me2zengame.com^
 ||activity.browser.intl.miui.com^
-||api.newsfeed.intl.miui.com^
 ||adsrvr.io^
 ||data2.doodlemobile.com^
 ||d239g0z67jcted.cloudfront.net^
@@ -2266,6 +2265,7 @@ avito.ru##div[data-key^="embeddedAdvBanner"]
 avito.ru##div[data-marker="item-middle-blocks"] > div[class]:has(> div[class] > div[data-marker="salesBanner"])
 avito.ru##div[data-type="ads"]
 avito.ru##div[style^="padding: "]:has(> div[class] > div[data-code="ads_mob_low"])
+rambler.ru##body > div[class*="_root"][class*="_mobile"]:has(> div[class$="_controls"] > button[class$="_infoButton"][aria-label="Информация о рекламе"])
 rambler.ru##body > div[class$="_root"] > div[class$="_preload"]
 rambler.ru##body > div[class$="_root"] > div:not([class*="_"]):has(> div[id^="capirs-"])
 voxalike.com#$#main.app-shell { grid-template-rows: 74px auto minmax(0,1fr) 0 !important; }
@@ -2305,7 +2305,6 @@ m.yahoo.co.jp##div[id^="yads_all_"]
 bandaancha.eu##.adMbRcLw
 winfuture.de##.sx-k--anz
 elespanol.com##body > div.stickycontainer
-elespanol.com##.exco-lazy-slot
 dailyshincho.jp###overlay_block
 hotosena.com##div[id^="profitx-fixed-bottom-"]
 fitbook.de###banner_btf
@@ -2537,7 +2536,6 @@ topics.smt.docomo.ne.jp##.m-newsThumbsList > ul > li:not([class]):has(> div[id^=
 m.xtales.top##.bottom-banner
 animatetimes.com##.c-banner-sp:has(> div[style^="min-height"] > div[id])
 jprime.jp##.js-self-interstitial
-pornhoarder.gd,pornhoarder.tv##.video-detail-sbspace
 ||katitube.com/kati/mobil/
 katitube.com#?##main div[align="center"]:contains(Advertising)
 transferfeed.com##div.row:has(> div > div#snack-top)
@@ -9414,7 +9412,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1798287166-3600.patch
+! Diff-Path: ../patches/11/11-s-1798467128-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12826,7 +12824,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9410
+! Total unique rules: 9408
 ! Duplicates removed: 8043
 ! Covered by parent domain: 171
-! Kept by an earlier category: 1011
+! Kept by an earlier category: 1013

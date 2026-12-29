@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 28 Dec 2026 01:05:56 UTC
+! Last modified: 29 Dec 2026 01:11:32 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -5090,6 +5090,8 @@ sourcepoint.theguardian.com##+js(trusted-click-element, button[title="Do not sel
 ! NZ IP (Reject)
 www.theguardian.com##+js(trusted-set-cookie, consentDate, $currentISODate$)
 www.theguardian.com##+js(trusted-set-cookie, consentUUID, 37ab4eb6-4bfa-4619-8ee5-71b4a40871d7_52_55)
+! https://github.com/uBlockOrigin/uAssets/issues/19781
+sourcepoint.theguardian.com##+js(trusted-click-element, ';when-visible:button.sp_choice_type_13[title="No, thank you"]', , 1000)
 
 ! https://github.com/uBlockOrigin/uAssets/issues/27488
 max.com##+js(trusted-set-cookie, eupubconsent-v2, CQQt_NAQQt_NAAcABBENBnFgAAAAAAAAABpYJQMB3CJ8BSFDYSZ1IIskaIUXwRABxkQhAgLBAwABiBKAOIQAkCAgAABANCACAAIAMHBAAAFADIAAAAAAIAgAIAAMIAAQAABIIABAAAAAAAAQCAgAAABAAQAQgmAEAAcAgAAlgAIoAFAAAABCAACBAAAAEAAFAAEAAAAAAAAAAAAIICwABQAAjAAAAAAAABgQAAAAAAAEAAABoQAIAA4ATgD9wIVhIEQACwAKgAcAA8ACAAGQANAAeABMACkAFUAN4AegA_ACEAEcAJoAYYAygBzgDuAH6AP8AkoBfQEiAJ2AUOAtgBeYDLgGxgQYAheKgBABMAEcMgBABMAEcOADQAOAA8ANAAjgCEAP3AhWOgSAALAAqABwAEAAMgAaAA8ACYAFIAKoAYgA3gB6AD8AJoATgAwwBlADRAHOAO4AfoA_wCLAEdAJKAiwBF4CRAE7AKHAWwAvMBlgDLgIMEAAYADwA0AQrIQDgAFgBMACqAGIAN4AegBHADnAHcAP8AvoCFgEWAQYJAAwB3AMsAfuSgHgALAA4ADwAJgAUgAqgBiAEcAhYBFgCLwEiALYAXmBBgoAJAEcAJwAdwB_wFSAKyAfuBCsCF5SA-AAsACoAHAAQAAyABoADwAJgAUgAqgBiAD8AMoAaIA5wB-gEWAI6ASUAuoB7QELAIvASIAnYBQ4C2AF5gMsAZcBBgsAYAAeABkAFQAQgAkABsAEcAKQAdwBRQCmgF2AMIAZwA04B1QD2gIFAQsAtgBj4DYwICgQwA.YAAAAAAAAAAA, , , domain, .max.com, reload, 1)
@@ -6055,12 +6057,12 @@ google.ad,google.ae,google.al,google.am,google.as,google.at,google.az,google.ba,
 !
 ! trustarc cookie SaaS
 !
+!
 ! NOTE: Popular rules end ⬆️
 ! !SECTION: Cookies - Popular rules
 !
 ! NOTE: Regular rules
 !
-avinor.no#%#//scriptlet('trusted-click-element', '.cookie-banner button[value="reject-all"]', '!cookie:avi-gpdr-marketing', '500')
 ! causes auto-reload loop
 !onfy.de#%#//scriptlet('trusted-set-cookie-reload', 'onfy_consents', 'necessary%3Dunbedingt_erforderliche_cookies%26targeting%3D%26functional%3D%26performance%3D')
 thefashionspot.com$$script:contains(consentKnown)
@@ -6097,7 +6099,7 @@ supermemo.com#$#body { overflow: auto !important; padding-right: 0 !important; }
 ! https://github.com/AdguardTeam/AdguardFilters/issues/23706
 ! Fixes embedded content
 !+ PLATFORM(windows, mac, android, cli, ios, ext_safari)
-moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#(()=>{const T=new Set(["embed","iframe","div","img"]),A=new Set(["allow","allowfullscreen","allowtransparency","class","frameborder","height","id","loading","name","referrerpolicy","sandbox","scrolling","style","title","width"]);window.addEventListener("DOMContentLoaded",(()=>{document.querySelectorAll(".embed-container > [data-blocked-by-rodoguard]").forEach((e=>{if("true"!==e.getAttribute("data-blocked-by-rodoguard"))return;const t=e.getAttribute("data-src")||e.getAttribute("src"),r=e.tagName.toLowerCase();if(!t||!T.has(r))return;let u;try{u=new URL(t,location.href)}catch(n){return}if("http:"!==u.protocol&&"https:"!==u.protocol)return;const o=document.createElement(r);if(o.setAttribute("src",u.href),"iframe"===r)for(const a of e.attributes)A.has(a.name)&&o.setAttribute(a.name,a.value);e.replaceWith(o)}))}));})();
+moto.pl,edziecko.pl,plotek.pl,sport.pl,gazeta.pl#%#(()=>{const t=new Set(["embed","iframe","div","img"]),e=new Set(["allow","allowfullscreen","allowtransparency","class","frameborder","height","id","loading","name","referrerpolicy","sandbox","scrolling","style","title","width"]),r=new Map([["https://platform.twitter.com/widgets.js","blockquote.twitter-tweet"],["https://www.tiktok.com/embed.js","blockquote.tiktok-embed"],["https://www.instagram.com/embed.js","blockquote.instagram-media"]]),o=()=>{document.querySelectorAll(".embed-container > [data-blocked-by-rodoguard='true']").forEach(o=>{const a=o.getAttribute("data-src")||o.getAttribute("src"),n=o.tagName.toLowerCase();if(!a||"script"!==n&&!t.has(n))return;let c;try{c=new URL(a,location.href)}catch{return}if("http:"!==c.protocol&&"https:"!==c.protocol)return;if("script"===n){const t=r.get(c.href),e=o.parentElement.parentElement;if(!t||"text/plain"!==o.getAttribute("type")||o.hasAttribute("data-forbidden-url")||!e.matches(".art_embed")||!e.querySelector(":scope > "+t))return;const a=document.createElement("script");return a.src=c.href,a.async=!0,void o.replaceWith(a)}const i=document.createElement(n);if(i.setAttribute("src",c.href),"iframe"===n)for(const t of o.attributes)e.has(t.name)&&i.setAttribute(t.name,t.value);o.replaceWith(i)})};"loading"===document.readyState?window.addEventListener("DOMContentLoaded",o,{once:!0}):o()})();
 !+ NOT_PLATFORM(windows, mac, android, cli, ios, ext_safari)
 ! https://github.com/AdguardTeam/AdguardFilters/issues/210395
 !#if (ext_ublock)
@@ -12423,7 +12425,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1798375114-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1798447172-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 google.com##.Ryrdad:contains(Please help us improve)
@@ -12612,6 +12614,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||github.io^$generichide
 @@||ifttt.com^$generichide
 /?spu_action=spu_load$xhr
+1password.com,70mai.com,99app.com,aberrant.io,aci.dev,actievandedag.nl,adaptlypost.com,adspower.com,adspower.net,aksam.com.tr,androidide.com,animalpolitico.com,anjunadeep.com,aplikuj.pl,app.daily.dev,archestra.ai,archive.ics.uci.edu,auf1.info,auf1.tv,auroracloud.dev,ausbildung-in-der-it.de,autodiiler.ee,avemaria.edu,avislease.sk,back4app.com,ballonvaartcentrumvanmanen.nl,bbcrewind.co.uk,bcfc.com,bellevue-hamburg.de,bestsellers.hu,betterhome.com,betway.com.gh,bigcommerce.com,biggerthanallofus.com,biljardihuolto.fi,blickers.com,blog.appsignal.com,blomus.com,bookiply.com,boords.com,bouncecheck.email,bri.co.id,britishrenewables.com,bsbfashion.com,bulldogjob.com,bulldogjob.pl,business.x.com,canal1.com.co,canaries.co.uk,carzone.co.il,chat.inceptionlabs.ai,chipcitycookies.com,clickz.com,clipfarm.watch,clubmed.co.nz,clubmed.co.uk,clubmed.com.ar,clubmed.com.mx,clubmed.ru,clubmed.se,clubmed.us,codeanlabs.com,codeclimate.com,combokit.net,confi.com.vc,consumer.org.nz,count.co,crosshairhub.com,cryptomaan.eu,curator.io,curiositystream.com,czepeku.com,delio.com.pl,dhakapost.com,discords.com,ditjesendatjes.nl,divvydiary.com,doctorweb.id,drank.nl,drweb-av.de,drweb-av.es,drweb-av.it,drweb-av.pl,drweb.by,drweb.cn,drweb.co.jp,drweb.com,drweb.fr,drweb.kz,drweb.ru,drweb.uz,easyswitch.co.il,elclasificado.com,elo7.com.br,eluniverso.com,elvah.de,emergency.wa.gov.au,emiratespost.ae,epic.com,epochtimes.se,espres.so,euroncap.com,everifin.com,eversafe.id.telus.com,evolutionary-insights.com,faceiqlabs.com,fakings.com,fanzo.com,femometer.com,fetch.ai,financestrategists.com,findaport.com,fireani.me,first-law.com,flakehub.com,fluxaiimagegenerator.com,focus-entmt.com,food52.com,form3.tech,fvd.nl,garbanzo.io,gauss.hr,glasp.co,glideapps.com,goafricaonline.com,goflink.com,greenmatch.co.uk,ground.news,gurusup.com,haproxy.com,hendy.co.uk,hrt.hr,icecat.biz,ideo.com,idprotect.trendmicro.com,inewi.pl,institute.global,institutoaocp.org.br,interdiscount.ch,invezz.com,iotworldtoday.com,ipon.hu,issf-sports.org,jdoodle.com,jimejinak.cz,jobicon.pracuj.pl,jobyaviation.com,kanobu.ru,keeb-finder.com,klipy.com,kode.diy,kyero.com,licenseglobal.com,liverpool.com.mx,lorde.co.nz,lounges.tv,luqee.net,madlifes.com,majorfood.com,makeship.com,mashiach-tech-build.com,matkakeisari.fi,mclarenstore.com,medimagazin.com.tr,mein-apothekenmanager.de,meyka.com,mintegral.com,mitec.net,mod.gov.ua,moises.ai,mybricklog.com,mynrma.com.au,nanobananas.ai,nationalprivacytest.org,nbg.gov.ge,nedicom.ru,newschecker.in,nigged.com,nis2vision.eu,nitronationworldtour.com,npistanbul.com,ntv.com.tr,numerologist.com,oberlo.com,oko.press,oldspitalfieldsmarket.com,onsk.no,opening-hours.today,parqet.com,payplus.co.il,penger.no,peoplematters.in,pepeporn.com,peppagame.com,perille.fi,pimax.com,podsqueeze.com,pornermates.com,postgrespro.ru,precysil.com,prettylittlething.com,pricempire.com,prime-bulk.com,procrosshairs.com,productpine.com,prographers.com,propello.bike,propelmusic.co.nz,publicsquare.com,puma.com,pump.fun,qogita.com,qr.nspk.ru,quartoideal.com,qwertee.com,qwickbirr.com,ranzijn.nl,raport.pse.pl,redcross.ee,regiojet.at,regiojet.com,regiojet.de,regiojet.hu,regiojet.pl,regiojet.sk,regiojet.ua,regiojethotels.at,regiojethotels.com,remarkable.com,runmercury.com,runtimewire.com,secalerts.co,selfstock.com,shakuro.com,shopflavcity.com,sistic.com.sg,sitecore.com,skinsrestorer.net,skrtica.hr,skyfi.com,skynet.ru,sleep.me,slimsaas.com,smarticket.co.il,smartthingsfind.samsung.com,snoop.app,soniox.com,splav.ru,spletnik.ru,spotlighttheatres.com,ssrchat.com,standwithcrypto.org,startuphub.ai,stopkillingtheinternet.com,store.ligonier.org,store.playsum.live,streamawards.de,streamusk.com,stylesandpartners.com,suchef.co.il,summitward.com,surnamedb.com,symphony.is,synapse.patsnap.com,tekninen.fi,telescoped.com,teltonika-gps.com,teltonika-networks.com,tempgbox.net,temporal.io,thehappytoolbox.com,thewinner.co.il,threatlandscape.io,tierschutzverein-muenchen.de,tina.io,tinybird.co,trixit.cz,truthsocial.com,tweetyai.com,twitchcon.com,uc.pt,unikriviera.com.br,unox.com,upsampler.com,vantilburgonline.nl,vaultcinemas.co.uk,vegetology.com,veryfront.com,voyageai.com,wcareviews.com,wizzair.com,wyylde.com,xrpscan.com,yakutia.info,yunexpress.com,zehut.org.il,zubi.swiss##.bottom-0.fixed
 beaumontenterprise.com,chron.com,ctpost.com,expressnews.com,greenwichtime.com,houstonchronicle.com,lmtonline.com,manisteenews.com,michigansthumb.com,middletownpress.com,mrt.com,myjournalcourier.com,myplainview.com,mysanantonio.com,nhregister.com,ourmidland.com,registercitizen.com,sfchronicle.com,sfgate.com,stamfordadvocate.com,theintelligencer.com##.bg-white.b-gray600.tpa:contains(We use technologies that provide information)
 bitbucket.org,canva.com,chat.mistral.ai##[role="dialog"]:contains(/cookie/i)
 noon.com##div[class^="_wrapper_"]:contains(/We use cookies|نستخدم ملفات تعريف/)
@@ -12953,6 +12956,7 @@ concursolutions.com,forbes.com,formula1.com,fortune.com,proximus.be,proximustv.b
 @@||onetrust.com/scripttemplates/$domain=airnewzealand.co.nz|bt.com|groceries.asda.com|konami.com|milliescookies.com|nectar.com|nintendolife.com|panasonic.com|paramountplus.com|posti.fi|pushsquare.com|technics.com|thebar.com|timeextension.com
 @@||onetrust.com/vendorlist/$domain=groceries.asda.com|nintendolife.com|paramountplus.com|pushsquare.com|timeextension.com
 @@||onetrust.com/webform/$subdocument
+@@||policy.app.cookieinformation.com^$domain=almbrand.dk|altibox.no|elkjop.no|energinet.dk|fdm-travel.dk|jysk.nl|power.no|skousen.dk|skousen.no|velliv.dk|whiteaway.com|whiteaway.no|whiteaway.se
 @@||retrogames.cc/js/cookieconsent.min.js$~3p
 @@||salonkee.cloud/data/other/js/cookie-consent-
 @@||schibsted.io^*/gdpr-bundle.js
@@ -13036,7 +13040,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1798413024-3600.patch
+! Diff-Path: ../patches/18/18-s-1798499441-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -13286,6 +13290,7 @@ lighterusa.com#@##shopify-section-age-gate
 ! consentstack.io
 !
 ! trustarc cookie SaaS
+!
 !
 ! NOTE: Popular rules end ⬆️
 ! !SECTION: Cookies - Popular rules
@@ -17227,7 +17232,6 @@ cdenv.be#@#div.cookieconsent
 @@||parastorage.com/services/wix-thunderbolt/dist/cookiesManager.
 @@||playoverwatch.com/static/externals/cookie-consent-filter-compat.js
 @@||pohjanmaanhyvinvointi.fi^*/pwd-cookie-consent.
-@@||policy.app.cookieinformation.com^$domain=almbrand.dk|altibox.no|elkjop.no|energinet.dk|fdm-travel.dk|jysk.nl|power.no|skousen.dk|skousen.no|velliv.dk|whiteaway.com|whiteaway.no|whiteaway.se
 @@||policy.cookiereports.com^$script,domain=nordeafunds.com
 @@||portal-frontend.plarium.com/client/cookiesbanner.js$script,~third-party
 @@||portal.aae.at^*/cookieconsent.js$script,~third-party
@@ -43707,7 +43711,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29769
-! Duplicates removed: 68720
+! Total unique rules: 29770
+! Duplicates removed: 68713
 ! Covered by parent domain: 8
-! Kept by an earlier category: 57033
+! Kept by an earlier category: 57037

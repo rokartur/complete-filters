@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 28 Dec 2026 01:05:58 UTC
+! Last modified: 29 Dec 2026 01:11:34 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1798225791-3600.patch
+! Diff-Path: ../patches/4/4-s-1798495839-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +955,9 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+heraldo.es##.c-detail__share
+mamanoko.jp##.p-articleSocialButtons
+nenga.yu-bin.jp##.sidebar_sns
 jpn.nec.com##.str-inner > div[id^="NFI-insertHtml_"]:has(div.comp-sns)
 ouest-france.fr##.su-share
 shinfdn.org##div._p1m > div.box:has(> div > a[href^="https://www.facebook.com/sharer/sharer.php"])
@@ -1363,7 +1366,7 @@ whytryai.com#?#button:has(> div[class="label"]:only-child:contains(Share))
 pcmag.com##a[data-module="social-byline"]
 pcmag.com##button[aria-label="Social Share"]
 guideflow.com##div:has(> p:first-child + div[data-article-share])
-dramadunyam.com##button[title="Paylaş"]
+bakues.az,dramadunyam.com##button[title="Paylaş"]
 travelvoice.jp##.tools-btn-mail
 travelvoice.jp#?#.topics-item-sns-title:contains(Share)
 wave.rbc.ua##.s-pub-share
@@ -2525,7 +2528,7 @@ qz.com##.flex-nowrap.gap-2.group:has(> a[title^="Share to"])
 flamis.gr##.td-is-sticky > div.wpb_wrapper > div.vc_row:has(div.td-post-sharing)
 mezha.ua,mezha.media##.post_social_wrapper
 webgradients.com##.index_page__social_container
-portalporn.net##.smi
+cityparkgames.com,portalporn.net##.smi
 hyperts.net###profile
 ggscore.com##.news-soc
 ggscore.com##.n_share
@@ -8255,7 +8258,7 @@ andreadekker.com##.social-rocket-pinterest
 google.*##.kp-wholepage div[role="button"][jscontroller="Wct42"][aria-label] > span > span
 southernliving.com##.shareicon-modal-toggle
 sp.pokepara.jp###modal_share
-rurouni-kenshin.com,bz-vermillion.com,ranking.sanrio.co.jp,sp.pokepara.jp,imas-sidem.com,boku-ben.com,link-click.jp,anime.fate-go.jp##.footer_share
+nenga.yu-bin.jp,rurouni-kenshin.com,bz-vermillion.com,ranking.sanrio.co.jp,sp.pokepara.jp,imas-sidem.com,boku-ben.com,link-click.jp,anime.fate-go.jp##.footer_share
 footboom.com##div[class^="shs-"]
 skymetweather.com##.content-section > div.social
 skymetweather.com###fbblock
@@ -11173,7 +11176,7 @@ startandroid.ru###Mod91
 producer.com##.lr_horizontal_share
 kurs.com.ua,techtobo.com,medonet.pl,forums.tomshardware.com##.shareButtons
 womanel.com.ua##.orakul-azure-block
-sputnikglobe.com,inosmi.ru,ria.ru##.elem-info__share
+sputnikglobe.com,inosmi.ru,ria.ru,sputniknews.*##.elem-info__share
 thedailybeast.com##div[class$="__share-buttons"]
 newschannel9.com##.sd-news-social-container > button.sd-font-size~*
 elsaborradio.com##.bssb-buttons
@@ -16940,7 +16943,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1798403812-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1798490250-14400.patch
 marketscreener.com,zonebourse.com##.c-block.btn--action--outter:contains(Share)
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
@@ -16993,7 +16996,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1798225818-3600.patch
+! Diff-Path: ../patches/4/4-s-1798495862-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -19168,7 +19171,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1798337558-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1798495862-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21296,7 +21299,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18925
-! Duplicates removed: 45194
+! Total unique rules: 18928
+! Duplicates removed: 45168
 ! Covered by parent domain: 7
 ! Kept by an earlier category: 25766
