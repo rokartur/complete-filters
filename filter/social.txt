@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Social
 ! Description: Combined filter list for the social category.
-! Last modified: 29 Dec 2026 01:11:34 UTC
+! Last modified: 30 Dec 2026 01:06:01 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 12 / 12
@@ -375,7 +375,7 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||zeplin.io^$generichide
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/4.txt
-! Diff-Path: ../patches/4/4-s-1798495839-3600.patch
+! Diff-Path: ../patches/4/4-s-1798538991-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -955,6 +955,8 @@ cogconnected.com,echofm.online,antirez.com,comicbook.com,alexp.pl,2ality.com,sma
 !
 ! NOTE: Specific rules
 !
+x.com##div[data-share-menu] > div[class] > div > div[role="menuitem"]:has(> span[class] > svg > use[href^="#icon-share"])
+dualshockers.com##.ds-article-hero__share
 heraldo.es##.c-detail__share
 mamanoko.jp##.p-articleSocialButtons
 nenga.yu-bin.jp##.sidebar_sns
@@ -13259,7 +13261,7 @@ usatoday.com##.inline-share-tools
 blog.milliyet.com.tr##.innerShare
 ft.com##.insideArticleShare
 cumhuriyet.com.tr##.instela-share-button
-aap.org,nba.com,hotline.ua,shpock.com##.item-share
+rophim10.tv,aap.org,nba.com,hotline.ua,shpock.com##.item-share
 thehill.com##.item-shares
 rambler.ru##.j-social
 slashdot.org##.janrainSocialPlaceholder
@@ -16943,7 +16945,7 @@ lse.co.uk#@#.shareContent
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/123_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/123_optimized/123_optimized-s-1798490250-14400.patch
+! Diff-Path: ../patches/123_optimized/123_optimized-s-1798576610-14400.patch
 marketscreener.com,zonebourse.com##.c-block.btn--action--outter:contains(Share)
 appleinsider.com##.col-xs-12 > div:contains(Follow AppleInsider)
 archaeologymag.com##.widget_custom_html:contains(Follow us)
@@ -16996,7 +16998,7 @@ relationshiphero.com##div:has(+ .socialIcons)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4/4-s-1798495862-3600.patch
+! Diff-Path: ../patches/4/4-s-1798539009-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- Common social trackers -----------------------------------------!
@@ -19171,7 +19173,7 @@ rkf.online##+js(set-constant, Ya.share2, noopFunc)
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/4_optimized.txt
 ! (all rules already included from earlier sources)
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/4_optimized/4_optimized-s-1798495862-3600.patch
+! Diff-Path: ../patches/4_optimized/4_optimized-s-1798539009-3600.patch
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
 !+ NOT_OPTIMIZED
@@ -21299,7 +21301,7 @@ zycrypto.com##.widget_bloomwidget, .widget_facebook_likebox
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 18928
-! Duplicates removed: 45168
+! Total unique rules: 18930
+! Duplicates removed: 45163
 ! Covered by parent domain: 7
 ! Kept by an earlier category: 25766
