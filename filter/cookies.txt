@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Cookies
 ! Description: Combined filter list for the cookies category.
-! Last modified: 30 Dec 2026 01:05:59 UTC
+! Last modified: 31 Dec 2026 01:05:47 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 22 / 22
@@ -12427,7 +12427,7 @@ dehn.de#@#.cookie-layer
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/122_optimized.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/122_optimized/122_optimized-s-1798562236-14400.patch
+! Diff-Path: ../patches/122_optimized/122_optimized-s-1798662999-14400.patch
 dashboard.razorpay.com#@##credential_picker_container
 github.com##.dashboard-changelog:contains(Latest from our changelog)
 google.com##.Ryrdad:contains(Please help us improve)
@@ -12439,7 +12439,6 @@ bilibili.com#@#a[href*="cm.bilibili.com"][data-target-url]:not([data-target-url*
 bestrecipes.com.au##+js(cookie-remover, br_mc)
 androidpolice.com,cbr.com,collider.com,dualshockers.com,gamerant.com,howtogeek.com,makeuseof.com,movieweb.com,pocketnow.com,screenrant.com,thegamer.com,thetravel.com,xda-developers.com##+js(cookie-remover, articlesRead)
 www.nicovideo.jp##:matches-path(/\\\\/(search|tag)\\\\//) .nicoadVideoItem
-@@||cdn.506.io/eg/script.js$script,domain=kotobukiya-us.com
 mercopress.com#@##goToTop
 lecyclo.com#@##goto-top
 temaretik.com#@##scroll_to_top
@@ -12460,7 +12459,6 @@ abc.net.au##.Button_root__UZ8td:contains(Share)
 cbsnews.com##.FooterLinks-group:contains(Follow Us On)
 cybersecuritynews.com##.tdm_block_button_simplified:contains(Follow on LinkedIn)
 gizmodo.com##.border-t-grey-200:contains(Share this story)
-houstonchronicle.com,nhregister.com,registercitizen.com,sfchronicle.com,sfgate.com,stamfordadvocate.com##.deep:contains(Google)
 nytimes.com##.gps-module:contains(on Google)
 onvista.de##.flex.justify-center.gap-4.whitespace-nowrap:contains(Artikel teilen:)
 yahoo.com##.py-\[10px\]:contains(Add Yahoo on Google)
@@ -12620,7 +12618,6 @@ beaumontenterprise.com,chron.com,ctpost.com,expressnews.com,greenwichtime.com,ho
 bitbucket.org,canva.com,chat.mistral.ai##[role="dialog"]:contains(/cookie/i)
 noon.com##div[class^="_wrapper_"]:contains(/We use cookies|نستخدم ملفات تعريف/)
 sams.com.mx##section[role="banner"]:contains(Aviso de Cookies)
-walmart.ca##.bottom-0.nav-clickable-padded:contains(Your data)
 samsungsds.com##+js(set-cookie, cookie_policy_level, "1")
 todoist.com##+js(set-local-storage-item, cookie-consent, "denied")
 shop.ba.com##+js(set-local-storage-item, iag-performance-consent, "no")
@@ -13040,7 +13037,7 @@ lighterusa.com#@##shopify-section-age-gate
 
 ! ===== SOURCE: https://filters.adtidy.org/windows/filters/18.txt
 ! (all rules already included from earlier sources)
-! Diff-Path: ../patches/18/18-s-1798582169-3600.patch
+! Diff-Path: ../patches/18/18-s-1798657810-3600.patch
 !
 !-------------------------------------------------------------------!
 !---------------------- Cookies ------------------------------------!
@@ -43579,6 +43576,7 @@ redhat.com##.redhat-cookie-banner
 registerbosch.com##.cookieinfo-banner
 remarkable.com##[class*="CookieBarstyles__Bar"]
 reuters.com##html[style*="overflow: hidden;"]:style(overflow: auto !important;)
+reviewjournal.com##.accept-cookie
 ripoffreport.com###live-gdpr, #live-popover
 risk.net###rdm-cookie-consent
 robtex.com###cookienotice
@@ -43712,7 +43710,7 @@ zety.com##._cookiePopup_1fsd7_127
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 29769
-! Duplicates removed: 68736
+! Total unique rules: 29767
+! Duplicates removed: 68769
 ! Covered by parent domain: 8
-! Kept by an earlier category: 57050
+! Kept by an earlier category: 57056
