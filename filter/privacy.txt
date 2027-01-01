@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Privacy
 ! Description: Combined filter list for the privacy category.
-! Last modified: 31 Dec 2026 01:05:43 UTC
+! Last modified: 01 Jan 2027 01:05:46 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 19 / 19
@@ -15,7 +15,7 @@
 
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/chromium/filters/3.txt
-! Diff-Path: ../patches/3/3-s-1798672118-3600.patch
+! Diff-Path: ../patches/3/3-s-1798754920-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -568,6 +568,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 !
 ! NOTE: Regular rules
 !
+||dm.slim02.jp^
 ||analytics2.truyen-hentai.com^
 ||track.bidgx.com^
 ||srv.bidgx.com^
@@ -1191,7 +1192,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||profile-api.amplitude.com^
 ||analytics.muses.org^
 ||smb-ecommerce-upsell.rokt.com^
-||trueprofit.io^$third-party
+||svc.trueprofit.io^$third-party
 ||reco.target2sell.com^
 ||t.tnafpt.com^
 ||getmetrical.com^
@@ -3325,7 +3326,6 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||forkcdn.com^$third-party
 ||formalyzer.com^$third-party
 ||formisimo.com^$third-party
-||forter.com^$third-party
 ||foundry42.com^$third-party
 ||fout.jp^
 ||fpctraffic2.com^$third-party
@@ -118418,6 +118418,13 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1) { remove: true; }
 ||auth.rainbet.com^
 ||auth.rbg.gg^
 ||metrics.rbg.gg^
+||matt.mercadolibre.com.mx^
+||melidata.mercadolibre.com^
+||melidata.mercadopago.com^
+||melidata.mercadopago.com.mx^
+||melidata.mercadoshops.com.mx^
+||melidata.metroscubicos.com.mx^
+||mssevents.mercadolibre.com.mx^
 ||realcontent.fprime.at^
 ||evt.uchi.ru^
 ||m-tag.tver.jp^
@@ -169921,6 +169928,8 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||api.agrd-tm.com/api/v*/event|
+||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
 ||orcarouter.ai/api/acq/track
@@ -170784,6 +170793,7 @@ play.xumo.com#%#//scriptlet('set-local-storage-item', '_xumo_omnitureDeviceId', 
 play.xumo.com#%#//scriptlet('set-local-storage-item', '_xumo_xumoDeviceId', '$remove$')
 play.xumo.com#%#//scriptlet('set-local-storage-item', '_xumo_ifaId', '$remove$')
 ||matome.xvps.jp/beacon
+||s-cdn.anthropic.com/js/s-*.js
 ||s-cdn.anthropic.com/s.js
 ||avito.ru/clickstream/events/
 ||mon.avito.ru^
@@ -183781,6 +183791,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||antcarter.com^
 ||anxiousapples.com^
 ||apeorganics.com^
+||apextheme.com^
 ||applocus.com^
 ||applyless.com^
 ||appsecstudio.com^
@@ -183876,6 +183887,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||beasthabits.com^
 ||beautifulrope.com^
 ||beautylulu.com^
+||becksted.net^
 ||becomemummy.com^
 ||beddingdownbaby.com^
 ||bedsberry.com^
@@ -183983,6 +183995,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||borefee.com^
 ||boringberry.com^
 ||boringpirate.com^
+||botanicalray.com^
 ||bouncyproperty.com^
 ||boundarybusiness.com^
 ||boundlessargument.com^
@@ -184002,6 +184015,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||breezybright.com^
 ||breezygrove.com^
 ||brewthing.com^
+||brewtropic.com^
 ||brianwould.com^
 ||brighttoe.com^
 ||briskedge.net^
@@ -184261,6 +184275,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
+||coursecolors.com^
 ||coverlayer.com^
 ||cowbelltime.com^
 ||cowboyskid.com^
@@ -184684,6 +184699,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||fourlevelsgame.com^
 ||fourpawsahead.com^
 ||foxlagoon.com^
+||foxstacks.net^
 ||frailfruit.com^
 ||framebanana.com^
 ||franksfloral.com^
@@ -184701,6 +184717,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||friendlylook.com^
 ||friskyfever.com^
 ||frogator.com^
+||fromscratchmag.com^
 ||fronttoad.com^
 ||frozekitchen.com^
 ||frugalfiestas.com^
@@ -184712,6 +184729,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||fullpeek.com^
 ||fullrestore.net^
 ||fumblingform.com^
+||funbabyshower.com^
 ||functionalcrown.com^
 ||functionalfeather.com^
 ||fundguidebook.com^
@@ -184761,6 +184779,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||gistbecause.com^
 ||gitcrumbs.com^
 ||givevacation.com^
+||gladiatordab.com^
 ||gladysway.com^
 ||glamhawk.com^
 ||glasscoyote.com^
@@ -185036,6 +185055,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||kartbarriersystem.com^
 ||keenquill.com^
 ||kernellife.com^
+||keyclubs.com^
 ||keymono.net^
 ||kidpowers.com^
 ||kidrobotgames.com^
@@ -185816,6 +185836,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||rubymoonwinery.com^
 ||rubyswinehouse.com^
 ||ruralrobin.com^
+||rushkit.net^
 ||rusticfrench.com^
 ||rusticprice.com^
 ||ruthlessdegree.com^
@@ -185902,6 +185923,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||secretspiders.com^
 ||secretturtle.com^
 ||securityannex.net^
+||seecoderun.com^
 ||seedscissors.com^
 ||seekingdreams.com^
 ||seekingquest.com^
@@ -186022,6 +186044,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||slopesoap.com^
 ||smallershops.com^
 ||smartbuildnow.com^
+||smartlifecafe.com^
 ||smashquartz.com^
 ||smashshoe.com^
 ||smashsurprise.com^
@@ -186096,6 +186119,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||specialreview.net^
 ||specialscissors.com^
 ||specialtypin.com^
+||specialyeti.com^
 ||speciesjewelry.com^
 ||spectacularstamp.com^
 ||speedhelper.com^
@@ -186536,6 +186560,7 @@ kizi.com#%#window.google_trackConversion = function() {};
 ||violetdemise.com^
 ||viralfoodie.net^
 ||virtualvincent.com^
+||visitthefix.com^
 ||vistacool.net^
 ||visualcommservices.com^
 ||vividcache.com^
@@ -186813,7 +186838,7 @@ ekitan.com#%#//scriptlet('ubo-set', 'initHomesTracking', 'noopFunc')
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/3.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/3/3-s-1798672135-3600.patch
+! Diff-Path: ../patches/3/3-s-1798754931-3600.patch
 !
 !-------------------------------------------------------------------------------!
 !-------------- General javascript, CSS and HTML extensions --------------------!
@@ -191329,7 +191354,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 
 ! ===== SOURCE: https://filters.adtidy.org/extension/ublock/filters/17.txt
 ![Adblock Plus 2.0]
-! Diff-Path: ../patches/17/17-s-1798632759-3600.patch
+! Diff-Path: ../patches/17/17-s-1798693845-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- General tracking parameters list  --------------------------!
@@ -191802,6 +191827,8 @@ $removeparam=fb_source
 ! Good: ||example.org^$removeparam=cx
 ! Bad: ||example.org^$xmlhttprequest,redirect=noopvast-3.0 (for instance, should be in specific.txt)
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/251001
+||rakuten.co.jp^$removeparam=rtg
 ! bhg.com
 ||bhg.com^$removeparam=hid
 ||bhg.com^$removeparam=did
@@ -226500,7 +226527,7 @@ poczta.interia.pl,film.interia.pl#@#[href*=".hit.gemius.pl"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 216108
-! Duplicates removed: 295871
+! Total unique rules: 216134
+! Duplicates removed: 295896
 ! Covered by parent domain: 185113
 ! Kept by an earlier category: 1471
