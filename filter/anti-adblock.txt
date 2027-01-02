@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Anti Adblock
 ! Description: Combined filter list for the anti-adblock category.
-! Last modified: 01 Jan 2027 01:05:52 UTC
+! Last modified: 02 Jan 2027 01:05:44 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 11 / 11
@@ -711,6 +711,9 @@ ot-boutique.fr#@##publicite
 iwin.com#@##sponsorText
 fairytailmx.com#@##sponsored-ad
 hypebeast.com,hypebeast.kr#@#.ad-blocked
+lequipe.fr#@#.ad-slot
+lequipe.fr#@#.ad-unit:not(.textads)
+lequipe.fr#@#.ad-wrapper
 forum.virtualdjing.com#@#.adFrame
 japscan.lol#@#.ad_slot
 gamaniak.com#@#.adsbygoogle
@@ -4179,9 +4182,7 @@ telepolis.de#@#.ad
 ! The rules for content blockers only:
 ! LINK: AnnoyancesFilter/Popups/sections/antiadblock.txt#content_blockers
 !
-lequipe.fr#@#.ad-unit:not(.textads)
-lequipe.fr#@#.ad-wrapper
-lequipe.fr#@#.ad-slot
+@@||komiku.to^$generichide
 @@||yandex.ru/ads/system/context.js$domain=appbank.pw
 tariffando.it#@#.sponsored-ads
 futureaudiophile.com#@#.adslot_1
@@ -5558,7 +5559,7 @@ sanalkurs.net###toast-container > .toast-error[aria-live="assertive"]
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 4150
-! Duplicates removed: 3018
+! Total unique rules: 4151
+! Duplicates removed: 3024
 ! Covered by parent domain: 7
-! Kept by an earlier category: 4448
+! Kept by an earlier category: 4449

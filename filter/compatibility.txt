@@ -1,13 +1,13 @@
 [Adblock Plus 2.0]
 ! Title: Complete Filters - Compatibility
 ! Description: Combined filter list for the compatibility category.
-! Last modified: 01 Jan 2027 01:05:53 UTC
+! Last modified: 02 Jan 2027 01:05:45 UTC
 ! Expires: 6 hours
 ! Homepage: https://github.com/rokartur/complete-filters
 ! Source count: 9 / 9
 !
 ! ===== SOURCE: https://filters.adtidy.org/android/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1798726244-3600.patch
+! Diff-Path: ../patches/11/11-s-1798798227-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -2264,6 +2264,10 @@ sp.manga.nicovideo.jp##div[style^="--ads-width:"]
 !
 ! SECTION: Regular rules
 !
+recipe.rakuten.co.jp##.ads_recipe_header_banner
+recipe.rakuten.co.jp##.ads_recipe_middle_banner + .border_div:empty
+recipe.rakuten.co.jp##.border_div:empty:has(+ .ads_recipe_middle_banner_pr)
+recipe.rakuten.co.jp##.recipe_rect
 2chcopipe.com###article-contents > div[style="margin:0;padding:5px;font-size:12px;word-break: break-all;"]
 ||staff.livedoor.blog/slot-fallback.js^
 vsnp.net##article > div[style="width: 300px; height: 250px;"]
@@ -9425,7 +9429,7 @@ c0server.jags.co.jp/jss/img/banners/$app=jp.co.jags.android.Bokumaka
 ||startappnetwork.com/simpleM2M/clientRequestEnhancedXmlAd$replace=/(<tns:AdType[\s\S]*?>)[\s\S]*<\/tns:Ad>/\$1<\/tns:Ad>/,important
 
 ! ===== SOURCE: https://filters.adtidy.org/ios/filters/11.txt
-! Diff-Path: ../patches/11/11-s-1798726288-3600.patch
+! Diff-Path: ../patches/11/11-s-1798798253-3600.patch
 !
 !---------------------------------------------------------------------------!
 !-------------- Advertising networks ---------------------------------------!
@@ -12840,7 +12844,7 @@ finance.kooorazoom.net##+js(set, 'adBlockBlock', 1)
 @@*$xmlhttprequest,media,domain=vidnest.fun|mapple.fun|nextgencloudfabric.com|yapgrid.com|cinesrc.st
 
 
-! Total unique rules: 9422
-! Duplicates removed: 8055
+! Total unique rules: 9426
+! Duplicates removed: 8059
 ! Covered by parent domain: 171
 ! Kept by an earlier category: 1015
